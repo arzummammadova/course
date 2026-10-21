@@ -5,9 +5,9 @@
     "siteName": "Container Academy",
     "keywords": "İT kursları Bakı, proqramlaşdırma kursu, frontend kursu, backend kursu, UI/UX dizayn kursu, data analitika kursu, DevOps kursu, rəqəmsal marketinq kursu, Container Academy",
     "homeTitle": "İT və rəqəmsal peşə kursları",
-    "homeDescription": "Sıfırdan İT peşəsinə başlayın: praktiki dərslər, real layihələr, təcrübəli mentorlar və karyera dəstəyi. Ödənişi 6 aya qədər faizsiz bölün.",
+    "homeDescription": "Sıfırdan İT peşəsinə başlayın: praktiki dərslər, real layihələr, təcrübəli mentorlar və karyera dəstəyi. Pulsuz konsultasiyaya yazılın.",
     "contactTitle": "Əlaqə",
-    "contactDescription": "Kurslar, qeydiyyat və ödəniş şərtləri haqqında sualınız var? Container Academy ilə əlaqə saxlayın və ya pulsuz konsultasiyaya yazılın.",
+    "contactDescription": "Kurslar, qeydiyyat və dərs qrafiki haqqında sualınız var? Container Academy ilə əlaqə saxlayın və ya pulsuz konsultasiyaya yazılın.",
     "ogImageAlt": "Container Academy — İT kursları"
   },
   "nav": {
@@ -70,7 +70,7 @@
     "application": {
       "title": "Öyrənməyə başlamaq üçün",
       "accent": "ilk addımı atın!",
-      "text": "Formu doldurun: təhsil məsləhətçimiz sizə zəng edib maraqlarınıza uyğun kursu, dərs qrafikini və ödəniş şərtlərini izah edəcək. Müraciət sizi heç nəyə məcbur etmir.",
+      "text": "Formu doldurun: təhsil məsləhətçimiz sizə zəng edib maraqlarınıza uyğun kursu və dərs qrafikini izah edəcək. Müraciət sizi heç nəyə məcbur etmir.",
       "advisor": "Aysel Əliyeva",
       "advisorRole": "Təhsil məsləhətçisi",
       "form": {
@@ -115,8 +115,10 @@
     },
     "hero": {
       "badge": "Yeni qruplara qəbul davam edir",
-      "title": "İT peşəsinə real layihələrlə başlayın,",
-      "highlight": "ödənişi 6 aya qədər faizsiz bölün.",
+      "title": "İT peşəsinə real layihələrlə başlayın, gələcəyinizi bizimlə qurun!",
+      "titleFirst": "İT peşəsinə",
+      "titleSecond": "real layihələrlə başlayın.",
+      "subtitle": "Praktiki dərslər, təcrübəli mentorlar və portfolio üçün real layihələrlə karyeranıza güclü başlanğıc verin.",
       "consultation": "Hansı istiqamətin sizə uyğun olduğunu bilmirsiniz? <link>Pulsuz konsultasiyaya</link> yazılın, birlikdə seçək.",
       "cta": "Müraciət et",
       "imageAlt": "Noutbukla gülümsəyən tələbə"
@@ -140,13 +142,12 @@
       }
     },
     "courses": {
-      "heading": "Hansı peşəni",
-      "headingAccent": "öyrənmək istəyirsiniz?",
+      "heading": "Hansı peşəni öyrənmək istəyirsiniz?",
       "apply": "Kurs seçməkdə kömək alın",
       "cardCaption": "Praktiki dərslər və real layihələr",
       "title": "Tədris proqramları",
       "subtitle": "Ən çox tələb olunan istiqamətlər üzrə kurslar.",
-      "more": "Ətraflı",
+      "more": "Ətraflı bax",
       "c1": {
         "title": "Frontend proqramlaşdırma",
         "text": "HTML, CSS, JavaScript, React və Next.js ilə müasir veb saytlar qurun.",
@@ -223,7 +224,12 @@
   },
   "faq": {
     "title": "Tez-tez verilən suallar",
-    "text": "Kurslar, qeydiyyat, ödəniş və karyera imkanları haqqında ən çox soruşulan suallar. Cavabı tapmadınız? Bizə yazın.",
+    "pageTitle": "Suallarınızın cavabı burada",
+    "pageText": "Tədris proqramları, qeydiyyat prosesi və məzun olduqdan sonrakı imkanlar haqqında əsas məlumatlarla tanış olun.",
+    "openPage": "FAQ səhifəsinə keç",
+    "contactTitle": "Başqa sualınız var?",
+    "contactText": "Təhsil məsləhətçimiz sizə uyğun proqramı seçməkdə kömək etsin.",
+    "text": "Kurslar, qeydiyyat, dərs qrafiki və karyera imkanları haqqında ən çox soruşulan suallar. Cavabı tapmadınız? Bizə yazın.",
     "apply": "Sual verin",
     "q1": {
       "question": "Kursa necə müraciət edə bilərəm?",
@@ -242,8 +248,8 @@
       "answer": "Bəli. Proqramı uğurla tamamlayanlara sertifikat və bacarıqlarını göstərən akademik transkript təqdim edilir."
     },
     "q5": {
-      "question": "Ödənişi hissə-hissə etmək olar?",
-      "answer": "Bəli, ödənişi 6 aya qədər faizsiz bölə bilərsiniz. Dəqiq qiymət və mövcud endirimlər barədə məsləhətçimiz məlumat verəcək."
+      "question": "Dərslər onlayn, yoxsa əyani keçirilir?",
+      "answer": "Dərs formatı proqram və qrupdan asılıdır. Konsultasiyada sizə uyğun formatı dəqiqləşdiririk."
     },
     "q6": {
       "question": "Dərslər hansı qrafiklə keçirilir?",
@@ -256,7 +262,7 @@
   },
   "contact": {
     "title": "Bizimlə əlaqə",
-    "subtitle": "Kurslar, qiymətlər və ya qeydiyyat haqqında sualınız var? Formu doldurun və ya bizə zəng edin, məmnuniyyətlə kömək edərik.",
+    "subtitle": "Kurslar, dərs qrafiki və ya qeydiyyat haqqında sualınız var? Formu doldurun və ya bizə zəng edin, məmnuniyyətlə kömək edərik.",
     "address": "Ünvan",
     "addressValue": "Nizami küç. 203B, AF Business, Bakı",
     "phone": "Telefon",
@@ -334,5 +340,285 @@
       }
     },
     "social": "Container Academy {name} səhifəsində"
+  },
+  "courseDetail": {
+    "home": "Ana səhifə",
+    "courses": "Kurslar",
+    "breadcrumb": "Səhifə yolu",
+    "apply": "Müraciət et",
+    "consult": "Pulsuz konsultasiya",
+    "facts": {
+      "title": "Əsas məlumatlar",
+      "duration": "Müddət",
+      "format": "Format",
+      "level": "Səviyyə",
+      "schedule": "Dərs qrafiki",
+      "formatValue": "Əyani, kiçik qruplarda",
+      "levelValue": "Sıfırdan başlayanlar üçün",
+      "scheduleValue": "Həftədə 2–3 dərs"
+    },
+    "audienceTitle": "Bu kurs kimlər üçündür?",
+    "outcomesTitle": "Nələri öyrənəcəksiniz?",
+    "syllabusTitle": "Tədris proqramı",
+    "module": "Modul",
+    "toolsTitle": "Alətlər və texnologiyalar",
+    "certTitle": "Sertifikat",
+    "certText": "Proqramı və final layihəsini uğurla tamamlayanlara sertifikat və akademik transkript təqdim edilir.",
+    "careerTitle": "Karyera",
+    "mentorTitle": "Mentorunuz",
+    "mentorText": "Dərslər boyu suallarınıza cavab verəcək, tapşırıqlarınızı yoxlayıb geribildirim verəcək.",
+    "faqTitle": "Kurs haqqında suallar",
+    "faq": {
+      "q1": {
+        "question": "Kursa başlamaq üçün nə lazımdır?",
+        "answer": "Xüsusi bilik tələb olunmur. Öyrənmək həvəsi və mütəmadi iştirak kifayətdir."
+      },
+      "q2": {
+        "question": "Dərsdə öz kompüterim olmalıdır?",
+        "answer": "Bu barədə məsləhətçimiz konsultasiyada məlumat verəcək."
+      },
+      "q3": {
+        "question": "Növbəti qrup nə vaxt başlayır?",
+        "answer": "Qrupların başlama tarixləri dəyişir. Müraciət edin, sizə ən yaxın qrupu bildirək."
+      }
+    },
+    "applyTitle": "Bu kursa müraciət edin",
+    "applyText": "Məlumatlarınızı qeyd edin, məsləhətçimiz sizinlə əlaqə saxlayıb kurs və qrup barədə ətraflı danışsın."
+  },
+  "coursePages": {
+    "frontend": {
+      "intro": "Veb saytların istifadəçinin gördüyü hissəsini qurmağı öyrənin: düzəndən interaktiv React tətbiqlərinə qədər.",
+      "audience": {
+        "a1": "Proqramlaşdırmaya sıfırdan başlamaq istəyənlər",
+        "a2": "Dizayndan koda keçmək istəyən dizaynerlər",
+        "a3": "Freelance və ya şirkətdə veb developer kimi işləmək istəyənlər"
+      },
+      "outcomes": {
+        "o1": "Adaptiv və əlçatan veb səhifələr qurmaq",
+        "o2": "JavaScript ilə interaktivlik əlavə etmək",
+        "o3": "React və Next.js ilə tətbiqlər yaratmaq",
+        "o4": "API-dən məlumat almaq və göstərmək",
+        "o5": "Git ilə komandada işləmək"
+      },
+      "modules": {
+        "m1": {
+          "title": "HTML və CSS əsasları",
+          "text": "Semantik HTML, Flexbox, Grid və adaptiv dizayn."
+        },
+        "m2": {
+          "title": "JavaScript",
+          "text": "Dəyişənlər, funksiyalar, DOM, hadisələr və asinxron kod."
+        },
+        "m3": {
+          "title": "React",
+          "text": "Komponentlər, state, hooks və formalar."
+        },
+        "m4": {
+          "title": "Next.js və TypeScript",
+          "text": "Routing, server komponentləri, SEO və tip təhlükəsizliyi."
+        },
+        "m5": {
+          "title": "Final layihəsi",
+          "text": "Portfolio üçün real veb tətbiqin hazırlanması və təqdimatı."
+        }
+      },
+      "tools": "HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Git, Figma",
+      "career": "Junior frontend developer, veb developer və ya freelance mütəxəssis kimi karyeraya başlamağa hazır olacaqsınız."
+    },
+    "backend": {
+      "intro": "Saytların və tətbiqlərin “beynini” qurmağı öyrənin: server, verilənlər bazası və API.",
+      "audience": {
+        "a1": "Məntiqi düşünməyi sevənlər",
+        "a2": "Frontendi bilib full stack olmaq istəyənlər",
+        "a3": "Server və məlumatlarla işləməyə maraq göstərənlər"
+      },
+      "outcomes": {
+        "o1": "Node.js ilə server tətbiqləri yazmaq",
+        "o2": "REST API dizayn etmək",
+        "o3": "SQL və NoSQL bazalarla işləmək",
+        "o4": "İstifadəçi qeydiyyatı və təhlükəsizlik qurmaq",
+        "o5": "Tətbiqi serverdə yerləşdirmək"
+      },
+      "modules": {
+        "m1": {
+          "title": "Proqramlaşdırma əsasları",
+          "text": "JavaScript/TypeScript, alqoritmlər və məlumat strukturları."
+        },
+        "m2": {
+          "title": "Node.js və Express",
+          "text": "Server, routing, middleware və xətaların idarəsi."
+        },
+        "m3": {
+          "title": "Verilənlər bazaları",
+          "text": "PostgreSQL, MongoDB, SQL sorğuları və modelləşdirmə."
+        },
+        "m4": {
+          "title": "API və təhlükəsizlik",
+          "text": "REST, autentifikasiya, JWT və testlər."
+        },
+        "m5": {
+          "title": "Final layihəsi",
+          "text": "Tam işlək backend xidmətinin hazırlanması və yerləşdirilməsi."
+        }
+      },
+      "tools": "Node.js, Express, TypeScript, PostgreSQL, MongoDB, Docker, Git, Postman",
+      "career": "Junior backend developer və ya API developer kimi işə başlamağa hazır olacaqsınız."
+    },
+    "ui-ux-design": {
+      "intro": "İstifadəçilərin sevəcəyi rahat və gözəl interfeyslər dizayn etməyi öyrənin.",
+      "audience": {
+        "a1": "Yaradıcı işə marağı olanlar",
+        "a2": "Qrafik dizaynerlər və İT-yə keçmək istəyənlər",
+        "a3": "Məhsul və istifadəçi təcrübəsi ilə maraqlananlar"
+      },
+      "outcomes": {
+        "o1": "İstifadəçi araşdırması aparmaq",
+        "o2": "Wireframe və prototip hazırlamaq",
+        "o3": "Figma-da dizayn sistemi qurmaq",
+        "o4": "İstifadəçi testləri keçirmək",
+        "o5": "Portfolio üçün keyslər hazırlamaq"
+      },
+      "modules": {
+        "m1": {
+          "title": "UX əsasları",
+          "text": "Dizayn düşüncəsi, persona və istifadəçi yolu."
+        },
+        "m2": {
+          "title": "Araşdırma",
+          "text": "Müsahibələr, sorğular və rəqib analizi."
+        },
+        "m3": {
+          "title": "UI dizayn",
+          "text": "Kompozisiya, rəng, tipoqrafiya və komponentlər."
+        },
+        "m4": {
+          "title": "Prototipləmə və test",
+          "text": "Figma prototipləri və usability testləri."
+        },
+        "m5": {
+          "title": "Final layihəsi",
+          "text": "Real məhsul üçün tam dizayn keysi."
+        }
+      },
+      "tools": "Figma, FigJam, Miro, Maze, Notion",
+      "career": "Junior UI/UX dizayner və ya məhsul dizayneri kimi karyeraya başlamağa hazır olacaqsınız."
+    },
+    "data-analytics": {
+      "intro": "Məlumatları təhlil edib biznes üçün aydın nəticələrə və qərarlara çevirməyi öyrənin.",
+      "audience": {
+        "a1": "Rəqəmlərlə işləməyi sevənlər",
+        "a2": "Maliyyə, marketinq və ya satışda çalışanlar",
+        "a3": "Analitik karyera qurmaq istəyənlər"
+      },
+      "outcomes": {
+        "o1": "Excel-də məlumatları təmizləmək və təhlil etmək",
+        "o2": "SQL ilə sorğular yazmaq",
+        "o3": "Python ilə məlumat təhlili",
+        "o4": "Dashboard və hesabat hazırlamaq",
+        "o5": "Nəticələri aydın təqdim etmək"
+      },
+      "modules": {
+        "m1": {
+          "title": "Excel və statistika əsasları",
+          "text": "Funksiyalar, pivot cədvəllər və əsas statistika."
+        },
+        "m2": {
+          "title": "SQL",
+          "text": "SELECT, JOIN, qruplaşdırma və alt sorğular."
+        },
+        "m3": {
+          "title": "Python",
+          "text": "Pandas, NumPy və məlumatların təmizlənməsi."
+        },
+        "m4": {
+          "title": "Vizuallaşdırma",
+          "text": "Power BI, qrafiklər və dashboardlar."
+        },
+        "m5": {
+          "title": "Final layihəsi",
+          "text": "Real məlumat dəsti üzərində analitik hesabat."
+        }
+      },
+      "tools": "Excel, SQL, Python, Pandas, Power BI, Jupyter",
+      "career": "Junior data analitik və ya BI analitik kimi işə başlamağa hazır olacaqsınız."
+    },
+    "digital-marketing": {
+      "intro": "Brendləri onlayn böyütməyi öyrənin: sosial media, reklam, SEO və analitika.",
+      "audience": {
+        "a1": "Sosial media və kreativ işə marağı olanlar",
+        "a2": "Öz biznesini onlayn tanıtmaq istəyənlər",
+        "a3": "Freelance və ya agentlikdə işləmək istəyənlər"
+      },
+      "outcomes": {
+        "o1": "Marketinq strategiyası qurmaq",
+        "o2": "Meta və Google-da reklam kampaniyaları idarə etmək",
+        "o3": "SEO ilə saytı axtarışda irəli çəkmək",
+        "o4": "Kontent planı hazırlamaq",
+        "o5": "Nəticələri GA4 ilə ölçmək"
+      },
+      "modules": {
+        "m1": {
+          "title": "Rəqəmsal marketinqin əsasları",
+          "text": "Hədəf auditoriya, brend səsi və marketinq hədəfləri."
+        },
+        "m2": {
+          "title": "SMM və kontent",
+          "text": "Kontent növləri, planlama, kopiraytinq və AI alətləri."
+        },
+        "m3": {
+          "title": "Meta Ads",
+          "text": "Kampaniyalar, auditoriyalar, retargeting və Pixel."
+        },
+        "m4": {
+          "title": "Google Ads və SEO",
+          "text": "Açar sözlər, axtarış reklamı, on-page və texniki SEO."
+        },
+        "m5": {
+          "title": "Analitika və strategiya",
+          "text": "GA4, GTM, KPI və final kampaniya layihəsi."
+        }
+      },
+      "tools": "Meta Business Suite, Google Ads, Google Analytics 4, Google Tag Manager, Canva, ChatGPT",
+      "career": "SMM mütəxəssisi, rəqəmsal marketoloq və ya performans marketoloqu kimi karyeraya başlamağa hazır olacaqsınız."
+    },
+    "devops": {
+      "intro": "Proqramları avtomatik qurmağı, test etməyi və buludda etibarlı işlətməyi öyrənin.",
+      "audience": {
+        "a1": "Sistem idarəçiliyinə marağı olanlar",
+        "a2": "Developerlər və İT mütəxəssisləri",
+        "a3": "Bulud texnologiyaları ilə işləmək istəyənlər"
+      },
+      "outcomes": {
+        "o1": "Linux və şəbəkə əsaslarını bilmək",
+        "o2": "Docker ilə konteynerlər qurmaq",
+        "o3": "Kubernetes ilə tətbiqləri idarə etmək",
+        "o4": "CI/CD pipeline-ları yaratmaq",
+        "o5": "Monitorinq və loglama qurmaq"
+      },
+      "modules": {
+        "m1": {
+          "title": "Linux və şəbəkə",
+          "text": "Komanda sətri, istifadəçilər, prosesler və şəbəkə əsasları."
+        },
+        "m2": {
+          "title": "Git və skriptlər",
+          "text": "Versiya nəzarəti və Bash ilə avtomatlaşdırma."
+        },
+        "m3": {
+          "title": "Docker",
+          "text": "Image-lər, konteynerlər və Docker Compose."
+        },
+        "m4": {
+          "title": "Kubernetes və bulud",
+          "text": "Pod, Deployment, Service və bulud xidmətləri."
+        },
+        "m5": {
+          "title": "CI/CD və monitorinq",
+          "text": "GitHub Actions, Prometheus, Grafana və final layihəsi."
+        }
+      },
+      "tools": "Linux, Bash, Git, Docker, Kubernetes, GitHub Actions, Terraform, Prometheus, Grafana",
+      "career": "Junior DevOps mühəndisi və ya sistem mühəndisi kimi işə başlamağa hazır olacaqsınız."
+    }
   }
 }

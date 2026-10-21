@@ -38,7 +38,12 @@ export default function Hero() {
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" strokeWidth="1.7" /><path d="M12 7v5l3 2" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg>
             {t("badge")}
           </p>
-          <h1 id="hero-title">{t("title")} <span>{t("highlight")}</span></h1>
+          <h1 id="hero-title">
+            {t("titleFirst")}
+            <br />
+            <span>{t("titleSecond")}</span>
+          </h1>
+          <p className="hero-subtitle">{t("subtitle")}</p>
         </MotionReveal>
         <div className="hero-student">
           <Image src="/telebe.png" alt={t("imageAlt")} width={1066} height={1118} priority sizes="(max-width: 700px) 85vw, 47vw" />

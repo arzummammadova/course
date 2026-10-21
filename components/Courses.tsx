@@ -1,10 +1,10 @@
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { courses } from "@/lib/courses";
 import "./Courses.css";
 import MotionReveal from "./MotionReveal";
 
-const courseKeys = ["c1", "c2", "c3", "c4", "c5", "c6"] as const;
 
 export default function Courses() {
   const t = useTranslations("home.courses");
@@ -12,15 +12,15 @@ export default function Courses() {
     <section id="courses" className="academy-courses" aria-labelledby="courses-title">
       <div className="courses-inner">
         <MotionReveal className="courses-heading">
-          <h2 id="courses-title" className="section-title">{t("heading")} <span>{t("headingAccent")}</span></h2>
+          <h2 id="courses-title" className="section-title">{t("heading")}</h2>
           <Link href="/contact" className="courses-apply">
             <Image src="/images/course-orbits.svg" alt="" fill sizes="360px" />
             <span>{t("apply")}</span>
           </Link>
         </MotionReveal>
         <MotionReveal className="courses-grid" delay={0.12}>
-          {courseKeys.map((key, index) => (
-            <Link href="/contact" key={key} className="course-card">
+          {courses.map(({ key, slug }, index) => (
+            <Link href={`/courses/${slug}`} key={key} className="course-card">
               <div className="course-card-heading">
                 <h3>{t(`${key}.title`)}</h3>
                 <span className="course-card-arrow" aria-hidden="true">

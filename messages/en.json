@@ -5,9 +5,9 @@
     "siteName": "Container Academy",
     "keywords": "IT courses Baku, coding bootcamp Azerbaijan, frontend course, backend course, UI/UX design course, data analytics course, DevOps course, digital marketing course, Container Academy",
     "homeTitle": "IT and digital career courses",
-    "homeDescription": "Start an IT career from scratch: hands-on lessons, real projects, experienced mentors and career support. Split your payment into up to 6 interest-free installments.",
+    "homeDescription": "Start an IT career from scratch: hands-on lessons, real projects, experienced mentors and career support. Book a free consultation.",
     "contactTitle": "Contact",
-    "contactDescription": "Questions about courses, enrollment or payment? Get in touch with Container Academy or book a free consultation.",
+    "contactDescription": "Questions about courses, enrollment or schedules? Get in touch with Container Academy or book a free consultation.",
     "ogImageAlt": "Container Academy — IT courses"
   },
   "nav": {
@@ -70,7 +70,7 @@
     "application": {
       "title": "Take the first step",
       "accent": "towards learning!",
-      "text": "Fill in the form: our education advisor will call you and explain the right course, the class schedule and payment options for you. Applying doesn’t commit you to anything.",
+      "text": "Fill in the form: our education advisor will call you and explain the right course and class schedule for you. Applying doesn’t commit you to anything.",
       "advisor": "Aysel Aliyeva",
       "advisorRole": "Education advisor",
       "form": {
@@ -115,8 +115,10 @@
     },
     "hero": {
       "badge": "Enrollment for new groups is open",
-      "title": "Start your IT career with real projects,",
-      "highlight": "and split the payment over up to 6 months, interest-free.",
+      "title": "Start your IT career with real projects, build your future with us!",
+      "titleFirst": "Start your IT career",
+      "titleSecond": "with real projects.",
+      "subtitle": "Build a strong career foundation through practical lessons, experienced mentors and portfolio-ready projects.",
       "consultation": "Not sure which path suits you? Book a <link>free consultation</link> and we’ll choose together.",
       "cta": "Apply now",
       "imageAlt": "Smiling student with a laptop"
@@ -140,8 +142,7 @@
       }
     },
     "courses": {
-      "heading": "Which profession",
-      "headingAccent": "do you want to learn?",
+      "heading": "Which profession do you want to learn?",
       "apply": "Get help choosing a course",
       "cardCaption": "Hands-on lessons and real projects",
       "title": "Programs",
@@ -223,7 +224,12 @@
   },
   "faq": {
     "title": "Frequently asked questions",
-    "text": "The most common questions about courses, enrollment, payment and career opportunities. Didn’t find your answer? Write to us.",
+    "pageTitle": "Your questions, answered",
+    "pageText": "Explore the key information about our courses, the enrolment process and opportunities after graduation.",
+    "openPage": "Open the FAQ page",
+    "contactTitle": "Have another question?",
+    "contactText": "Let our education advisor help you choose the right program.",
+    "text": "The most common questions about courses, enrollment, schedule and career opportunities. Didn’t find your answer? Write to us.",
     "apply": "Ask a question",
     "q1": {
       "question": "How do I apply for a course?",
@@ -242,8 +248,8 @@
       "answer": "Yes. Students who successfully complete the program receive a certificate and an academic transcript showing their skills."
     },
     "q5": {
-      "question": "Can I pay in installments?",
-      "answer": "Yes, you can split the payment into up to 6 interest-free installments. Our advisor will tell you the exact price and any current discounts."
+      "question": "Are classes online or in person?",
+      "answer": "The format depends on the program and group. We’ll confirm the right format for you during the consultation."
     },
     "q6": {
       "question": "What is the class schedule?",
@@ -256,7 +262,7 @@
   },
   "contact": {
     "title": "Contact us",
-    "subtitle": "Questions about courses, prices or enrollment? Fill in the form or give us a call, we’re happy to help.",
+    "subtitle": "Questions about courses, schedules or enrollment? Fill in the form or give us a call, we’re happy to help.",
     "address": "Address",
     "addressValue": "203B Nizami St, AF Business, Baku",
     "phone": "Phone",
@@ -334,5 +340,285 @@
       }
     },
     "social": "Container Academy on {name}"
+  },
+  "courseDetail": {
+    "home": "Home",
+    "courses": "Courses",
+    "breadcrumb": "Breadcrumb",
+    "apply": "Apply now",
+    "consult": "Free consultation",
+    "facts": {
+      "title": "Key facts",
+      "duration": "Duration",
+      "format": "Format",
+      "level": "Level",
+      "schedule": "Schedule",
+      "formatValue": "In person, small groups",
+      "levelValue": "Beginner friendly",
+      "scheduleValue": "2–3 classes per week"
+    },
+    "audienceTitle": "Who is this course for?",
+    "outcomesTitle": "What you’ll learn",
+    "syllabusTitle": "Syllabus",
+    "module": "Module",
+    "toolsTitle": "Tools and technologies",
+    "certTitle": "Certificate",
+    "certText": "Students who complete the program and final project receive a certificate and an academic transcript.",
+    "careerTitle": "Career",
+    "mentorTitle": "Your mentor",
+    "mentorText": "Answers your questions throughout the course, reviews your assignments and gives feedback.",
+    "faqTitle": "Course questions",
+    "faq": {
+      "q1": {
+        "question": "What do I need to start?",
+        "answer": "No special knowledge is required. Motivation and regular attendance are enough."
+      },
+      "q2": {
+        "question": "Do I need my own computer?",
+        "answer": "Our advisor will explain this during the consultation."
+      },
+      "q3": {
+        "question": "When does the next group start?",
+        "answer": "Start dates vary. Apply and we’ll tell you about the nearest group."
+      }
+    },
+    "applyTitle": "Apply for this course",
+    "applyText": "Leave your details and our advisor will contact you to tell you more about the course and groups."
+  },
+  "coursePages": {
+    "frontend": {
+      "intro": "Learn to build the part of websites users see: from layouts to interactive React apps.",
+      "audience": {
+        "a1": "Beginners who want to start coding",
+        "a2": "Designers moving from design to code",
+        "a3": "Anyone who wants to work as a web developer, freelance or in a company"
+      },
+      "outcomes": {
+        "o1": "Build responsive, accessible web pages",
+        "o2": "Add interactivity with JavaScript",
+        "o3": "Create apps with React and Next.js",
+        "o4": "Fetch and display data from APIs",
+        "o5": "Collaborate in a team with Git"
+      },
+      "modules": {
+        "m1": {
+          "title": "HTML and CSS basics",
+          "text": "Semantic HTML, Flexbox, Grid and responsive design."
+        },
+        "m2": {
+          "title": "JavaScript",
+          "text": "Variables, functions, the DOM, events and async code."
+        },
+        "m3": {
+          "title": "React",
+          "text": "Components, state, hooks and forms."
+        },
+        "m4": {
+          "title": "Next.js and TypeScript",
+          "text": "Routing, server components, SEO and type safety."
+        },
+        "m5": {
+          "title": "Final project",
+          "text": "Building and presenting a real web app for your portfolio."
+        }
+      },
+      "tools": "HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Git, Figma",
+      "career": "You’ll be ready to start as a junior frontend developer, web developer or freelancer."
+    },
+    "backend": {
+      "intro": "Learn to build the “brain” of websites and apps: servers, databases and APIs.",
+      "audience": {
+        "a1": "People who enjoy logical thinking",
+        "a2": "Frontend developers who want to go full stack",
+        "a3": "Anyone curious about servers and data"
+      },
+      "outcomes": {
+        "o1": "Write server apps with Node.js",
+        "o2": "Design REST APIs",
+        "o3": "Work with SQL and NoSQL databases",
+        "o4": "Implement sign-up and security",
+        "o5": "Deploy an app to a server"
+      },
+      "modules": {
+        "m1": {
+          "title": "Programming fundamentals",
+          "text": "JavaScript/TypeScript, algorithms and data structures."
+        },
+        "m2": {
+          "title": "Node.js and Express",
+          "text": "Servers, routing, middleware and error handling."
+        },
+        "m3": {
+          "title": "Databases",
+          "text": "PostgreSQL, MongoDB, SQL queries and data modelling."
+        },
+        "m4": {
+          "title": "APIs and security",
+          "text": "REST, authentication, JWT and testing."
+        },
+        "m5": {
+          "title": "Final project",
+          "text": "Building and deploying a fully working backend service."
+        }
+      },
+      "tools": "Node.js, Express, TypeScript, PostgreSQL, MongoDB, Docker, Git, Postman",
+      "career": "You’ll be ready to start as a junior backend or API developer."
+    },
+    "ui-ux-design": {
+      "intro": "Learn to design clear, beautiful interfaces that users love.",
+      "audience": {
+        "a1": "Creative people",
+        "a2": "Graphic designers moving into IT",
+        "a3": "Anyone interested in products and user experience"
+      },
+      "outcomes": {
+        "o1": "Run user research",
+        "o2": "Create wireframes and prototypes",
+        "o3": "Build a design system in Figma",
+        "o4": "Run usability tests",
+        "o5": "Prepare case studies for your portfolio"
+      },
+      "modules": {
+        "m1": {
+          "title": "UX fundamentals",
+          "text": "Design thinking, personas and user journeys."
+        },
+        "m2": {
+          "title": "Research",
+          "text": "Interviews, surveys and competitor analysis."
+        },
+        "m3": {
+          "title": "UI design",
+          "text": "Composition, colour, typography and components."
+        },
+        "m4": {
+          "title": "Prototyping and testing",
+          "text": "Figma prototypes and usability tests."
+        },
+        "m5": {
+          "title": "Final project",
+          "text": "A complete design case for a real product."
+        }
+      },
+      "tools": "Figma, FigJam, Miro, Maze, Notion",
+      "career": "You’ll be ready to start as a junior UI/UX or product designer."
+    },
+    "data-analytics": {
+      "intro": "Learn to analyse data and turn it into clear insights and business decisions.",
+      "audience": {
+        "a1": "People who like working with numbers",
+        "a2": "Professionals in finance, marketing or sales",
+        "a3": "Anyone who wants an analytics career"
+      },
+      "outcomes": {
+        "o1": "Clean and analyse data in Excel",
+        "o2": "Write SQL queries",
+        "o3": "Analyse data with Python",
+        "o4": "Build dashboards and reports",
+        "o5": "Present findings clearly"
+      },
+      "modules": {
+        "m1": {
+          "title": "Excel and statistics basics",
+          "text": "Functions, pivot tables and core statistics."
+        },
+        "m2": {
+          "title": "SQL",
+          "text": "SELECT, JOIN, grouping and subqueries."
+        },
+        "m3": {
+          "title": "Python",
+          "text": "Pandas, NumPy and data cleaning."
+        },
+        "m4": {
+          "title": "Visualisation",
+          "text": "Power BI, charts and dashboards."
+        },
+        "m5": {
+          "title": "Final project",
+          "text": "An analytics report on a real dataset."
+        }
+      },
+      "tools": "Excel, SQL, Python, Pandas, Power BI, Jupyter",
+      "career": "You’ll be ready to start as a junior data or BI analyst."
+    },
+    "digital-marketing": {
+      "intro": "Learn to grow brands online: social media, advertising, SEO and analytics.",
+      "audience": {
+        "a1": "People interested in social media and creative work",
+        "a2": "Business owners promoting online",
+        "a3": "Anyone who wants to work freelance or at an agency"
+      },
+      "outcomes": {
+        "o1": "Build a marketing strategy",
+        "o2": "Run ad campaigns on Meta and Google",
+        "o3": "Improve search rankings with SEO",
+        "o4": "Create a content plan",
+        "o5": "Measure results with GA4"
+      },
+      "modules": {
+        "m1": {
+          "title": "Digital marketing fundamentals",
+          "text": "Target audience, brand voice and marketing goals."
+        },
+        "m2": {
+          "title": "SMM and content",
+          "text": "Content types, planning, copywriting and AI tools."
+        },
+        "m3": {
+          "title": "Meta Ads",
+          "text": "Campaigns, audiences, retargeting and Pixel."
+        },
+        "m4": {
+          "title": "Google Ads and SEO",
+          "text": "Keywords, search ads, on-page and technical SEO."
+        },
+        "m5": {
+          "title": "Analytics and strategy",
+          "text": "GA4, GTM, KPIs and a final campaign project."
+        }
+      },
+      "tools": "Meta Business Suite, Google Ads, Google Analytics 4, Google Tag Manager, Canva, ChatGPT",
+      "career": "You’ll be ready to start as an SMM specialist, digital marketer or performance marketer."
+    },
+    "devops": {
+      "intro": "Learn to build, test and run software automatically and reliably in the cloud.",
+      "audience": {
+        "a1": "People interested in system administration",
+        "a2": "Developers and IT professionals",
+        "a3": "Anyone who wants to work with cloud technologies"
+      },
+      "outcomes": {
+        "o1": "Understand Linux and networking basics",
+        "o2": "Build containers with Docker",
+        "o3": "Manage apps with Kubernetes",
+        "o4": "Create CI/CD pipelines",
+        "o5": "Set up monitoring and logging"
+      },
+      "modules": {
+        "m1": {
+          "title": "Linux and networking",
+          "text": "Command line, users, processes and networking basics."
+        },
+        "m2": {
+          "title": "Git and scripting",
+          "text": "Version control and automation with Bash."
+        },
+        "m3": {
+          "title": "Docker",
+          "text": "Images, containers and Docker Compose."
+        },
+        "m4": {
+          "title": "Kubernetes and cloud",
+          "text": "Pods, Deployments, Services and cloud services."
+        },
+        "m5": {
+          "title": "CI/CD and monitoring",
+          "text": "GitHub Actions, Prometheus, Grafana and a final project."
+        }
+      },
+      "tools": "Linux, Bash, Git, Docker, Kubernetes, GitHub Actions, Terraform, Prometheus, Grafana",
+      "career": "You’ll be ready to start as a junior DevOps or systems engineer."
+    }
   }
 }
