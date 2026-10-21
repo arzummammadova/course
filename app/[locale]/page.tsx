@@ -12,6 +12,7 @@ import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { pageMetadata, SITE_URL, SITE_NAME } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
+import MotionReveal from "@/components/MotionReveal";
 const courseKeys = ["c1", "c2", "c3", "c4", "c5", "c6"] as const;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -87,17 +88,20 @@ export default function HomePage({
 
       <News />
 
-      {/* CTA band */}
-      <section className="mx-auto w-[90%] max-w-[1280px] pt-20">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl bg-accent p-10 md:flex-row md:items-center">
-          <div>
-            <h2 className="section-title">{t("cta.title")}</h2>
-            <p className="mt-2 text-dark/80">{t("cta.text")}</p>
+      <section className="home-cta-section" aria-labelledby="home-cta-title">
+        <MotionReveal className="home-cta-card">
+          <span className="home-cta-orbit home-cta-orbit-one" aria-hidden="true" />
+          <span className="home-cta-orbit home-cta-orbit-two" aria-hidden="true" />
+          <div className="home-cta-copy">
+            <span className="home-cta-kicker">Container Academy</span>
+            <h2 id="home-cta-title" className="section-title">{t("cta.title")}</h2>
+            <p>{t("cta.text")}</p>
           </div>
-          <Link href="/contact" className="shrink-0 rounded-lg bg-primary-dark px-6 py-3 text-sm font-semibold text-white hover:bg-primary">
-            {t("cta.button")}
+          <Link href="/contact" className="home-cta-button">
+            <span>{t("cta.button")}</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
           </Link>
-        </div>
+        </MotionReveal>
       </section>
     </>
   );

@@ -1,12 +1,12 @@
 import { useTranslations } from "next-intl";
-import { FiTool, FiUsers, FiBriefcase, FiArrowUpRight } from "react-icons/fi";
+import { FiArrowUpRight } from "react-icons/fi";
 import "./Features.css";
 import MotionReveal from "./MotionReveal";
 
 const features = [
-  { key: "f1", Icon: FiTool, number: "01" },
-  { key: "f2", Icon: FiUsers, number: "02" },
-  { key: "f3", Icon: FiBriefcase, number: "03" },
+  { key: "f1", number: "01" },
+  { key: "f2", number: "02" },
+  { key: "f3", number: "03" },
 ] as const;
 
 export default function Features() {
@@ -22,14 +22,13 @@ export default function Features() {
           <p>{t("subtitle")}</p>
         </MotionReveal>
         <div className="features-grid">
-          {features.map(({ key, Icon, number }) => (
+          {features.map(({ key, number }) => (
             <MotionReveal as="article" className="feature-card" delay={Number(number) * 0.08} key={key}>
-              <div className="feature-card-top">
-                <span className="feature-icon"><Icon aria-hidden="true" /></span>
-                <span className="feature-number">{number}</span>
-              </div>
+              <span className="feature-number" aria-hidden="true">{number}</span>
+              {/* <span className="feature-line" aria-hidden="true" /> */}
               <h3>{t(`${key}.title`)}</h3>
-              <p>{t(`${key}.text`)}</p>
+             
+              <p className="mt-9">{t(`${key}.text`)}</p>
               <span className="feature-arrow" aria-hidden="true"><FiArrowUpRight /></span>
             </MotionReveal>
           ))}

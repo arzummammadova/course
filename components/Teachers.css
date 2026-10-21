@@ -1,26 +1,26 @@
-.teachers-section { overflow: hidden; padding: 54px 0 44px; border-bottom: 16px solid #d7f055; background: #f4f7fd; }
+.teachers-section { overflow: hidden; padding: 38px 0 30px; border-bottom: 12px solid #d7f055; background: #f4f7fd; }
 .teachers-inner { max-width: 1280px; width: 90%; margin: 0 auto; }
 .teachers-heading { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .teachers-heading h2 { margin: 0; color: #222; }
 .teachers-heading h2 span { display: block; color: #1b63ed; }
-.teachers-apply { position: relative; flex: 0 0 260px; min-height: 145px; display: grid; place-items: center; color: #1b63ed; font-weight: 600; }
+.teachers-apply { position: relative; flex: 0 0 220px; min-height: 96px; display: grid; place-items: center; color: #1b63ed; font-weight: 600; }
 .teachers-apply img { transform: scale(1.4); pointer-events: none; }
 .teachers-apply span { position: relative; }
 .teachers-apply:hover span { text-decoration: underline; text-underline-offset: 4px; }
-.teachers-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 20px 0 26px; }
+.teachers-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 8px 0 18px; }
 .teachers-toolbar p { color: #7d8796; font-size: 11px; }
 .teachers-controls { display: flex; gap: 12px; }
 .teachers-controls button { display: grid; place-items: center; width: 38px; height: 38px; padding: 8px; border: 1px solid #8e9bac; border-radius: 50%; color: #718096; background: transparent; cursor: pointer; }
 .teachers-controls button svg { width: 100%; height: 100%; stroke: currentColor; stroke-width: 1; }
 .teachers-controls button:hover:not(:disabled) { border-color: #1b63ed; color: #1b63ed; background: #e7edfc; }
 .teachers-controls button:disabled { opacity: .35; cursor: default; }
-.teachers-track { display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 0 12px; }
+.teachers-track { display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 4px 0 8px; }
 .teachers-track::-webkit-scrollbar { display: none; }
-.teacher-card { flex: 0 0 calc((100% - 84px) / 3.65); min-width: 0; scroll-snap-align: start; text-align: center; }
-.teacher-photo { position: relative; aspect-ratio: 1; overflow: hidden; border-radius: 15px; border-top: 4px solid #484d60; background: #e0e7f1; }
+.teacher-card { flex: 0 0 calc((100% - 66px) / 3.8); min-width: 0; scroll-snap-align: start; text-align: left; }
+.teacher-photo { position: relative; aspect-ratio: 1.2 / 1; overflow: hidden; border-radius: 18px; border: 1px solid #dbe4f2; background: #e0e7f1; box-shadow: 0 12px 30px rgba(26,57,112,.09); }
 .teacher-photo img { object-fit: cover; }
-.teacher-card h3 { margin: 20px 0 7px; color: #1b63ed; font-size: 17px; font-weight: 500; }
-.teacher-card p { max-width: 260px; margin: 0 auto; color: #748194; font-size: 13px; line-height: 1.5; }
+.teacher-card h3 { margin: 13px 0 5px; color: #1b63ed; font-size: 16px; font-weight: 600; }
+.teacher-card p { max-width: 260px; margin: 0; color: #748194; font-size: 12px; line-height: 1.45; }
 .teachers-section :focus-visible { outline: 3px solid #1b63ed; outline-offset: 4px; }
 @media (max-width: 1000px) { .teachers-apply { flex-basis: 180px; font-size: 14px; } .teachers-track { gap: 20px; } .teacher-card { flex-basis: calc((100% - 60px) / 3.3); } .teacher-card h3 { font-size: 15px; } }
 @media (max-width: 700px) { .teachers-section { padding-top: 34px; } .teachers-heading { align-items: flex-start; flex-direction: column; gap: 0; } .teachers-apply { align-self: flex-end; flex-basis: auto; width: 170px; min-height: 80px; } .teachers-toolbar { margin-top: 8px; } .teacher-card { flex-basis: 43%; } }
