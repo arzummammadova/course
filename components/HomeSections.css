@@ -1,0 +1,36 @@
+.home-application { background: #d7f548; }
+.home-application-inner { position: relative; display: grid; grid-template-columns: .82fr 1.18fr; gap: 8%; max-width: 1280px; margin: 0 auto; padding: 48px 5%; overflow: hidden; }
+.home-application-copy { position: relative; z-index: 1; padding: 22px 0; }
+.home-application-copy h2 { margin: 0; color: #1b63ed; }
+.home-application-copy h2 span { display: block; }
+.home-application-copy > p { max-width: 480px; margin-top: 22px; font-size: 14px; line-height: 1.55; }
+.home-advisor { display: flex; align-items: center; gap: 14px; margin-top: 34px; }
+.home-advisor img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; }
+.home-advisor strong, .home-advisor span { display: block; }
+.home-advisor strong { font-size: 14px; }
+.home-advisor span { margin-top: 3px; font-size: 11px; color: #53606c; }
+.application-orbits { position: absolute; bottom: -8px; left: -50px; width: 39%; stroke: #fff; stroke-width: .65; pointer-events: none; }
+.home-apply-form { position: relative; z-index: 1; display: grid; gap: 22px; padding: 38px 42px; border-radius: 24px; background: #f6f8fc; }
+.home-apply-form h3 { margin: 0 0 4px; font-size: 20px; line-height: 1.4; }
+.home-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.home-apply-form label { display: block; }
+.home-apply-form label span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.home-apply-form input { width: 100%; height: 46px; padding: 0 16px; border: 1px solid #d7dce5; border-radius: 13px; background: transparent; color: #222; font: inherit; font-size: 13px; outline: none; }
+.home-apply-form input:focus { border-color: #1b63ed; box-shadow: 0 0 0 3px #1b63ed18; }
+.home-apply-form button { height: 45px; border: 0; border-radius: 13px; background: #1b63ed; color: white; font: inherit; font-weight: 600; cursor: pointer; }
+.home-apply-form button:hover { background: #1254d5; }
+.home-form-success { display: grid; place-items: center; align-content: center; gap: 14px; min-height: 360px; padding: 36px; border-radius: 24px; background: #f6f8fc; text-align: center; }
+.home-form-success span { display: grid; place-items: center; width: 54px; height: 54px; border-radius: 50%; background: #1b63ed; color: white; font-size: 28px; }
+.home-form-success button { border: 0; color: #1b63ed; background: transparent; cursor: pointer; }
+.advantages-section { padding: 70px 0 60px; overflow: hidden; background: #f4f7fd; }
+.advantages-inner { max-width: 1280px; width: 90%; margin: 0 auto; }
+.advantages-inner > h2 { margin: 0 0 46px; color: #222; }
+.advantages-inner > h2 span { display: block; color: #1b63ed; }
+.advantages-track { display: grid; grid-template-columns: repeat(6, minmax(180px, 1fr)); gap: 26px; overflow-x: auto; padding-bottom: 12px; scrollbar-width: thin; }
+.advantage-card { min-width: 0; text-align: center; }
+.advantage-art { position: relative; width: 100%; aspect-ratio: 1.2; }
+.advantage-art img { object-fit: contain; }
+.advantage-card h3 { margin: 16px 0 8px; font-size: 15px; font-weight: 600; }
+.advantage-card p { margin: 0 auto; max-width: 210px; color: #4f5966; font-size: 12px; line-height: 1.45; }
+@media (max-width: 800px) { .home-application-inner { grid-template-columns: 1fr; gap: 28px; padding: 38px 5%; } .home-application-copy { padding: 0; } .application-orbits { width: 65%; } .advantages-track { grid-template-columns: repeat(6, 210px); } }
+@media (max-width: 540px) { .home-application-inner { padding: 34px 20px; } .home-apply-form { padding: 26px 20px; gap: 16px; } .home-form-row { grid-template-columns: 1fr; gap: 16px; } .advantages-section { padding: 45px 0; } .advantages-inner { width: calc(100% - 40px); } .advantages-inner > h2 { margin-bottom: 30px; } .advantages-track { grid-template-columns: repeat(6, 180px); gap: 18px; } }

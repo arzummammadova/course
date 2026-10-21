@@ -1,0 +1,50 @@
+import Image from "next/image";
+import { useTranslations } from "next-intl";
+import HomeApplyForm from "./HomeApplyForm";
+import "./HomeSections.css";
+
+const advantages = [
+  ["a1", "academic-transcript"],
+  ["a2", "practical-learning"],
+  ["a3", "final-project"],
+  ["a4", "career-support"],
+  ["a5", "mentorship"],
+  ["a6", "international-certificate"],
+] as const;
+
+export default function HomeSections() {
+  const t = useTranslations("home");
+  return (
+    <>
+      <section className="home-application" aria-labelledby="application-title">
+        <div className="home-application-inner">
+          <div className="home-application-copy">
+            <h2 id="application-title" className="section-title">{t("application.title")} <span>{t("application.accent")}</span></h2>
+            <p>{t("application.text")}</p>
+            <div className="home-advisor">
+              <Image src="/media/teacher-2.jpg" alt="" width={64} height={64} />
+              <div><strong>{t("application.advisor")}</strong><span>{t("application.advisorRole")}</span></div>
+            </div>
+          </div>
+          <HomeApplyForm />
+          <svg className="application-orbits" viewBox="0 0 390 100" fill="none" aria-hidden="true"><ellipse cx="120" cy="63" rx="145" ry="34" /><ellipse cx="128" cy="58" rx="172" ry="40" /><ellipse cx="138" cy="52" rx="197" ry="46" /></svg>
+        </div>
+      </section>
+
+      <section className="advantages-section" aria-labelledby="advantages-title">
+        <div className="advantages-inner">
+          <h2 id="advantages-title" className="section-title">{t("advantages.title")} <span>{t("advantages.accent")}</span></h2>
+          <div className="advantages-track">
+            {advantages.map(([key, image]) => (
+              <article className="advantage-card" key={key}>
+                <div className="advantage-art"><Image src={`/images/advantages/${image}.svg`} alt="" fill sizes="240px" /></div>
+                <h3>{t(`advantages.${key}.title`)}</h3>
+                <p>{t(`advantages.${key}.text`)}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

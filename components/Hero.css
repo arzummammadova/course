@@ -1,0 +1,62 @@
+.academy-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-top: 12px;
+  padding: 100px 0 28px;
+  background: radial-gradient(ellipse at 13% 60%, #9dbdfb 0, transparent 43%);
+}
+
+.hero-stage { position: relative; min-height: 570px; }
+.hero-panel { position: absolute; inset: 0 0 80px; overflow: hidden; border-radius: 26px; background: linear-gradient(112deg, #1460fa 0%, #1c61ea 50%, #123574 100%); }
+.hero-copy { position: relative; z-index: 2; width: 60%; padding: 66px 0 72px 6.7%; color: #f5f7ff; }
+.hero-badge { display: flex; align-items: center; gap: 10px; color: #d7f055; font-size: 15px; font-weight: 600; white-space: pre-wrap; }
+.hero-badge svg { color: #63d1f5; flex-shrink: 0; }
+.hero-copy h1 { margin-top: 44px; max-width: 680px; font-size: clamp(30px, 3.25vw, 46px); font-weight: 600; line-height: 1.48; letter-spacing: -.025em; }
+.hero-copy h1 span { display: block; color: #d7ef43; }
+.hero-student { position: absolute; z-index: 1; right: 0; bottom: 80px; width: 44%; pointer-events: none; }
+.hero-student img { display: block; width: 100%; height: auto; }
+.hero-consultation { position: absolute; right: 0; bottom: 0; z-index: 3; width: 31%; min-height: 146px; padding: 28px 32px 16px; border: 1px solid #e4e9f2; border-radius: 24px; background: var(--color-surface); box-shadow: 0 16px 35px rgba(15,56,135,.12); }
+.hero-consultation p { font-size: 16px; line-height: 1.35; }
+.hero-consultation p a { color: #1460fa; }
+.hero-consultation p a:hover { text-decoration: underline; }
+.hero-button { display: flex; align-items: center; justify-content: center; gap: 9px; width: fit-content; min-width: 170px; margin: 15px auto 0; padding: 7px 18px; border-radius: 15px; background: #d7f04b; color: #101810; font-size: 13px; transition: background .2s, transform .2s; }
+.hero-button:hover { background: #c8e532; transform: translateY(-2px); }
+.hero-button:focus-visible, .hero-consultation p a:focus-visible { outline: 3px solid #1460fa; outline-offset: 4px; }
+.hero-button span { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #f4f7fd; color: #8a99ab; }
+.hero-curve, .hero-blocks { position: absolute; pointer-events: none; }
+.hero-curve-top { left: 24%; top: 0; width: 38%; height: 100%; }
+.hero-curve-bottom { left: 0; bottom: 0; width: 20%; }
+.hero-blocks { color: white; }
+.hero-blocks-center { left: 54%; top: 12.5%; width: 15%; height: auto; }
+.hero-blocks-top { right: -7%; top: -1%; width: 20%; height: auto; }
+.hero-blocks-bottom { left: -8%; bottom: -14%; width: 17%; height: auto; }
+.hero-blocks-outside-left { left: -7%; top: 45%; color: #8f9ba8; width: 14%; height: auto; }
+.hero-blocks-outside-right { right: -5%; bottom: 55px; color: #8f9ba8; width: 14%; height: auto; }
+
+@media (min-width: 701px) and (max-width: 1100px) {
+  .hero-stage { min-height: 450px; }
+  .hero-copy { padding-top: 44px; }
+  .hero-copy h1 { margin-top: 32px; font-size: clamp(26px, 3.3vw, 36px); }
+  .hero-consultation { width: 33%; padding: 24px 22px 8px; min-height: 132px; }
+  .hero-consultation p { font-size: 14px; }
+  .hero-badge { font-size: 13px; }
+}
+
+@media (max-width: 700px) {
+  .academy-hero { margin-top: 18px; padding: 28px 0 12px; }
+  .hero-stage { min-height: 0; display: flex; flex-direction: column; }
+  .hero-panel { inset: 0 0 100px; border-radius: 22px; }
+  .hero-copy { width: 100%; padding: 30px 26px 18px; }
+  .hero-badge { font-size: 12px; }
+  .hero-copy h1 { margin-top: 25px; font-size: clamp(25px, 6.3vw, 38px); line-height: 1.45; }
+  .hero-copy h1 span { margin-top: 5px; }
+  .hero-student { position: relative; right: auto; bottom: auto; width: 85%; max-width: 390px; margin: -4px 0 0 auto; }
+  .hero-consultation { position: relative; width: calc(100% - 24px); min-height: 0; margin: -6px auto 0; padding: 24px 22px; border-radius: 20px; }
+  .hero-consultation p { max-width: 310px; margin: 0 auto; text-align: center; font-size: 15px; }
+  .hero-button { margin-top: 15px; min-height: 44px; }
+  .hero-curve-top { left: 10%; width: 80%; }
+  .hero-curve-bottom { width: 55%; }
+  .hero-blocks-center { left: 8%; top: 53%; width: 28%; }
+  .hero-blocks-top { width: 35%; right: -12%; }
+}

@@ -1,0 +1,305 @@
+{
+  "meta": {
+    "title": "Container Academy",
+    "description": "Hands-on training for modern professions"
+  },
+  "nav": {
+    "academy": "Academy",
+    "corporate": "Corporate",
+    "training": "Courses",
+    "news": "News",
+    "contact": "Contact",
+    "apply": "Apply now",
+    "menu": "Menu"
+  },
+  "home": {
+    "future": {
+      "title": "Build your future",
+      "titleEnd": "with us!",
+      "groupAlt": "Students working together",
+      "libraryAlt": "Students learning in a library",
+      "campusAlt": "Students working on campus",
+      "practice": "Learn and practise together",
+      "together": "New friends, new opportunities",
+      "videoLabel": "Learning in a library video"
+    },
+    "teachers": {
+      "title": "Our teachers are",
+      "accent": "ready to meet you!",
+      "apply": "Apply now",
+      "demo": "Demo teacher profiles",
+      "previous": "Previous teachers",
+      "next": "Next teachers",
+      "list": "Teacher profiles",
+      "t1": {
+        "name": "Elvin Mammadov",
+        "role": "Frontend development · React and modern web technologies"
+      },
+      "t2": {
+        "name": "Aysel Aliyeva",
+        "role": "UI/UX design · From ideas to user experiences"
+      },
+      "t3": {
+        "name": "Murad Hasanov",
+        "role": "Backend development · APIs and databases"
+      },
+      "t4": {
+        "name": "Nigar Rzayeva",
+        "role": "Data analytics · From data to insights"
+      },
+      "t5": {
+        "name": "Orkhan Ismayilov",
+        "role": "DevOps · Cloud and automation"
+      },
+      "t6": {
+        "name": "Laman Guliyeva",
+        "role": "Digital marketing · Creative strategies"
+      }
+    },
+    "application": {
+      "title": "Join us today —",
+      "accent": "fill out the form!",
+      "text": "Share your details to gain new skills and advance your career. Our education advisor will contact you shortly.",
+      "advisor": "Aysel Aliyeva",
+      "advisorRole": "Education advisor",
+      "form": {
+        "title": "Enter your application details",
+        "name": "First name",
+        "surname": "Last name",
+        "phone": "Phone number",
+        "course": "Course area",
+        "submit": "Apply now",
+        "success": "Your application has been received",
+        "again": "New application"
+      }
+    },
+    "advantages": {
+      "title": "Container Academy",
+      "accent": "advantages!",
+      "a1": {
+        "title": "Academic transcript",
+        "text": "A detailed record of your skills and achievements"
+      },
+      "a2": {
+        "title": "Practical learning",
+        "text": "Learn through real tasks and projects"
+      },
+      "a3": {
+        "title": "Final project",
+        "text": "A professional project ready for your portfolio"
+      },
+      "a4": {
+        "title": "Career support",
+        "text": "Guidance for your CV, interviews and job search"
+      },
+      "a5": {
+        "title": "Mentor support",
+        "text": "Continuous feedback from experienced specialists"
+      },
+      "a6": {
+        "title": "International certificate",
+        "text": "A recognised certificate validating your success"
+      }
+    },
+    "hero": {
+      "badge": "Enrollment is open",
+      "title": "Split payments for all programs over up to 6 months, interest free.",
+      "highlight": "Don’t put your future on hold.",
+      "consultation": "Book a free <link>consultation</link> and get to know our classes",
+      "subtitle": "Hands-on training from experienced professionals, real projects and career support — all in one academy.",
+      "cta": "Apply now",
+      "secondary": "View courses",
+      "highlight": "with Container Academy",
+      "consultation": "Apply for a <link>free consultation</link>"
+    },
+    "features": {
+      "title": "Why us?",
+      "titleStart": "Why choose",
+      "titleAccent": "us?",
+      "subtitle": "We offer results-driven training to our students and corporate partners.",
+      "f1": {
+        "title": "Practical approach",
+        "text": "Most lessons are built around real tasks and projects."
+      },
+      "f2": {
+        "title": "Expert mentors",
+        "text": "Professionals with years of industry experience guide you."
+      },
+      "f3": {
+        "title": "Corporate training",
+        "text": "We design custom programs tailored to your team's needs."
+      }
+    },
+    "courses": {
+      "heading": "What would you",
+      "headingAccent": "love to learn?",
+      "apply": "Apply now",
+      "cardCaption": "take the next step with us",
+      "title": "Programs",
+      "subtitle": "Courses in the most in-demand fields.",
+      "more": "Learn more",
+      "c1": {
+        "title": "Frontend development",
+        "text": "Modern web apps with HTML, CSS, JavaScript, React and Next.js.",
+        "duration": "6 months"
+      },
+      "c2": {
+        "title": "Backend development",
+        "text": "Node.js, databases and API design.",
+        "duration": "6 months"
+      },
+      "c3": {
+        "title": "UI/UX design",
+        "text": "User research, Figma and interface design.",
+        "duration": "4 months"
+      },
+      "c4": {
+        "title": "Data analytics",
+        "text": "Excel, SQL, Python and visualization tools.",
+        "duration": "5 months"
+      },
+      "c5": {
+        "title": "Digital marketing",
+        "text": "SMM, SEO, ad campaigns and analytics.",
+        "duration": "3 months"
+      },
+      "c6": {
+        "title": "DevOps & containers",
+        "text": "Docker, Kubernetes and CI/CD pipelines.",
+        "duration": "5 months"
+      },
+      "heading": "Our",
+      "headingAccent": "programs",
+      "apply": "Apply now",
+      "cardCaption": "Learn your profession through hands-on lessons and real projects"
+    },
+    "stats": {
+      "s1": {
+        "value": "2500+",
+        "label": "Graduates"
+      },
+      "s2": {
+        "value": "40+",
+        "label": "Mentors"
+      },
+      "s3": {
+        "value": "85%",
+        "label": "Employment rate"
+      },
+      "s4": {
+        "value": "120+",
+        "label": "Partner companies"
+      }
+    },
+    "news": {
+      "title": "News",
+      "n1": {
+        "date": "October 15, 2026",
+        "title": "Enrollment for a new group is open",
+        "text": "Registration for the fall semester is ongoing."
+      },
+      "n2": {
+        "date": "October 2, 2026",
+        "title": "Open house day",
+        "text": "Come and get to know the academy up close."
+      },
+      "n3": {
+        "date": "September 20, 2026",
+        "title": "New corporate partnership",
+        "text": "We have started a training partnership with another company."
+      }
+    },
+    "cta": {
+      "title": "Start your career today",
+      "text": "Apply and our team will get in touch with you shortly.",
+      "button": "Apply now"
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "text": "Find answers to common questions about courses, enrolment and future opportunities.",
+    "apply": "Apply now",
+    "q1": { "question": "How can I apply for a course?", "answer": "Complete the application form on the website. Our education advisor will contact you shortly." },
+    "q2": { "question": "How long do the courses take?", "answer": "Depending on the program, courses last between 3 and 6 months. The exact duration appears on each course page." },
+    "q3": { "question": "Are the lessons practical?", "answer": "Yes. Lessons focus on real tasks, projects and regular mentor feedback." },
+    "q4": { "question": "Do graduates receive a certificate?", "answer": "Students who successfully complete a program receive a certificate and an academic transcript of their skills." }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have a question? Fill out the form or reach us directly.",
+    "address": "Address",
+    "addressValue": "1 Sample street, Baku",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Working hours",
+    "hoursValue": "Mon – Sat, 09:00 – 19:00",
+    "form": {
+      "name": "Full name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "submit": "Send",
+      "successTitle": "Thank you!",
+      "successText": "Your message has been received. We will contact you soon.",
+      "again": "Send another message",
+      "errors": {
+        "name": "Please enter your name",
+        "email": "Please enter a valid email address",
+        "phone": "Please enter a valid phone number",
+        "message": "Message must be at least 10 characters"
+      }
+    }
+  },
+  "footer": {
+    "phoneLabel": "Contact phone",
+    "addressLabel": "Address",
+    "address": "203B Nizami St, AF Business",
+    "mailLabel": "Mail",
+    "copyright": "© 2026 Container Academy All rights reserved.",
+    "columns": {
+      "col1": {
+        "title": "Academy",
+        "links": {
+          "l1": "About us",
+          "l2": "Our team",
+          "l3": "Mentors",
+          "l4": "Careers"
+        }
+      },
+      "col2": {
+        "title": "Corporate",
+        "links": {
+          "l1": "Corporate training",
+          "l2": "Partners",
+          "l3": "Custom programs"
+        }
+      },
+      "col3": {
+        "title": "Courses",
+        "links": {
+          "l1": "Frontend",
+          "l2": "Backend",
+          "l3": "UI/UX design",
+          "l4": "Data analytics",
+          "l5": "DevOps"
+        }
+      },
+      "col4": {
+        "title": "News",
+        "links": {
+          "l1": "Latest news",
+          "l2": "Events",
+          "l3": "Blog"
+        }
+      },
+      "col5": {
+        "title": "Contact",
+        "links": {
+          "l1": "Contact us",
+          "l2": "Apply now",
+          "l3": "FAQ"
+        }
+      }
+    }
+  }
+}
