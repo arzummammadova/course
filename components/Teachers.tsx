@@ -5,11 +5,13 @@ import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import "./Teachers.css";
+import { motion, useReducedMotion } from "motion/react";
 
 const teachers = ["t1", "t2", "t3", "t4", "t5", "t6"] as const;
 
 export default function Teachers() {
   const t = useTranslations("home.teachers");
+  const reduceMotion = useReducedMotion();
   const track = useRef<HTMLDivElement>(null);
   const [edges, setEdges] = useState({ start: true, end: false });
   useEffect(() => {
@@ -32,10 +34,10 @@ export default function Teachers() {
   return (
     <section className="teachers-section" aria-labelledby="teachers-title">
       <div className="teachers-inner">
-        <div className="teachers-heading">
+        <motion.div className="teachers-heading" initial={reduceMotion ? false : { opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .3 }} transition={{ duration: .6 }}>
           <h2 id="teachers-title" className="section-title">{t("title")} <span>{t("accent")}</span></h2>
           <Link href="/contact" className="teachers-apply"><Image src="/images/course-orbits.svg" alt="" fill sizes="320px" /><span>{t("apply")}</span></Link>
-        </div>
+        </motion.div>
         <div className="teachers-toolbar">
           <p>{t("demo")}</p>
           <div className="teachers-controls">
@@ -44,11 +46,11 @@ export default function Teachers() {
           </div>
         </div>
         <div id="teachers-track" ref={track} className="teachers-track" tabIndex={0} role="region" aria-label={t("list")}>
-          {teachers.map((key, index) => <article className="teacher-card" key={key}>
-            <div className="teacher-photo"><Image src={`/media/teacher-${index + 1}.jpg`} alt={t(`${key}.name`)} fill sizes="(max-width: 600px) 70vw, 300px" /></div>
+          {teachers.map((key, index) => <motion.article className="teacher-card" key={key} initial={reduceMotion ? false : { opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .2 }} transition={{ duration: .5, delay: reduceMotion ? 0 : Math.min(index * .07, .28) }}>
+            <div className="teacher-photo"><Image src={`/media/teacher-${index + 1}.jpg`} alt={t("photoAlt", { name: t(`${key}.name`) })} fill sizes="(max-width: 600px) 70vw, 300px" /></div>
             <h3>{t(`${key}.name`)}</h3>
             <p>{t(`${key}.role`)}</p>
-          </article>)}
+          </motion.article>)}
         </div>
       </div>
     </section>

@@ -1,6 +1,7 @@
 .future-section { padding-top: 28px; }
 .future-panel { position: relative; isolation: isolate; overflow: hidden; aspect-ratio: 817 / 652; margin: 0 auto; border-radius: 48px 48px 0 0; background: #191919; color: #fff; }
 .future-title { position: absolute; z-index: 2; top: 6.8%; left: 7.6%; max-width: 65%; margin: 0; }
+.future-title h2 { margin: 0; }
 .future-orbits { position: absolute; z-index: 1; top: 13.3%; left: -2%; width: 47%; height: auto; stroke: #fff; stroke-width: .6; opacity: .85; }
 .future-decoration { position: absolute; width: 10.5%; height: auto; color: #606060; opacity: .9; }
 .future-decoration-top { top: 1%; right: -1%; }
@@ -32,6 +33,12 @@
   .future-decoration-top { right: -4%; }
   .future-decoration-left { top: 55%; left: -5%; }
   .future-decoration-right { top: 77%; right: -5%; }
+}
+@media (max-width: 420px) {
+  .future-panel { min-height: 0; }
+  .future-gallery { grid-template-columns: 1fr; margin-top: 42px; }
+  .future-tile-two, .future-tile-four { margin-top: 0; }
+  .future-tile-three { aspect-ratio: 1.3; }
 }
 
 .future-bg { width: 100%; overflow: hidden; background: #191919; border-radius: 48px 48px 0 0; }

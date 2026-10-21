@@ -51,6 +51,11 @@
   .course-card-arrow { flex-basis: 18px; height: 18px; }
   .course-art { width: 100%; }
 }
+@media (max-width: 390px) {
+  .courses-grid { grid-template-columns: 1fr; }
+  .course-card { min-height: 300px; }
+  .course-art { width: 74%; }
+}
 @media (prefers-reduced-motion: reduce) {
   .course-card { transition: none; }
 }

@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 import Image from "next/image";
+import MotionReveal from "./MotionReveal";
 import "./Future.css";
 
 function Decoration({ className }: { className: string }) {
@@ -15,7 +16,7 @@ export default function Future() {
   return (
     <section className="future-section w-full" aria-labelledby="future-title">
       <div className="future-bg"><div className="future-panel mx-auto w-[90%] max-w-[1280px]">
-        <h2 id="future-title" className="section-title future-title">{t("title")}<br />{t("titleEnd")}</h2>
+        <MotionReveal className="future-title" direction="left"><h2 id="future-title" className="section-title">{t("title")}<br />{t("titleEnd")}</h2></MotionReveal>
         <svg className="future-orbits" viewBox="0 0 440 120" fill="none" aria-hidden="true">
           <ellipse cx="204" cy="59" rx="220" ry="46" transform="rotate(3 204 59)" />
           <ellipse cx="180" cy="62" rx="188" ry="45" transform="rotate(-2 180 62)" />
@@ -24,7 +25,7 @@ export default function Future() {
         <Decoration className="future-decoration future-decoration-top" />
         <Decoration className="future-decoration future-decoration-right" />
         <Decoration className="future-decoration future-decoration-left" />
-        <div className="future-gallery">
+        <MotionReveal className="future-gallery" delay={0.15}>
           <div className="future-tile future-tile-one"><Image src="/media/study-group.jpg" alt={t("groupAlt")} fill sizes="(max-width: 700px) 42vw, 400px" /><span className="future-caption">{t("practice")}</span></div>
           <div className="future-tile future-tile-two"><Image src="/media/study-library.jpg" alt={t("libraryAlt")} fill sizes="(max-width: 700px) 42vw, 430px" /></div>
           <div className="future-tile future-tile-three">
@@ -34,7 +35,7 @@ export default function Future() {
             </video>
           </div>
           <div className="future-tile future-tile-four"><Image src="/media/study-campus.jpg" alt={t("campusAlt")} fill sizes="(max-width: 700px) 42vw, 380px" /><span className="future-caption">{t("together")}</span></div>
-        </div>
+        </MotionReveal>
       </div>
     </div></section>
   );

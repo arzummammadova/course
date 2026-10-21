@@ -1,177 +1,183 @@
 {
   "meta": {
-    "title": "Container Academy",
-    "description": "Müasir peşələr üzrə praktiki təlimlər"
+    "title": "Container Academy — Bakıda İT və rəqəmsal peşə kursları",
+    "description": "Frontend, Backend, UI/UX dizayn, Data analitika, DevOps və rəqəmsal marketinq üzrə praktiki kurslar. Real layihələr, mentor dəstəyi və karyera yönləndirməsi. Pulsuz konsultasiyaya yazılın.",
+    "siteName": "Container Academy",
+    "keywords": "İT kursları Bakı, proqramlaşdırma kursu, frontend kursu, backend kursu, UI/UX dizayn kursu, data analitika kursu, DevOps kursu, rəqəmsal marketinq kursu, Container Academy",
+    "homeTitle": "İT və rəqəmsal peşə kursları",
+    "homeDescription": "Sıfırdan İT peşəsinə başlayın: praktiki dərslər, real layihələr, təcrübəli mentorlar və karyera dəstəyi. Ödənişi 6 aya qədər faizsiz bölün.",
+    "contactTitle": "Əlaqə",
+    "contactDescription": "Kurslar, qeydiyyat və ödəniş şərtləri haqqında sualınız var? Container Academy ilə əlaqə saxlayın və ya pulsuz konsultasiyaya yazılın.",
+    "ogImageAlt": "Container Academy — İT kursları"
   },
   "nav": {
     "academy": "Akademiya",
     "corporate": "Korporativ",
-    "training": "Tədris",
+    "training": "Kurslar",
     "news": "Xəbərlər",
     "contact": "Əlaqə",
     "apply": "Müraciət et",
-    "menu": "Menyu"
+    "menu": "Menyunu aç/bağla",
+    "home": "Container Academy — ana səhifə",
+    "language": "Dili dəyişin",
+    "mainNav": "Əsas menyu"
   },
   "home": {
     "future": {
-      "title": "Gələcəyinizi bizimlə",
-      "titleEnd": "qurun!",
+      "title": "Gələcəyinizi",
+      "titleEnd": "bizimlə qurun!",
       "groupAlt": "Birgə layihə üzərində işləyən tələbələr",
-      "libraryAlt": "Kitabxanada birlikdə öyrənən tələbələr",
+      "libraryAlt": "Kitabxanada birlikdə dərs oxuyan tələbələr",
       "campusAlt": "Kampusda noutbukla çalışan tələbələr",
-      "practice": "Birlikdə öyrən, tətbiq et",
+      "practice": "Komanda ilə öyrənin, birlikdə tətbiq edin",
       "together": "Yeni dostlar, yeni imkanlar",
-      "videoLabel": "Kitabxanada öyrənmə videosu"
+      "videoLabel": "Akademiyada dərs prosesindən video"
     },
     "teachers": {
-      "title": "Müəllimlərimiz səni",
-      "accent": "gözləməyə hazırdır!",
+      "title": "Sizi təcrübəli",
+      "accent": "mentorlar gözləyir!",
       "apply": "Müraciət et",
-      "demo": "Nümunə müəllim profilləri",
-      "previous": "Əvvəlki müəllimlər",
-      "next": "Növbəti müəllimlər",
-      "list": "Müəllim profilləri",
+      "demo": "Nümunə mentor profilləri",
+      "previous": "Əvvəlki mentorlar",
+      "next": "Növbəti mentorlar",
+      "list": "Mentorlar",
       "t1": {
         "name": "Elvin Məmmədov",
-        "role": "Frontend inkişafı · React və müasir veb texnologiyaları"
+        "role": "Frontend proqramlaşdırma: React və müasir veb texnologiyaları"
       },
       "t2": {
         "name": "Aysel Əliyeva",
-        "role": "UI/UX dizayn · Fikirdən istifadəçi təcrübəsinə"
+        "role": "UI/UX dizayn: ideyadan istifadəçi təcrübəsinə"
       },
       "t3": {
         "name": "Murad Həsənov",
-        "role": "Backend inkişafı · API və verilənlər bazaları"
+        "role": "Backend proqramlaşdırma: API və verilənlər bazaları"
       },
       "t4": {
         "name": "Nigar Rzayeva",
-        "role": "Data analitika · Məlumatdan nəticəyə"
+        "role": "Data analitika: məlumatdan nəticəyə"
       },
       "t5": {
         "name": "Orxan İsmayılov",
-        "role": "DevOps · Bulud texnologiyaları və avtomatlaşdırma"
+        "role": "DevOps: bulud texnologiyaları və avtomatlaşdırma"
       },
       "t6": {
         "name": "Ləman Quliyeva",
-        "role": "Rəqəmsal marketinq · Kreativ strategiyalar"
-      }
+        "role": "Rəqəmsal marketinq: kreativ strategiyalar"
+      },
+      "photoAlt": "{name}, mentor"
     },
     "application": {
-      "title": "Qoşulmaq üçün elə indi",
-      "accent": "formu doldur!",
-      "text": "Yeni bacarıqlar qazanmaq və karyeranı inkişaf etdirmək üçün məlumatlarını qeyd et. Məsləhətçimiz qısa zamanda səninlə əlaqə saxlayacaq.",
+      "title": "Öyrənməyə başlamaq üçün",
+      "accent": "ilk addımı atın!",
+      "text": "Formu doldurun: təhsil məsləhətçimiz sizə zəng edib maraqlarınıza uyğun kursu, dərs qrafikini və ödəniş şərtlərini izah edəcək. Müraciət sizi heç nəyə məcbur etmir.",
       "advisor": "Aysel Əliyeva",
       "advisorRole": "Təhsil məsləhətçisi",
       "form": {
-        "title": "Müraciət məlumatlarını daxil et",
+        "title": "Məlumatlarınızı qeyd edin",
         "name": "Adınız",
         "surname": "Soyadınız",
-        "phone": "Əlaqə nömrəniz",
-        "course": "Tədris sahəsi",
-        "submit": "Müraciət et",
-        "success": "Müraciətiniz qəbul edildi",
+        "phone": "Telefon nömrəniz",
+        "course": "Maraqlandığınız kurs",
+        "submit": "Müraciəti göndər",
+        "success": "Müraciətiniz qəbul edildi! Tezliklə sizinlə əlaqə saxlayacağıq.",
         "again": "Yeni müraciət"
-      }
+      },
+      "advisorAlt": "Təhsil məsləhətçisi Aysel Əliyeva"
     },
     "advantages": {
-      "title": "Container Academy-nin",
-      "accent": "üstünlükləri!",
+      "title": "Container Academy-də",
+      "accent": "nə qazanırsınız?",
       "a1": {
         "title": "Akademik transkript",
-        "text": "Bilik və bacarıqlarını ətraflı göstərən akademik sənəd"
+        "text": "Keçdiyiniz mövzuları və nəticələrinizi göstərən sənəd"
       },
       "a2": {
-        "title": "Praktiki tədris metodu",
-        "text": "Real tapşırıqlar və layihələr üzərində öyrənmə"
+        "title": "Praktiki tədris",
+        "text": "Hər mövzu real tapşırıq və layihə ilə möhkəmlənir"
       },
       "a3": {
         "title": "Final layihəsi",
-        "text": "Portfolio üçün peşəkar və təqdim edilə bilən layihə"
+        "text": "Portfolionuza əlavə edib işəgötürənə göstərə biləcəyiniz layihə"
       },
       "a4": {
         "title": "Karyera dəstəyi",
-        "text": "CV, müsahibə və iş axtarışı üçün istiqamətləndirmə"
+        "text": "CV, müsahibəyə hazırlıq və iş axtarışında yönləndirmə"
       },
       "a5": {
         "title": "Mentor dəstəyi",
-        "text": "Təcrübəli mütəxəssislərdən davamlı geribildirim"
+        "text": "Təcrübəli mütəxəssislərdən mütəmadi geribildirim"
       },
       "a6": {
         "title": "Beynəlxalq sertifikat",
-        "text": "Nailiyyətlərini təsdiqləyən tanınan sertifikat"
+        "text": "Proqramı uğurla bitirdiyinizi təsdiqləyən sertifikat"
       }
     },
     "hero": {
-      "badge": "Yeni qəbul başladı",
-      "title": "Bütün tədris proqramlarında ödənişləri 6 aya qədər faizsiz böl.",
-      "highlight": "Gələcəyini gözlətmə.",
-      "consultation": "Pulsuz <link>konsultasiyamıza</link> yazıl, dərslərlə daha yaxından tanış ol",
-      "subtitle": "Təcrübəli mütəxəssislərdən praktiki təlimlər, real layihələr və karyera dəstəyi — hamısı bir akademiyada.",
+      "badge": "Yeni qruplara qəbul davam edir",
+      "title": "İT peşəsinə real layihələrlə başlayın,",
+      "highlight": "ödənişi 6 aya qədər faizsiz bölün.",
+      "consultation": "Hansı istiqamətin sizə uyğun olduğunu bilmirsiniz? <link>Pulsuz konsultasiyaya</link> yazılın, birlikdə seçək.",
       "cta": "Müraciət et",
-      "secondary": "Kurslara bax",
-      "highlight": "Container Academy ilə",
-      "consultation": "<link>Pulsuz konsultasiya</link> üçün müraciət et"
+      "imageAlt": "Noutbukla gülümsəyən tələbə"
     },
     "features": {
-      "title": "Niyə biz?",
+      "title": "Niyə Container Academy?",
       "titleStart": "Niyə",
-      "titleAccent": "biz?",
-      "subtitle": "Tələbələrimizə və korporativ tərəfdaşlarımıza nəticəyə yönəlmiş təlim təklif edirik.",
+      "titleAccent": "Container Academy?",
+      "subtitle": "Burada nəzəriyyəni əzbərləmirsiniz: işəgötürənlərin axtardığı bacarıqları real tapşırıqlar üzərində qazanırsınız.",
       "f1": {
-        "title": "Praktiki yanaşma",
-        "text": "Dərslərin böyük hissəsi real tapşırıqlar və layihələr üzərində keçir."
+        "title": "Öyrəndiyinizi dərhal tətbiq edin",
+        "text": "Dərslərin böyük hissəsi praktikadır: hər mövzunu real tapşırıq və layihə ilə möhkəmləndirirsiniz."
       },
       "f2": {
-        "title": "Peşəkar mentorlar",
-        "text": "Sahəsində illərlə təcrübəsi olan mütəxəssislər sizə rəhbərlik edir."
+        "title": "Sahənin praktiklərindən öyrənin",
+        "text": "Mentorlarınız sahədə çalışan mütəxəssislərdir və suallarınıza real iş təcrübəsi ilə cavab verirlər."
       },
       "f3": {
-        "title": "Korporativ təlimlər",
-        "text": "Şirkətlər üçün komandanın ehtiyacına uyğun fərdi proqramlar hazırlayırıq."
+        "title": "Şirkətlər üçün korporativ təlimlər",
+        "text": "Komandanızın ehtiyacına uyğun fərdi təlim proqramı hazırlayırıq."
       }
     },
     "courses": {
-      "heading": "Hansı sahəni öyrənmək",
-      "headingAccent": "ən böyük arzundur?",
-      "apply": "Müraciət et",
-      "cardCaption": "növbəti mərhələyə bizimlə keç",
+      "heading": "Hansı peşəni",
+      "headingAccent": "öyrənmək istəyirsiniz?",
+      "apply": "Kurs seçməkdə kömək alın",
+      "cardCaption": "Praktiki dərslər və real layihələr",
       "title": "Tədris proqramları",
       "subtitle": "Ən çox tələb olunan istiqamətlər üzrə kurslar.",
       "more": "Ətraflı",
       "c1": {
-        "title": "Frontend inkişaf",
-        "text": "HTML, CSS, JavaScript, React və Next.js ilə müasir veb tətbiqlər.",
+        "title": "Frontend proqramlaşdırma",
+        "text": "HTML, CSS, JavaScript, React və Next.js ilə müasir veb saytlar qurun.",
         "duration": "6 ay"
       },
       "c2": {
-        "title": "Backend inkişaf",
-        "text": "Node.js, verilənlər bazaları və API dizaynı.",
+        "title": "Backend proqramlaşdırma",
+        "text": "Node.js, verilənlər bazaları və API-lərlə saytların “arxa tərəfini” yaradın.",
         "duration": "6 ay"
       },
       "c3": {
         "title": "UI/UX dizayn",
-        "text": "İstifadəçi araşdırması, Figma və interfeys dizaynı.",
+        "text": "İstifadəçi araşdırması və Figma ilə rahat, gözəl interfeyslər dizayn edin.",
         "duration": "4 ay"
       },
       "c4": {
         "title": "Data analitika",
-        "text": "Excel, SQL, Python və vizuallaşdırma alətləri.",
+        "text": "Excel, SQL və Python ilə məlumatı təhlil edib qərarlara çevirin.",
         "duration": "5 ay"
       },
       "c5": {
         "title": "Rəqəmsal marketinq",
-        "text": "SMM, SEO, reklam kampaniyaları və analitika.",
+        "text": "SMM, SEO, reklam kampaniyaları və analitika ilə brendləri böyüdün.",
         "duration": "3 ay"
       },
       "c6": {
         "title": "DevOps və konteynerlər",
-        "text": "Docker, Kubernetes və CI/CD prosesləri.",
+        "text": "Docker, Kubernetes və CI/CD ilə proqramları avtomatik qurub yerləşdirin.",
         "duration": "5 ay"
       },
-      "heading": "Tədris",
-      "headingAccent": "proqramlarımız",
-      "apply": "Müraciət et",
-      "cardCaption": "Praktiki dərslər və real layihələrlə peşəni öyrən"
+      "durationLabel": "Müddət"
     },
     "stats": {
       "s1": {
@@ -192,16 +198,16 @@
       }
     },
     "news": {
-      "title": "Xəbərlər",
+      "title": "Xəbərlər və tədbirlər",
       "n1": {
         "date": "15 oktyabr 2026",
-        "title": "Yeni qrupa qəbul başladı",
-        "text": "Payız semestri üçün qeydiyyat davam edir."
+        "title": "Yeni qruplara qəbul başladı",
+        "text": "Payız qrupları üçün qeydiyyat davam edir. Yerinizi indidən ayırın."
       },
       "n2": {
         "date": "2 oktyabr 2026",
         "title": "Açıq qapı günü",
-        "text": "Akademiyanı yaxından tanımaq üçün sizi gözləyirik."
+        "text": "Akademiyaya gəlin, mentorlarla tanış olun və suallarınızı birbaşa verin."
       },
       "n3": {
         "date": "20 sentyabr 2026",
@@ -210,25 +216,49 @@
       }
     },
     "cta": {
-      "title": "Karyerana bu gün başla",
-      "text": "Müraciət et, komandamız səninlə qısa zamanda əlaqə saxlasın.",
+      "title": "Karyeranıza bu gün başlayın",
+      "text": "Müraciət edin, komandamız qısa zamanda sizinlə əlaqə saxlayıb bütün suallarınızı cavablandırsın.",
       "button": "Müraciət et"
     }
   },
   "faq": {
     "title": "Tez-tez verilən suallar",
-    "text": "Tədris, qeydiyyat və gələcək imkanlar barədə ən çox verilən sualların cavablarını burada tapa bilərsiniz.",
-    "apply": "Müraciət et",
-    "q1": { "question": "Tədris proqramlarına necə müraciət edə bilərəm?", "answer": "Saytdakı müraciət formasını doldurun. Təhsil məsləhətçimiz qısa müddətdə sizinlə əlaqə saxlayacaq." },
-    "q2": { "question": "Tədris proqramları nə qədər davam edir?", "answer": "Proqramdan asılı olaraq tədris müddəti 3–6 ay arasında dəyişir. Dəqiq müddət seçdiyiniz proqramın səhifəsində göstərilir." },
-    "q3": { "question": "Dərslər praktiki şəkildə keçirilir?", "answer": "Bəli. Dərslər real tapşırıqlar, layihələr və mentor geribildirimi üzərində qurulur." },
-    "q4": { "question": "Məzunlara sertifikat təqdim olunur?", "answer": "Proqramı uğurla tamamlayan tələbələrə sertifikat və bacarıqlarını göstərən akademik transkript təqdim edilir." }
+    "text": "Kurslar, qeydiyyat, ödəniş və karyera imkanları haqqında ən çox soruşulan suallar. Cavabı tapmadınız? Bizə yazın.",
+    "apply": "Sual verin",
+    "q1": {
+      "question": "Kursa necə müraciət edə bilərəm?",
+      "answer": "Saytdakı müraciət formunu doldurun. Təhsil məsləhətçimiz qısa zamanda sizinlə əlaqə saxlayıb növbəti addımları izah edəcək."
+    },
+    "q2": {
+      "question": "Kurslar nə qədər davam edir?",
+      "answer": "Proqramdan asılı olaraq tədris müddəti 3–6 ay arasındadır. Hər kursun müddəti kurs kartında göstərilib."
+    },
+    "q3": {
+      "question": "Əvvəlcədən bilik və ya təcrübə lazımdır?",
+      "answer": "Əksər proqramlar sıfırdan başlayır. Konsultasiyada səviyyənizə uyğun proqramı birlikdə seçirik."
+    },
+    "q4": {
+      "question": "Kursu bitirəndə sertifikat verilir?",
+      "answer": "Bəli. Proqramı uğurla tamamlayanlara sertifikat və bacarıqlarını göstərən akademik transkript təqdim edilir."
+    },
+    "q5": {
+      "question": "Ödənişi hissə-hissə etmək olar?",
+      "answer": "Bəli, ödənişi 6 aya qədər faizsiz bölə bilərsiniz. Dəqiq qiymət və mövcud endirimlər barədə məsləhətçimiz məlumat verəcək."
+    },
+    "q6": {
+      "question": "Dərslər hansı qrafiklə keçirilir?",
+      "answer": "Dərs günləri və saatları qrupdan asılıdır. Müraciət etdikdən sonra sizə uyğun qrupu təklif edirik."
+    },
+    "q7": {
+      "question": "Kursdan sonra iş tapmağa kömək edirsiniz?",
+      "answer": "Karyera dəstəyi çərçivəsində CV və portfolio hazırlamaqda, müsahibələrə hazırlaşmaqda və iş axtarışında sizə yol göstəririk."
+    }
   },
   "contact": {
-    "title": "Əlaqə",
-    "subtitle": "Sualınız var? Formu doldurun və ya bizimlə birbaşa əlaqə saxlayın.",
+    "title": "Bizimlə əlaqə",
+    "subtitle": "Kurslar, qiymətlər və ya qeydiyyat haqqında sualınız var? Formu doldurun və ya bizə zəng edin, məmnuniyyətlə kömək edərik.",
     "address": "Ünvan",
-    "addressValue": "Bakı şəhəri, nümunə küçəsi 1",
+    "addressValue": "Nizami küç. 203B, AF Business, Bakı",
     "phone": "Telefon",
     "email": "E-poçt",
     "hours": "İş saatları",
@@ -236,9 +266,9 @@
     "form": {
       "name": "Ad, soyad",
       "email": "E-poçt",
-      "phone": "Telefon",
-      "message": "Mesaj",
-      "submit": "Göndər",
+      "phone": "Telefon (istəyə bağlı)",
+      "message": "Sualınız və ya mesajınız",
+      "submit": "Mesajı göndər",
       "successTitle": "Təşəkkür edirik!",
       "successText": "Mesajınız qəbul olundu. Tezliklə sizinlə əlaqə saxlayacağıq.",
       "again": "Yeni mesaj göndər",
@@ -246,16 +276,18 @@
         "name": "Adınızı daxil edin",
         "email": "Düzgün e-poçt ünvanı daxil edin",
         "phone": "Düzgün telefon nömrəsi daxil edin",
-        "message": "Mesaj ən azı 10 simvol olmalıdır"
+        "message": "Mesaj ən azı 10 simvoldan ibarət olmalıdır"
       }
-    }
+    },
+    "infoTitle": "Əlaqə məlumatları",
+    "formTitle": "Bizə yazın"
   },
   "footer": {
-    "phoneLabel": "Əlaqə Telefon",
+    "phoneLabel": "Telefon",
     "addressLabel": "Ünvan",
-    "address": "Nizami k. 203B, AF Business",
-    "mailLabel": "Mail",
-    "copyright": "© 2026 Container Academy Bütün hüquqlar qorunur.",
+    "address": "Nizami küç. 203B, AF Business",
+    "mailLabel": "E-poçt",
+    "copyright": "© 2026 Container Academy. Bütün hüquqlar qorunur.",
     "columns": {
       "col1": {
         "title": "Akademiya",
@@ -300,6 +332,7 @@
           "l3": "FAQ"
         }
       }
-    }
+    },
+    "social": "Container Academy {name} səhifəsində"
   }
 }

@@ -16,5 +16,8 @@ html {
 body {
   background: var(--color-surface);
   color: var(--color-dark);
+  overflow-x: clip;
 }
+
+img, video, svg { max-width: 100%; }
 

@@ -43,6 +43,14 @@
   .hero-badge { font-size: 13px; }
 }
 
+@media (min-width: 701px) and (max-width: 850px) {
+  .hero-stage { min-height: 410px; }
+  .hero-copy { width: 64%; padding-left: 5%; }
+  .hero-copy h1 { font-size: 27px; }
+  .hero-student { width: 46%; }
+  .hero-consultation { width: 38%; padding: 20px; }
+}
+
 @media (max-width: 700px) {
   .academy-hero { margin-top: 18px; padding: 28px 0 12px; }
   .hero-stage { min-height: 0; display: flex; flex-direction: column; }
@@ -59,4 +67,12 @@
   .hero-curve-bottom { width: 55%; }
   .hero-blocks-center { left: 8%; top: 53%; width: 28%; }
   .hero-blocks-top { width: 35%; right: -12%; }
+}
+
+@media (max-width: 390px) {
+  .academy-hero { margin-top: 10px; }
+  .hero-copy { padding-inline: 20px; }
+  .hero-copy h1 { font-size: 24px; }
+  .hero-student { width: 95%; }
+  .hero-consultation { width: calc(100% - 12px); padding: 20px 16px; }
 }

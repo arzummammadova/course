@@ -1,7 +1,14 @@
 {
   "meta": {
-    "title": "Container Academy",
-    "description": "Hands-on training for modern professions"
+    "title": "Container Academy — IT and digital career courses in Baku",
+    "description": "Hands-on courses in Frontend, Backend, UI/UX design, Data analytics, DevOps and digital marketing. Real projects, mentor support and career guidance. Book a free consultation.",
+    "siteName": "Container Academy",
+    "keywords": "IT courses Baku, coding bootcamp Azerbaijan, frontend course, backend course, UI/UX design course, data analytics course, DevOps course, digital marketing course, Container Academy",
+    "homeTitle": "IT and digital career courses",
+    "homeDescription": "Start an IT career from scratch: hands-on lessons, real projects, experienced mentors and career support. Split your payment into up to 6 interest-free installments.",
+    "contactTitle": "Contact",
+    "contactDescription": "Questions about courses, enrollment or payment? Get in touch with Container Academy or book a free consultation.",
+    "ogImageAlt": "Container Academy — IT courses"
   },
   "nav": {
     "academy": "Academy",
@@ -10,168 +17,167 @@
     "news": "News",
     "contact": "Contact",
     "apply": "Apply now",
-    "menu": "Menu"
+    "menu": "Toggle menu",
+    "home": "Container Academy — home",
+    "language": "Change language",
+    "mainNav": "Main navigation"
   },
   "home": {
     "future": {
       "title": "Build your future",
       "titleEnd": "with us!",
-      "groupAlt": "Students working together",
-      "libraryAlt": "Students learning in a library",
-      "campusAlt": "Students working on campus",
-      "practice": "Learn and practise together",
+      "groupAlt": "Students working together on a project",
+      "libraryAlt": "Students studying together in a library",
+      "campusAlt": "Students working on laptops on campus",
+      "practice": "Learn as a team, practise together",
       "together": "New friends, new opportunities",
-      "videoLabel": "Learning in a library video"
+      "videoLabel": "Video of a class at the academy"
     },
     "teachers": {
-      "title": "Our teachers are",
-      "accent": "ready to meet you!",
+      "title": "Experienced mentors",
+      "accent": "are waiting for you!",
       "apply": "Apply now",
-      "demo": "Demo teacher profiles",
-      "previous": "Previous teachers",
-      "next": "Next teachers",
-      "list": "Teacher profiles",
+      "demo": "Sample mentor profiles",
+      "previous": "Previous mentors",
+      "next": "Next mentors",
+      "list": "Mentors",
       "t1": {
         "name": "Elvin Mammadov",
-        "role": "Frontend development · React and modern web technologies"
+        "role": "Frontend development: React and modern web technologies"
       },
       "t2": {
         "name": "Aysel Aliyeva",
-        "role": "UI/UX design · From ideas to user experiences"
+        "role": "UI/UX design: from idea to user experience"
       },
       "t3": {
         "name": "Murad Hasanov",
-        "role": "Backend development · APIs and databases"
+        "role": "Backend development: APIs and databases"
       },
       "t4": {
         "name": "Nigar Rzayeva",
-        "role": "Data analytics · From data to insights"
+        "role": "Data analytics: from data to results"
       },
       "t5": {
         "name": "Orkhan Ismayilov",
-        "role": "DevOps · Cloud and automation"
+        "role": "DevOps: cloud technologies and automation"
       },
       "t6": {
         "name": "Laman Guliyeva",
-        "role": "Digital marketing · Creative strategies"
-      }
+        "role": "Digital marketing: creative strategies"
+      },
+      "photoAlt": "{name}, mentor"
     },
     "application": {
-      "title": "Join us today —",
-      "accent": "fill out the form!",
-      "text": "Share your details to gain new skills and advance your career. Our education advisor will contact you shortly.",
+      "title": "Take the first step",
+      "accent": "towards learning!",
+      "text": "Fill in the form: our education advisor will call you and explain the right course, the class schedule and payment options for you. Applying doesn’t commit you to anything.",
       "advisor": "Aysel Aliyeva",
       "advisorRole": "Education advisor",
       "form": {
-        "title": "Enter your application details",
+        "title": "Leave your details",
         "name": "First name",
         "surname": "Last name",
         "phone": "Phone number",
-        "course": "Course area",
-        "submit": "Apply now",
-        "success": "Your application has been received",
+        "course": "Course you’re interested in",
+        "submit": "Send application",
+        "success": "Application received! We’ll be in touch soon.",
         "again": "New application"
-      }
+      },
+      "advisorAlt": "Education advisor Aysel Aliyeva"
     },
     "advantages": {
-      "title": "Container Academy",
-      "accent": "advantages!",
+      "title": "What you get",
+      "accent": "at Container Academy",
       "a1": {
         "title": "Academic transcript",
-        "text": "A detailed record of your skills and achievements"
+        "text": "A document showing the topics you covered and your results"
       },
       "a2": {
-        "title": "Practical learning",
-        "text": "Learn through real tasks and projects"
+        "title": "Hands-on learning",
+        "text": "Every topic is reinforced with real tasks and projects"
       },
       "a3": {
         "title": "Final project",
-        "text": "A professional project ready for your portfolio"
+        "text": "A project for your portfolio that you can show employers"
       },
       "a4": {
         "title": "Career support",
-        "text": "Guidance for your CV, interviews and job search"
+        "text": "Help with your CV, interview prep and job search"
       },
       "a5": {
         "title": "Mentor support",
-        "text": "Continuous feedback from experienced specialists"
+        "text": "Regular feedback from experienced professionals"
       },
       "a6": {
         "title": "International certificate",
-        "text": "A recognised certificate validating your success"
+        "text": "A certificate confirming you completed the program"
       }
     },
     "hero": {
-      "badge": "Enrollment is open",
-      "title": "Split payments for all programs over up to 6 months, interest free.",
-      "highlight": "Don’t put your future on hold.",
-      "consultation": "Book a free <link>consultation</link> and get to know our classes",
-      "subtitle": "Hands-on training from experienced professionals, real projects and career support — all in one academy.",
+      "badge": "Enrollment for new groups is open",
+      "title": "Start your IT career with real projects,",
+      "highlight": "and split the payment over up to 6 months, interest-free.",
+      "consultation": "Not sure which path suits you? Book a <link>free consultation</link> and we’ll choose together.",
       "cta": "Apply now",
-      "secondary": "View courses",
-      "highlight": "with Container Academy",
-      "consultation": "Apply for a <link>free consultation</link>"
+      "imageAlt": "Smiling student with a laptop"
     },
     "features": {
-      "title": "Why us?",
-      "titleStart": "Why choose",
-      "titleAccent": "us?",
-      "subtitle": "We offer results-driven training to our students and corporate partners.",
+      "title": "Why Container Academy?",
+      "titleStart": "Why",
+      "titleAccent": "Container Academy?",
+      "subtitle": "You don’t memorise theory here: you build the skills employers look for by working on real tasks.",
       "f1": {
-        "title": "Practical approach",
-        "text": "Most lessons are built around real tasks and projects."
+        "title": "Apply what you learn right away",
+        "text": "Most lessons are practice: every topic is reinforced with a real task or project."
       },
       "f2": {
-        "title": "Expert mentors",
-        "text": "Professionals with years of industry experience guide you."
+        "title": "Learn from industry practitioners",
+        "text": "Your mentors work in the field and answer your questions from real experience."
       },
       "f3": {
-        "title": "Corporate training",
-        "text": "We design custom programs tailored to your team's needs."
+        "title": "Corporate training for companies",
+        "text": "We build custom training programs tailored to your team’s needs."
       }
     },
     "courses": {
-      "heading": "What would you",
-      "headingAccent": "love to learn?",
-      "apply": "Apply now",
-      "cardCaption": "take the next step with us",
+      "heading": "Which profession",
+      "headingAccent": "do you want to learn?",
+      "apply": "Get help choosing a course",
+      "cardCaption": "Hands-on lessons and real projects",
       "title": "Programs",
       "subtitle": "Courses in the most in-demand fields.",
       "more": "Learn more",
       "c1": {
         "title": "Frontend development",
-        "text": "Modern web apps with HTML, CSS, JavaScript, React and Next.js.",
+        "text": "Build modern websites with HTML, CSS, JavaScript, React and Next.js.",
         "duration": "6 months"
       },
       "c2": {
         "title": "Backend development",
-        "text": "Node.js, databases and API design.",
+        "text": "Create the server side of apps with Node.js, databases and APIs.",
         "duration": "6 months"
       },
       "c3": {
         "title": "UI/UX design",
-        "text": "User research, Figma and interface design.",
+        "text": "Design clear, beautiful interfaces with user research and Figma.",
         "duration": "4 months"
       },
       "c4": {
         "title": "Data analytics",
-        "text": "Excel, SQL, Python and visualization tools.",
+        "text": "Analyse data with Excel, SQL and Python and turn it into decisions.",
         "duration": "5 months"
       },
       "c5": {
         "title": "Digital marketing",
-        "text": "SMM, SEO, ad campaigns and analytics.",
+        "text": "Grow brands with SMM, SEO, ad campaigns and analytics.",
         "duration": "3 months"
       },
       "c6": {
-        "title": "DevOps & containers",
-        "text": "Docker, Kubernetes and CI/CD pipelines.",
+        "title": "DevOps and containers",
+        "text": "Build and deploy software automatically with Docker, Kubernetes and CI/CD.",
         "duration": "5 months"
       },
-      "heading": "Our",
-      "headingAccent": "programs",
-      "apply": "Apply now",
-      "cardCaption": "Learn your profession through hands-on lessons and real projects"
+      "durationLabel": "Duration"
     },
     "stats": {
       "s1": {
@@ -192,55 +198,79 @@
       }
     },
     "news": {
-      "title": "News",
+      "title": "News and events",
       "n1": {
-        "date": "October 15, 2026",
-        "title": "Enrollment for a new group is open",
-        "text": "Registration for the fall semester is ongoing."
+        "date": "15 October 2026",
+        "title": "Enrollment for new groups is open",
+        "text": "Registration for autumn groups is underway. Reserve your place now."
       },
       "n2": {
-        "date": "October 2, 2026",
-        "title": "Open house day",
-        "text": "Come and get to know the academy up close."
+        "date": "2 October 2026",
+        "title": "Open day",
+        "text": "Visit the academy, meet the mentors and ask your questions in person."
       },
       "n3": {
-        "date": "September 20, 2026",
+        "date": "20 September 2026",
         "title": "New corporate partnership",
-        "text": "We have started a training partnership with another company."
+        "text": "We’ve started a training partnership with another company."
       }
     },
     "cta": {
       "title": "Start your career today",
-      "text": "Apply and our team will get in touch with you shortly.",
+      "text": "Apply and our team will contact you shortly to answer all your questions.",
       "button": "Apply now"
     }
   },
   "faq": {
     "title": "Frequently asked questions",
-    "text": "Find answers to common questions about courses, enrolment and future opportunities.",
-    "apply": "Apply now",
-    "q1": { "question": "How can I apply for a course?", "answer": "Complete the application form on the website. Our education advisor will contact you shortly." },
-    "q2": { "question": "How long do the courses take?", "answer": "Depending on the program, courses last between 3 and 6 months. The exact duration appears on each course page." },
-    "q3": { "question": "Are the lessons practical?", "answer": "Yes. Lessons focus on real tasks, projects and regular mentor feedback." },
-    "q4": { "question": "Do graduates receive a certificate?", "answer": "Students who successfully complete a program receive a certificate and an academic transcript of their skills." }
+    "text": "The most common questions about courses, enrollment, payment and career opportunities. Didn’t find your answer? Write to us.",
+    "apply": "Ask a question",
+    "q1": {
+      "question": "How do I apply for a course?",
+      "answer": "Fill in the application form on the website. Our education advisor will contact you shortly and explain the next steps."
+    },
+    "q2": {
+      "question": "How long do the courses last?",
+      "answer": "Depending on the program, courses last 3–6 months. Each course card shows its duration."
+    },
+    "q3": {
+      "question": "Do I need prior knowledge or experience?",
+      "answer": "Most programs start from scratch. During the consultation we’ll pick a program that matches your level."
+    },
+    "q4": {
+      "question": "Will I get a certificate?",
+      "answer": "Yes. Students who successfully complete the program receive a certificate and an academic transcript showing their skills."
+    },
+    "q5": {
+      "question": "Can I pay in installments?",
+      "answer": "Yes, you can split the payment into up to 6 interest-free installments. Our advisor will tell you the exact price and any current discounts."
+    },
+    "q6": {
+      "question": "What is the class schedule?",
+      "answer": "Class days and times depend on the group. After you apply, we’ll offer you a group that fits your schedule."
+    },
+    "q7": {
+      "question": "Do you help with finding a job after the course?",
+      "answer": "As part of career support, we help you prepare your CV and portfolio, get ready for interviews and guide your job search."
+    }
   },
   "contact": {
-    "title": "Contact",
-    "subtitle": "Have a question? Fill out the form or reach us directly.",
+    "title": "Contact us",
+    "subtitle": "Questions about courses, prices or enrollment? Fill in the form or give us a call, we’re happy to help.",
     "address": "Address",
-    "addressValue": "1 Sample street, Baku",
+    "addressValue": "203B Nizami St, AF Business, Baku",
     "phone": "Phone",
     "email": "Email",
-    "hours": "Working hours",
+    "hours": "Opening hours",
     "hoursValue": "Mon – Sat, 09:00 – 19:00",
     "form": {
       "name": "Full name",
       "email": "Email",
-      "phone": "Phone",
-      "message": "Message",
-      "submit": "Send",
+      "phone": "Phone (optional)",
+      "message": "Your question or message",
+      "submit": "Send message",
       "successTitle": "Thank you!",
-      "successText": "Your message has been received. We will contact you soon.",
+      "successText": "Your message has been received. We’ll get back to you soon.",
       "again": "Send another message",
       "errors": {
         "name": "Please enter your name",
@@ -248,14 +278,16 @@
         "phone": "Please enter a valid phone number",
         "message": "Message must be at least 10 characters"
       }
-    }
+    },
+    "infoTitle": "Contact details",
+    "formTitle": "Write to us"
   },
   "footer": {
-    "phoneLabel": "Contact phone",
+    "phoneLabel": "Phone",
     "addressLabel": "Address",
     "address": "203B Nizami St, AF Business",
-    "mailLabel": "Mail",
-    "copyright": "© 2026 Container Academy All rights reserved.",
+    "mailLabel": "Email",
+    "copyright": "© 2026 Container Academy. All rights reserved.",
     "columns": {
       "col1": {
         "title": "Academy",
@@ -300,6 +332,7 @@
           "l3": "FAQ"
         }
       }
-    }
+    },
+    "social": "Container Academy on {name}"
   }
 }

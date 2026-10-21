@@ -41,8 +41,8 @@ export default function Footer() {
           </Link>
           <div className="flex items-center gap-5">
             {socials.map(({ name, Icon, href }) => (
-              <a key={name} href={href} aria-label={name} className="text-white transition hover:text-accent">
-                <Icon size={20} />
+              <a key={name} href={href} aria-label={t("social", { name })} className="text-white transition hover:text-accent">
+                <Icon size={20} aria-hidden="true" />
               </a>
             ))}
           </div>
@@ -52,7 +52,7 @@ export default function Footer() {
           {cards.map(({ Icon, label, value, href }) => {
             const body = (
               <>
-                <Icon size={24} className="shrink-0 text-accent" />
+                <Icon size={24} className="shrink-0 text-accent" aria-hidden="true" />
                 <div>
                   <p className="text-xs text-[#9CA3AF]">{label}</p>
                   <p className="mt-1 text-[13px] text-white">{value}</p>
@@ -71,7 +71,7 @@ export default function Footer() {
         <div className="mt-12 grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
           {columns.map((col) => (
             <div key={col.key}>
-              <h3 className="text-[15px] font-semibold text-white">{t(`columns.${col.key}.title`)}</h3>
+              <h2 className="text-[15px] font-semibold text-white">{t(`columns.${col.key}.title`)}</h2>
               <ul className="mt-4 space-y-1.5">
                 {col.links.map(([lk, href]) => (
                   <li key={lk}>

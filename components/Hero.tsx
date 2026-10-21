@@ -2,6 +2,7 @@ import "./Hero.css";
 import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import MotionReveal from "./MotionReveal";
 
 function Blocks({ className }: { className: string }) {
   return (
@@ -32,23 +33,23 @@ export default function Hero() {
           <Blocks className="hero-blocks hero-blocks-top" />
           <Blocks className="hero-blocks hero-blocks-bottom" />
         </div>
-        <div className="hero-copy">
+        <MotionReveal className="hero-copy" direction="left">
           <p className="hero-badge">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" strokeWidth="1.7" /><path d="M12 7v5l3 2" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /></svg>
             {t("badge")}
           </p>
           <h1 id="hero-title">{t("title")} <span>{t("highlight")}</span></h1>
-        </div>
+        </MotionReveal>
         <div className="hero-student">
-          <Image src="/telebe.png" alt="" width={1066} height={1118} priority sizes="(max-width: 700px) 85vw, 47vw" />
+          <Image src="/telebe.png" alt={t("imageAlt")} width={1066} height={1118} priority sizes="(max-width: 700px) 85vw, 47vw" />
         </div>
-        <div className="hero-consultation">
+        <MotionReveal className="hero-consultation" direction="right" delay={0.2}>
           <p>{t.rich("consultation", { link: (chunks) => <Link href="/contact">{chunks}</Link> })}</p>
           <Link href="/contact" className="hero-button">
             {t("cta")}
             <span aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="m6 4 4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
           </Link>
-        </div>
+        </MotionReveal>
       </div></div>
     </section>
   );

@@ -7,8 +7,10 @@ import { routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Faq from "@/components/Faq";
+import { SITE_URL, SITE_NAME, localeAlternates } from "@/lib/seo";
 import "../globals.css";
 import "@/components/SectionTitle.css";
+import "@/components/Base.css";
 
 const poppins = Poppins({
   subsets: ["latin", "latin-ext"],
@@ -33,7 +35,17 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
-  return { title: t("title"), description: t("description") };
+  return {
+    metadataBase: new URL(SITE_URL),
+    title: { default: t("title"), template: `%s | ${SITE_NAME}` },
+    description: t("description"),
+    keywords: t("keywords").split(",").map((k) => k.trim()),
+    applicationName: SITE_NAME,
+    alternates: localeAlternates(locale),
+    openGraph: { type: "website", siteName: SITE_NAME, title: t("title"), description: t("description"), url: `/${locale}` },
+    twitter: { card: "summary_large_image", title: t("title"), description: t("description") },
+    robots: { index: true, follow: true },
+  };
 }
 
 export default async function LocaleLayout({

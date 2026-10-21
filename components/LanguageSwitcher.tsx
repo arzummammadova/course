@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, useTransition } from "react";
-import { useLocale } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { FiChevronDown } from "react-icons/fi";
 import { AZ, GB, RU } from "country-flag-icons/react/3x2";
@@ -17,6 +17,7 @@ function Flag({ locale, className = "" }: { locale: Locale; className?: string }
 
 export default function LanguageSwitcher() {
   const locale = useLocale() as Locale;
+  const t = useTranslations("nav");
   const router = useRouter();
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -46,11 +47,11 @@ export default function LanguageSwitcher() {
         disabled={isPending}
         aria-haspopup="listbox"
         aria-expanded={open}
-        aria-label={names[locale]}
+        aria-label={`${t("language")}: ${names[locale]}`}
         className="flex items-center gap-1 rounded-lg px-2 py-2 text-sm font-medium text-dark hover:text-primary"
       >
         <Flag locale={locale} />
-        <FiChevronDown size={14} className={`transition-transform ${open ? "rotate-180" : ""}`} />
+        <FiChevronDown size={14} aria-hidden="true" className={`transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
       {open && (
         <ul role="listbox" className="absolute right-0 z-50 mt-2 w-44 overflow-hidden rounded-xl bg-white py-1 shadow-lg ring-1 ring-black/5">
