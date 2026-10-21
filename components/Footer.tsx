@@ -16,7 +16,7 @@ const columns = [
   { key: "col2", links: [["l1", "/#corporate"], ["l2", "/#corporate"], ["l3", "/#corporate"]] },
   { key: "col3", links: [["l1", "/#courses"], ["l2", "/#courses"], ["l3", "/#courses"], ["l4", "/#courses"], ["l5", "/#courses"]] },
   { key: "col4", links: [["l1", "/#news"], ["l2", "/#news"], ["l3", "/#news"]] },
-  { key: "col5", links: [["l1", "/contact"], ["l2", "/contact"], ["l3", "/contact"]] },
+  { key: "col5", links: [["l1", "/contact"], ["l2", "/contact"], ["l3", "/faq"]] },
 ] as const;
 
 export default function Footer() {

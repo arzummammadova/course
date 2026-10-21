@@ -6,7 +6,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import Faq from "@/components/Faq";
 import { SITE_URL, SITE_NAME, localeAlternates } from "@/lib/seo";
 import "../globals.css";
 import "@/components/SectionTitle.css";
@@ -65,7 +64,6 @@ export default async function LocaleLayout({
         <NextIntlClientProvider>
           <Header />
           <main className="flex-1">{children}</main>
-          <Faq />
           <Footer />
         </NextIntlClientProvider>
       </body>

@@ -26,3 +26,8 @@
 @media (max-width: 850px) { .faq-panel { grid-template-columns: 1fr; gap: 42px; padding: 48px 7%; } .faq-intro a { margin-top: 10px; } }
 @media (max-width: 540px) { .faq-section { padding: 56px 20px 48px; } .faq-panel { padding: 34px 20px; border-radius: 25px; } .faq-intro p { font-size: 13px; } .faq-intro a { width: 100%; min-height: 44px; } .faq-list { gap: 12px; } .faq-list summary { padding: 14px; font-size: 12px; } .faq-list details > p { padding: 0 39px; font-size: 12px; } .faq-orbit { opacity: .6; } }
 @media (max-width: 360px) { .faq-section { padding-inline: 12px; } .faq-panel { padding-inline: 14px; } .faq-list summary { gap: 6px; padding-inline: 11px; } .faq-list details > p { padding-inline: 32px 18px; } }
+
+.faq-all { display: inline-flex; align-items: center; gap: 10px; align-self: flex-end; color: #1b63ed; font-size: 14px; font-weight: 600; }
+.faq-all span { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: #1b63ed; color: #fff; font-size: 18px; line-height: 1; transition: transform .2s; }
+.faq-all:hover span { transform: rotate(90deg); }
+.faq-all:focus-visible { outline: 3px solid #1b63ed; outline-offset: 3px; border-radius: 8px; }

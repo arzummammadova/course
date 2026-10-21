@@ -5,12 +5,13 @@ import Future from "@/components/Future";
 import Teachers from "@/components/Teachers";
 import HomeSections from "@/components/HomeSections";
 import Features from "@/components/Features";
+import News from "@/components/News";
+import Faq from "@/components/Faq";
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { pageMetadata, SITE_URL, SITE_NAME } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
-const newsKeys = ["n1", "n2", "n3"] as const;
 const courseKeys = ["c1", "c2", "c3", "c4", "c5", "c6"] as const;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -70,6 +71,7 @@ export default function HomePage({
       <Future />
       <Teachers />
       <HomeSections />
+      <Faq />
 
       {/* Stats */}
       {/* <section className="mx-auto w-[90%] max-w-[1280px] pt-20">
@@ -83,19 +85,7 @@ export default function HomePage({
         </div>
       </section> */}
 
-      {/* News */}
-      <section id="news" className="mx-auto w-[90%] max-w-[1280px] scroll-mt-28 pt-20">
-        <h2 className="section-title">{t("news.title")}</h2>
-        <div className="mt-8 grid gap-6 md:grid-cols-3">
-          {newsKeys.map((k) => (
-            <article key={k} className="rounded-2xl bg-white p-6 shadow-sm">
-              <p className="text-xs font-semibold text-primary">{t(`news.${k}.date`)}</p>
-              <h3 className="mt-2 font-semibold">{t(`news.${k}.title`)}</h3>
-              <p className="mt-2 text-sm text-dark/70">{t(`news.${k}.text`)}</p>
-            </article>
-          ))}
-        </div>
-      </section>
+      <News />
 
       {/* CTA band */}
       <section className="mx-auto w-[90%] max-w-[1280px] pt-20">

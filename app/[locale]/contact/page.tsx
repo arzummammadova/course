@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { FiMapPin, FiPhone, FiMail, FiClock } from "react-icons/fi";
 import ContactForm from "@/components/ContactForm";
+import Faq from "@/components/Faq";
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 
@@ -28,6 +29,7 @@ export default function ContactPage({
   ];
 
   return (
+    <>
     <section className="mx-auto w-[90%] max-w-[1280px] pt-10">
       <h1 className="text-4xl font-extrabold">{t("title")}</h1>
       <p className="mt-3 max-w-2xl text-dark/70">{t("subtitle")}</p>
@@ -51,5 +53,7 @@ export default function ContactPage({
         </div>
       </div>
     </section>
+    <Faq />
+    </>
   );
 }

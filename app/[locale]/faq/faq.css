@@ -1,5 +1,5 @@
-.faq-page { padding: 72px 5% 30px; overflow: hidden; }
-.faq-page-inner { max-width: 1100px; margin: 0 auto; }
+.faq-page { padding: 72px 0 30px; overflow: hidden; }
+.faq-page-inner { width: 90%; max-width: 1280px; margin: 0 auto; }
 .faq-page-heading { max-width: 720px; }
 .faq-page-heading > span { color: #1b63ed; font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
 .faq-page-heading h1 { margin: 12px 0 16px; color: #20242a; }
@@ -14,3 +14,15 @@
 .faq-page-contact p { margin: 7px 0 0; color: #43505f; font-size: 14px; }
 .faq-page-contact a { flex: 0 0 auto; padding: 13px 28px; border-radius: 13px; background: #1b63ed; color: #fff; font-size: 14px; font-weight: 600; }
 @media (max-width: 650px) { .faq-page { padding: 48px 20px 20px; } .faq-page-list { margin-top: 32px; } .faq-page-list article { grid-template-columns: 1fr; gap: 10px; padding: 22px 20px; } .faq-page-list article > span { font-size: 16px; } .faq-page-list h2 { font-size: 16px; } .faq-page-contact { align-items: flex-start; flex-direction: column; padding: 24px 20px; } .faq-page-contact a { width: 100%; text-align: center; } }
+
+.faq-page-list details { padding: 0 32px; border: 1px solid #e0e6f0; border-radius: 22px; background: #fff; box-shadow: 0 12px 35px rgba(15,56,135,.05); }
+.faq-page-list summary { display: grid; grid-template-columns: 58px 1fr auto; align-items: center; gap: 22px; padding: 26px 0; cursor: pointer; list-style: none; }
+.faq-page-list summary::-webkit-details-marker { display: none; }
+.faq-page-list summary:focus-visible { outline: 3px solid #1b63ed; outline-offset: 4px; border-radius: 12px; }
+.faq-page-number { color: #1b63ed; font-size: 22px; font-weight: 600; }
+.faq-page-toggle { position: relative; width: 26px; height: 26px; color: #1b63ed; }
+.faq-page-toggle::before, .faq-page-toggle::after { content: ""; position: absolute; top: 12px; left: 7px; width: 12px; height: 1.5px; background: currentColor; transition: transform .2s; }
+.faq-page-toggle::after { transform: rotate(90deg); }
+.faq-page-list details[open] .faq-page-toggle::after { transform: rotate(0); }
+.faq-page-list details > p { margin: 0; padding: 0 0 26px 80px; }
+@media (max-width: 650px) { .faq-page { padding-top: 48px; } .faq-page-list details { padding: 0 20px; } .faq-page-list summary { grid-template-columns: auto 1fr auto; gap: 12px; padding: 20px 0; } .faq-page-number { font-size: 16px; } .faq-page-list details > p { padding: 0 0 20px; } }

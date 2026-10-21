@@ -15,7 +15,7 @@ export function localeAlternates(locale: string, path = "") {
   return { canonical: `/${locale}${path}`, languages };
 }
 
-export async function pageMetadata(locale: string, page: "home" | "contact", path = ""): Promise<Metadata> {
+export async function pageMetadata(locale: string, page: "home" | "contact" | "faq", path = ""): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "meta" });
   const title = t(`${page}Title`);
   const description = t(`${page}Description`);

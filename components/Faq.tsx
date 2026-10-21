@@ -5,18 +5,15 @@ import { useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { usePathname } from "@/i18n/navigation";
+import { faqKeys } from "@/lib/faq";
 import "./Faq.css";
 
-const questions = ["q1", "q2", "q3", "q4", "q5", "q6", "q7"] as const;
+const questions = faqKeys.slice(0, 4);
 
 export default function Faq() {
   const t = useTranslations("faq");
   const [openQuestion, setOpenQuestion] = useState(1);
   const reduceMotion = useReducedMotion();
-  const pathname = usePathname();
-
-  if (pathname === "/faq") return null;
 
   return (
     <section className="faq-section" aria-labelledby="faq-title">
@@ -37,11 +34,12 @@ export default function Faq() {
               }}>
                 <span className="faq-number">{String(index + 1).padStart(2, "0")}</span>
                 <span>{t(`${key}.question`)}</span>
-                <Link className="faq-toggle" href="/faq" aria-label={t("openPage")} onClick={(event) => event.stopPropagation()} />
+                <span className="faq-toggle" aria-hidden="true" />
               </summary>
               <p>{t(`${key}.answer`)}</p>
             </details>
           ))}
+          <Link className="faq-all" href="/faq"><span aria-hidden="true">+</span>{t("all")}</Link>
         </div>
       </motion.div>
     </section>

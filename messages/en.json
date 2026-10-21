@@ -8,7 +8,9 @@
     "homeDescription": "Start an IT career from scratch: hands-on lessons, real projects, experienced mentors and career support. Book a free consultation.",
     "contactTitle": "Contact",
     "contactDescription": "Questions about courses, enrollment or schedules? Get in touch with Container Academy or book a free consultation.",
-    "ogImageAlt": "Container Academy — IT courses"
+    "ogImageAlt": "Container Academy — IT courses",
+    "faqTitle": "Frequently asked questions",
+    "faqDescription": "Answers to the most common questions about Container Academy courses, enrollment, schedules, certificates and career support."
   },
   "nav": {
     "academy": "Academy",
@@ -20,7 +22,8 @@
     "menu": "Toggle menu",
     "home": "Container Academy — home",
     "language": "Change language",
-    "mainNav": "Main navigation"
+    "mainNav": "Main navigation",
+    "faq": "FAQ"
   },
   "home": {
     "future": {
@@ -116,8 +119,8 @@
     "hero": {
       "badge": "Enrollment for new groups is open",
       "title": "Start your IT career with real projects, build your future with us!",
-      "titleFirst": "Start your IT career",
-      "titleSecond": "with real projects.",
+      "titleFirst": "Start your IT career with real projects,",
+      "titleSecond": "build your future with us!",
       "subtitle": "Build a strong career foundation through practical lessons, experienced mentors and portfolio-ready projects.",
       "consultation": "Not sure which path suits you? Book a <link>free consultation</link> and we’ll choose together.",
       "cta": "Apply now",
@@ -200,17 +203,28 @@
     },
     "news": {
       "title": "News and events",
+      "subtitle": "Academy updates, events and useful stories to guide your career.",
+      "more": "More posts",
       "n1": {
+        "category": "Enrollment",
+        "readTime": "3 min read",
+        "imageAlt": "Students working on a project together",
         "date": "15 October 2026",
         "title": "Enrollment for new groups is open",
         "text": "Registration for autumn groups is underway. Reserve your place now."
       },
       "n2": {
+        "category": "Event",
+        "readTime": "4 min read",
+        "imageAlt": "Students preparing for class on campus",
         "date": "2 October 2026",
         "title": "Open day",
         "text": "Visit the academy, meet the mentors and ask your questions in person."
       },
       "n3": {
+        "category": "Partnership",
+        "readTime": "5 min read",
+        "imageAlt": "Students working together in a library",
         "date": "20 September 2026",
         "title": "New corporate partnership",
         "text": "We’ve started a training partnership with another company."
@@ -258,7 +272,8 @@
     "q7": {
       "question": "Do you help with finding a job after the course?",
       "answer": "As part of career support, we help you prepare your CV and portfolio, get ready for interviews and guide your job search."
-    }
+    },
+    "all": "All questions"
   },
   "contact": {
     "title": "Contact us",

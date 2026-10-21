@@ -10,6 +10,9 @@ import { routing } from "@/i18n/routing";
 import { courses, getCourse } from "@/lib/courses";
 import { SITE_URL, SITE_NAME, localeAlternates } from "@/lib/seo";
 import HomeApplyForm from "@/components/HomeApplyForm";
+import CourseVisual from "@/components/CourseVisual";
+import MotionReveal from "@/components/MotionReveal";
+import "./course.css";
 
 type Params = Promise<{ locale: string; slug: string }>;
 
@@ -39,7 +42,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   };
 }
 
-const container = "mx-auto w-[90%] max-w-[1280px]";
+const container = "course-container";
 
 export default function CoursePage({ params }: { params: Params }) {
   const { locale, slug } = use(params);
@@ -86,141 +89,145 @@ export default function CoursePage({ params }: { params: Params }) {
     ],
   };
 
-  const h2 = "text-2xl font-semibold text-dark md:text-3xl";
+  const h2 = "course-section-heading";
 
   return (
-    <article className="pb-20">
+    <article className="course-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
-      <nav aria-label={d("breadcrumb")} className={`${container} pt-8 text-sm`}>
-        <ol className="flex flex-wrap items-center gap-2 text-dark/60">
-          <li><Link href="/" className="hover:text-primary">{d("home")}</Link></li>
+      <nav aria-label={d("breadcrumb")} className={`${container} course-breadcrumb`}>
+        <ol>
+          <li><Link href="/">{d("home")}</Link></li>
           <li aria-hidden="true">/</li>
-          <li><Link href="/#courses" className="hover:text-primary">{d("courses")}</Link></li>
+          <li><Link href="/#courses">{d("courses")}</Link></li>
           <li aria-hidden="true">/</li>
-          <li aria-current="page" className="font-medium text-dark">{title}</li>
+          <li aria-current="page">{title}</li>
         </ol>
       </nav>
 
-      <section className={`${container} mt-6`}>
-        <div className="rounded-3xl bg-gradient-to-br from-primary to-primary-dark px-6 py-12 text-white md:px-12 md:py-16">
-          <h1 className="max-w-3xl text-3xl font-semibold leading-tight md:text-5xl">{title}</h1>
-          <p className="mt-5 max-w-2xl text-base text-white/85 md:text-lg">{p("intro")}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#apply" className="rounded-xl bg-accent px-6 py-3 text-sm font-semibold text-dark transition hover:brightness-95">{d("apply")}</a>
-            <Link href="/contact" className="rounded-xl border border-white/40 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10">{d("consult")}</Link>
-          </div>
+      <section className={container}>
+        <div className="course-hero">
+          <MotionReveal className="course-hero-copy" direction="left">
+            <span className="course-hero-kicker">Container Academy</span>
+            <h1>{title}</h1>
+            <p>{p("intro")}</p>
+            <div className="course-hero-actions">
+              <a href="#apply">{d("apply")}</a>
+              <Link href="/contact">{d("consult")}</Link>
+            </div>
+          </MotionReveal>
+          <CourseVisual slug={slug} />
         </div>
         <h2 className="sr-only">{d("facts.title")}</h2>
-        <dl className="-mt-6 grid gap-4 px-4 sm:grid-cols-2 md:px-8 lg:grid-cols-4">
+        <dl className="course-facts">
           {facts.map(({ Icon, label, value }) => (
-            <div key={label} className="flex items-center gap-4 rounded-2xl bg-white p-5 shadow-[0_4px_24px_rgba(15,56,135,0.08)]">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary"><Icon size={20} aria-hidden="true" /></span>
+            <div key={label} className="course-fact">
+              <span className="course-fact-icon"><Icon size={20} aria-hidden="true" /></span>
               <div>
-                <dt className="text-xs text-dark/60">{label}</dt>
-                <dd className="mt-0.5 font-semibold text-dark">{value}</dd>
+                <dt>{label}</dt>
+                <dd>{value}</dd>
               </div>
             </div>
           ))}
         </dl>
       </section>
 
-      <section className={`${container} mt-16`} aria-labelledby="audience-title">
+      <section className={`${container} course-section`} aria-labelledby="audience-title">
         <h2 id="audience-title" className={h2}>{d("audienceTitle")}</h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="course-audience">
           {audienceKeys.map((k) => (
-            <div key={k} className="flex gap-3 rounded-2xl bg-white p-6">
-              <FiUser className="mt-0.5 shrink-0 text-primary" size={20} aria-hidden="true" />
-              <p className="text-dark/80">{p(`audience.${k}`)}</p>
+            <div key={k} className="course-audience-card">
+              <FiUser size={22} aria-hidden="true" />
+              <p>{p(`audience.${k}`)}</p>
             </div>
           ))}
         </div>
       </section>
 
-      <section className={`${container} mt-16`} aria-labelledby="outcomes-title">
+      <section className={`${container} course-section`} aria-labelledby="outcomes-title">
         <h2 id="outcomes-title" className={h2}>{d("outcomesTitle")}</h2>
-        <ul className="mt-6 grid gap-3 md:grid-cols-2">
+        <ul className="course-outcomes">
           {outcomeKeys.map((k) => (
-            <li key={k} className="flex items-start gap-3 rounded-xl bg-white px-5 py-4">
-              <FiCheckCircle className="mt-0.5 shrink-0 text-primary" size={20} aria-hidden="true" />
-              <span className="text-dark/85">{p(`outcomes.${k}`)}</span>
+            <li key={k}>
+              <FiCheckCircle size={20} aria-hidden="true" />
+              <span>{p(`outcomes.${k}`)}</span>
             </li>
           ))}
         </ul>
       </section>
 
-      <section className={`${container} mt-16`} aria-labelledby="syllabus-title">
+      <section className={`${container} course-section`} aria-labelledby="syllabus-title">
         <h2 id="syllabus-title" className={h2}>{d("syllabusTitle")}</h2>
-        <div className="mt-6 space-y-3">
+        <div className="course-modules">
           {moduleKeys.map((k, i) => (
-            <details key={k} className="group rounded-2xl bg-white px-6 py-5" open={i === 0}>
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4">
-                <span className="flex items-center gap-4">
-                  <span className="text-sm font-semibold text-primary">{d("module")} {i + 1}</span>
-                  <h3 className="font-semibold text-dark">{p(`modules.${k}.title`)}</h3>
+            <details key={k} className="course-module group" open={i === 0}>
+              <summary>
+                <span>
+                  <span className="course-module-label">{d("module")} {i + 1}</span>
+                  <h3>{p(`modules.${k}.title`)}</h3>
                 </span>
                 <FiChevronDown className="shrink-0 text-dark/50 transition group-open:rotate-180" aria-hidden="true" />
               </summary>
-              <p className="mt-3 text-dark/75">{p(`modules.${k}.text`)}</p>
+              <p>{p(`modules.${k}.text`)}</p>
             </details>
           ))}
         </div>
       </section>
 
-      <section className={`${container} mt-16`} aria-labelledby="tools-title">
+      <section className={`${container} course-section`} aria-labelledby="tools-title">
         <h2 id="tools-title" className={h2}>{d("toolsTitle")}</h2>
-        <ul className="mt-6 flex flex-wrap gap-3">
+        <ul className="course-tools">
           {tools.map((tool) => (
-            <li key={tool} className="rounded-full border border-primary/20 bg-white px-4 py-2 text-sm font-medium text-primary-dark">{tool}</li>
+            <li key={tool}>{tool}</li>
           ))}
         </ul>
       </section>
 
-      <section className={`${container} mt-16 grid gap-6 md:grid-cols-2`}>
-        <div className="rounded-3xl bg-white p-8">
-          <FiAward className="text-primary" size={28} aria-hidden="true" />
-          <h2 className="mt-4 text-xl font-semibold text-dark">{d("certTitle")}</h2>
-          <p className="mt-2 text-dark/75">{d("certText")}</p>
+      <section className={`${container} course-section course-highlight-grid`}>
+        <div className="course-highlight">
+          <FiAward size={30} aria-hidden="true" />
+          <h2>{d("certTitle")}</h2>
+          <p>{d("certText")}</p>
         </div>
-        <div className="rounded-3xl bg-dark p-8 text-white">
-          <FiBriefcase className="text-accent" size={28} aria-hidden="true" />
-          <h2 className="mt-4 text-xl font-semibold">{d("careerTitle")}</h2>
-          <p className="mt-2 text-white/80">{p("career")}</p>
+        <div className="course-highlight">
+          <FiBriefcase size={30} aria-hidden="true" />
+          <h2>{d("careerTitle")}</h2>
+          <p>{p("career")}</p>
         </div>
       </section>
 
-      <section className={`${container} mt-16`} aria-labelledby="mentor-title">
+      <section className={`${container} course-section`} aria-labelledby="mentor-title">
         <h2 id="mentor-title" className={h2}>{d("mentorTitle")}</h2>
-        <div className="mt-6 flex flex-col items-start gap-6 rounded-3xl bg-white p-6 sm:flex-row sm:items-center md:p-8">
-          <Image src={`/media/teacher-${course.mentorPhoto}.jpg`} alt={t("home.teachers.photoAlt", { name: mentorName })} width={120} height={120} className="h-28 w-28 rounded-2xl object-cover" />
+        <div className="course-mentor">
+          <Image src={`/media/teacher-${course.mentorPhoto}.jpg`} alt={t("home.teachers.photoAlt", { name: mentorName })} width={128} height={128} />
           <div>
-            <h3 className="text-lg font-semibold text-primary">{mentorName}</h3>
-            <p className="mt-1 font-medium text-dark">{t(`home.teachers.${course.mentor}.role`)}</p>
-            <p className="mt-2 text-dark/70">{d("mentorText")}</p>
+            <h3>{mentorName}</h3>
+            <p className="course-mentor-role">{t(`home.teachers.${course.mentor}.role`)}</p>
+            <p className="course-mentor-text">{d("mentorText")}</p>
           </div>
         </div>
       </section>
 
-      <section className={`${container} mt-16`} aria-labelledby="course-faq-title">
+      <section className={`${container} course-section`} aria-labelledby="course-faq-title">
         <h2 id="course-faq-title" className={h2}>{d("faqTitle")}</h2>
-        <div className="mt-6 space-y-3">
+        <div className="course-faq">
           {faqKeys.map((k) => (
-            <details key={k} className="group rounded-2xl bg-white px-6 py-5">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4">
-                <h3 className="font-semibold text-dark">{d(`faq.${k}.question`)}</h3>
+            <details key={k} className="group">
+              <summary>
+                <h3>{d(`faq.${k}.question`)}</h3>
                 <FiChevronDown className="shrink-0 text-dark/50 transition group-open:rotate-180" aria-hidden="true" />
               </summary>
-              <p className="mt-3 text-dark/75">{d(`faq.${k}.answer`)}</p>
+              <p>{d(`faq.${k}.answer`)}</p>
             </details>
           ))}
         </div>
       </section>
 
-      <section id="apply" className={`${container} mt-16 scroll-mt-28`} aria-labelledby="apply-title">
-        <div className="grid items-center gap-8 rounded-3xl bg-accent/40 p-6 md:grid-cols-2 md:p-10">
-          <div>
+      <section id="apply" className={`${container} course-section scroll-mt-28`} aria-labelledby="apply-title">
+        <div className="course-apply">
+          <div className="course-apply-copy">
             <h2 id="apply-title" className={h2}>{d("applyTitle")}</h2>
-            <p className="mt-3 text-dark/80">{d("applyText")}</p>
+            <p>{d("applyText")}</p>
           </div>
           <HomeApplyForm />
         </div>

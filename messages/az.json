@@ -8,7 +8,9 @@
     "homeDescription": "Sıfırdan İT peşəsinə başlayın: praktiki dərslər, real layihələr, təcrübəli mentorlar və karyera dəstəyi. Pulsuz konsultasiyaya yazılın.",
     "contactTitle": "Əlaqə",
     "contactDescription": "Kurslar, qeydiyyat və dərs qrafiki haqqında sualınız var? Container Academy ilə əlaqə saxlayın və ya pulsuz konsultasiyaya yazılın.",
-    "ogImageAlt": "Container Academy — İT kursları"
+    "ogImageAlt": "Container Academy — İT kursları",
+    "faqTitle": "Tez-tez verilən suallar",
+    "faqDescription": "Container Academy kursları, qeydiyyat, dərs qrafiki, sertifikat və karyera dəstəyi haqqında ən çox verilən suallar və cavablar."
   },
   "nav": {
     "academy": "Akademiya",
@@ -20,7 +22,8 @@
     "menu": "Menyunu aç/bağla",
     "home": "Container Academy — ana səhifə",
     "language": "Dili dəyişin",
-    "mainNav": "Əsas menyu"
+    "mainNav": "Əsas menyu",
+    "faq": "Suallar"
   },
   "home": {
     "future": {
@@ -116,8 +119,8 @@
     "hero": {
       "badge": "Yeni qruplara qəbul davam edir",
       "title": "İT peşəsinə real layihələrlə başlayın, gələcəyinizi bizimlə qurun!",
-      "titleFirst": "İT peşəsinə",
-      "titleSecond": "real layihələrlə başlayın.",
+      "titleFirst": "İT peşəsinə real layihələrlə başlayın,",
+      "titleSecond": "gələcəyinizi bizimlə qurun!",
       "subtitle": "Praktiki dərslər, təcrübəli mentorlar və portfolio üçün real layihələrlə karyeranıza güclü başlanğıc verin.",
       "consultation": "Hansı istiqamətin sizə uyğun olduğunu bilmirsiniz? <link>Pulsuz konsultasiyaya</link> yazılın, birlikdə seçək.",
       "cta": "Müraciət et",
@@ -200,17 +203,28 @@
     },
     "news": {
       "title": "Xəbərlər və tədbirlər",
+      "subtitle": "Akademiyadakı yeniliklər, tədbirlər və karyeranıza istiqamət verəcək faydalı yazılar.",
+      "more": "Daha çox",
       "n1": {
+        "category": "Qəbul",
+        "readTime": "3 dəq. oxuma vaxtı",
+        "imageAlt": "Birlikdə layihə üzərində çalışan tələbələr",
         "date": "15 oktyabr 2026",
         "title": "Yeni qruplara qəbul başladı",
         "text": "Payız qrupları üçün qeydiyyat davam edir. Yerinizi indidən ayırın."
       },
       "n2": {
+        "category": "Tədbir",
+        "readTime": "4 dəq. oxuma vaxtı",
+        "imageAlt": "Kampusda dərsə hazırlaşan tələbələr",
         "date": "2 oktyabr 2026",
         "title": "Açıq qapı günü",
         "text": "Akademiyaya gəlin, mentorlarla tanış olun və suallarınızı birbaşa verin."
       },
       "n3": {
+        "category": "Tərəfdaşlıq",
+        "readTime": "5 dəq. oxuma vaxtı",
+        "imageAlt": "Kitabxanada birlikdə işləyən tələbələr",
         "date": "20 sentyabr 2026",
         "title": "Yeni korporativ tərəfdaşlıq",
         "text": "Daha bir şirkətlə təlim əməkdaşlığına başladıq."
@@ -258,7 +272,8 @@
     "q7": {
       "question": "Kursdan sonra iş tapmağa kömək edirsiniz?",
       "answer": "Karyera dəstəyi çərçivəsində CV və portfolio hazırlamaqda, müsahibələrə hazırlaşmaqda və iş axtarışında sizə yol göstəririk."
-    }
+    },
+    "all": "Bütün suallar"
   },
   "contact": {
     "title": "Bizimlə əlaqə",
@@ -335,7 +350,7 @@
         "links": {
           "l1": "Bizimlə əlaqə",
           "l2": "Müraciət et",
-          "l3": "FAQ"
+          "l3": "Suallar"
         }
       }
     },
