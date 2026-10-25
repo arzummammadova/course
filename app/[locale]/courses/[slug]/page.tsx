@@ -16,6 +16,7 @@ import { UiuxPreview, UiuxSyllabus, UiuxFinal, UiuxPricing } from "@/components/
 import ToolLogo from "@/components/ToolLogo";
 import { getUiuxCopy } from "@/lib/uiux";
 import "./course.css";
+import "@/components/Faq.css";
 import "./uiux.css";
 import "@/components/HomeSections.css";
 import "./course-liquid.css";
@@ -152,6 +153,15 @@ export default function CoursePage({ params }: { params: Params }) {
         </div>
       </section>
 
+      <section className={`${container} course-section`} aria-labelledby="tools-title">
+        <h2 id="tools-title" className={h2}>{d("toolsTitle")}</h2>
+        <ul className="course-tools">
+          {tools.map((tool, index) => (
+            <li key={tool}><MotionReveal className="course-tool-card" delay={Math.min(index * .045, .3)}><ToolLogo name={tool} /><span>{tool}</span></MotionReveal></li>
+          ))}
+        </ul>
+      </section>
+
       <section className={`${container} course-section`} aria-labelledby="outcomes-title">
         <h2 id="outcomes-title" className={h2}>{d("outcomesTitle")}</h2>
         <ul className="course-outcomes">
@@ -184,15 +194,6 @@ export default function CoursePage({ params }: { params: Params }) {
 
       {isUiux && <UiuxFinal locale={locale} />}
 
-      <section className={`${container} course-section`} aria-labelledby="tools-title">
-        <h2 id="tools-title" className={h2}>{d("toolsTitle")}</h2>
-        <ul className="course-tools">
-          {tools.map((tool, index) => (
-            <li key={tool}><MotionReveal className="course-tool-card" delay={Math.min(index * .045, .3)}><ToolLogo name={tool} /><span>{tool}</span></MotionReveal></li>
-          ))}
-        </ul>
-      </section>
-
       <section className={`${container} course-section course-highlight-grid`}>
         <div className="course-highlight">
           <FiAward size={30} aria-hidden="true" />
@@ -218,19 +219,29 @@ export default function CoursePage({ params }: { params: Params }) {
         </div>
       </section>
 
-      <section className={`${container} course-section`} aria-labelledby="course-faq-title">
-        <h2 id="course-faq-title" className={h2}>{d("faqTitle")}</h2>
-        <div className="course-faq">
-          {isUiux ? ux.faq.map(({ q, a }) => <details className="group" key={q}><summary><h3>{q}</h3><FiChevronDown className="shrink-0 text-dark/50 transition group-open:rotate-180" aria-hidden="true" /></summary><p>{a}</p></details>) : faqKeys.map((k) => (
-            <details key={k} className="group">
-              <summary>
-                <h3>{d(`faq.${k}.question`)}</h3>
-                <FiChevronDown className="shrink-0 text-dark/50 transition group-open:rotate-180" aria-hidden="true" />
-              </summary>
-              <p>{d(`faq.${k}.answer`)}</p>
-            </details>
-          ))}
-        </div>
+      <section className="faq-section course-faq-home" aria-labelledby="course-faq-title">
+        <Image className="faq-orbit faq-orbit-left" src="/images/faq/left-orbits.svg" alt="" width={143} height={445} />
+        <Image className="faq-orbit faq-orbit-right" src="/images/faq/right-orbits.svg" alt="" width={119} height={395} />
+        <MotionReveal className="faq-panel">
+          <div className="faq-intro">
+            <h2 id="course-faq-title" className="section-title">{d("faqTitle")}</h2>
+            <p>{t("faq.text")}</p>
+            <Link href="/contact">{t("faq.apply")}</Link>
+          </div>
+          <div className="faq-list">
+            {(isUiux ? ux.faq : faqKeys.map((k) => ({ q: d(`faq.${k}.question`), a: d(`faq.${k}.answer`) }))).map(({ q, a }, index) => (
+              <details key={q} open={index === 0}>
+                <summary>
+                  <span className="faq-number">{String(index + 1).padStart(2, "0")}</span>
+                  <span>{q}</span>
+                  <span className="faq-toggle" aria-hidden="true" />
+                </summary>
+                <p>{a}</p>
+              </details>
+            ))}
+            <Link className="faq-all" href="/faq"><span aria-hidden="true">+</span>{t("faq.all")}</Link>
+          </div>
+        </MotionReveal>
       </section>
 
       {isUiux && <UiuxPricing locale={locale} />}
