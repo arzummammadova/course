@@ -12,7 +12,11 @@ import { SITE_URL, SITE_NAME, localeAlternates } from "@/lib/seo";
 import HomeApplyForm from "@/components/HomeApplyForm";
 import CourseVisual from "@/components/CourseVisual";
 import MotionReveal from "@/components/MotionReveal";
+import { UiuxPreview, UiuxGallery, UiuxSyllabus, UiuxFinal, UiuxPricing } from "@/components/UiuxSections";
+import { getUiuxCopy } from "@/lib/uiux";
 import "./course.css";
+import "./uiux.css";
+import "@/components/HomeSections.css";
 
 type Params = Promise<{ locale: string; slug: string }>;
 
@@ -56,6 +60,8 @@ export default function CoursePage({ params }: { params: Params }) {
   const duration = t(`home.courses.${course.key}.duration`);
   const tools = p("tools").split(",").map((s) => s.trim());
   const mentorName = t(`home.teachers.${course.mentor}.name`);
+  const isUiux = slug === "ui-ux-design";
+  const ux = getUiuxCopy(locale);
 
   const facts = [
     { Icon: FiClock, label: d("facts.duration"), value: duration },
@@ -92,7 +98,7 @@ export default function CoursePage({ params }: { params: Params }) {
   const h2 = "course-section-heading";
 
   return (
-    <article className="course-page">
+    <article className={`course-page${isUiux ? " course-uiux" : ""}`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
       <nav aria-label={d("breadcrumb")} className={`${container} course-breadcrumb`}>
@@ -108,7 +114,7 @@ export default function CoursePage({ params }: { params: Params }) {
       <section className={container}>
         <div className="course-hero">
           <MotionReveal className="course-hero-copy" direction="left">
-            <span className="course-hero-kicker">Container Academy</span>
+            <span className="course-hero-kicker">{isUiux ? ux.tagline : "Container Academy"}</span>
             <h1>{title}</h1>
             <p>{p("intro")}</p>
             <div className="course-hero-actions">
@@ -116,7 +122,7 @@ export default function CoursePage({ params }: { params: Params }) {
               <Link href="/contact">{d("consult")}</Link>
             </div>
           </MotionReveal>
-          <CourseVisual slug={slug} />
+          {isUiux ? <div className="ux-hero-visual"><UiuxPreview /></div> : <CourseVisual slug={slug} />}
         </div>
         <h2 className="sr-only">{d("facts.title")}</h2>
         <dl className="course-facts">
@@ -131,6 +137,8 @@ export default function CoursePage({ params }: { params: Params }) {
           ))}
         </dl>
       </section>
+
+      {isUiux && <UiuxGallery locale={locale} />}
 
       <section className={`${container} course-section`} aria-labelledby="audience-title">
         <h2 id="audience-title" className={h2}>{d("audienceTitle")}</h2>
@@ -156,7 +164,7 @@ export default function CoursePage({ params }: { params: Params }) {
         </ul>
       </section>
 
-      <section className={`${container} course-section`} aria-labelledby="syllabus-title">
+      {isUiux ? <UiuxSyllabus locale={locale} /> : <section className={`${container} course-section`} aria-labelledby="syllabus-title">
         <h2 id="syllabus-title" className={h2}>{d("syllabusTitle")}</h2>
         <div className="course-modules">
           {moduleKeys.map((k, i) => (
@@ -172,7 +180,9 @@ export default function CoursePage({ params }: { params: Params }) {
             </details>
           ))}
         </div>
-      </section>
+      </section>}
+
+      {isUiux && <UiuxFinal locale={locale} />}
 
       <section className={`${container} course-section`} aria-labelledby="tools-title">
         <h2 id="tools-title" className={h2}>{d("toolsTitle")}</h2>
@@ -199,11 +209,11 @@ export default function CoursePage({ params }: { params: Params }) {
       <section className={`${container} course-section`} aria-labelledby="mentor-title">
         <h2 id="mentor-title" className={h2}>{d("mentorTitle")}</h2>
         <div className="course-mentor">
-          <Image src={`/media/teacher-${course.mentorPhoto}.jpg`} alt={t("home.teachers.photoAlt", { name: mentorName })} width={128} height={128} />
+          <Image src={`/media/mentors/mentor-${course.mentorPhoto}.jpg`} alt={t("home.teachers.photoAlt", { name: mentorName })} width={128} height={128} />
           <div>
             <h3>{mentorName}</h3>
             <p className="course-mentor-role">{t(`home.teachers.${course.mentor}.role`)}</p>
-            <p className="course-mentor-text">{d("mentorText")}</p>
+            <p className="course-mentor-text">{isUiux ? ux.mentorNote : d("mentorText")}</p>
           </div>
         </div>
       </section>
@@ -211,7 +221,7 @@ export default function CoursePage({ params }: { params: Params }) {
       <section className={`${container} course-section`} aria-labelledby="course-faq-title">
         <h2 id="course-faq-title" className={h2}>{d("faqTitle")}</h2>
         <div className="course-faq">
-          {faqKeys.map((k) => (
+          {isUiux ? ux.faq.map(({ q, a }) => <details className="group" key={q}><summary><h3>{q}</h3><FiChevronDown className="shrink-0 text-dark/50 transition group-open:rotate-180" aria-hidden="true" /></summary><p>{a}</p></details>) : faqKeys.map((k) => (
             <details key={k} className="group">
               <summary>
                 <h3>{d(`faq.${k}.question`)}</h3>
@@ -223,15 +233,21 @@ export default function CoursePage({ params }: { params: Params }) {
         </div>
       </section>
 
+      {isUiux && <UiuxPricing locale={locale} />}
+
       <section id="apply" className={`${container} course-section scroll-mt-28`} aria-labelledby="apply-title">
         <div className="course-apply">
           <div className="course-apply-copy">
             <h2 id="apply-title" className={h2}>{d("applyTitle")}</h2>
             <p>{d("applyText")}</p>
           </div>
-          <HomeApplyForm />
+          <HomeApplyForm courseTitle={title} />
         </div>
       </section>
+      {isUiux && <>
+        <section className={`${container} course-section`} aria-labelledby="ux-related-title"><h2 id="ux-related-title" className={h2}>{ux.related}</h2><div className="ux-related">{courses.filter(item => ["graphic-design", "frontend"].includes(item.slug)).map(item => <Link key={item.slug} href={`/courses/${item.slug}`}><span><strong>{t(`home.courses.${item.key}.title`)}</strong><p>{t(`home.courses.${item.key}.text`)}</p></span><span aria-hidden="true">↗</span></Link>)}</div></section>
+        <div className="ux-sticky-cta"><span>{title}</span><a href="#apply">{d("apply")} ↗</a></div>
+      </>}
     </article>
   );
 }

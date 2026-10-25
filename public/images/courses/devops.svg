@@ -1,0 +1,153 @@
+<svg width="386" height="294" viewBox="0 0 386 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="do-container-top" x1="100" y1="60" x2="280" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="60%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#154EBD"/>
+    </linearGradient>
+
+    <linearGradient id="do-container-left" x1="80" y1="110" x2="190" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B63ED"/>
+      <stop offset="70%" stop-color="#0F3887"/>
+      <stop offset="100%" stop-color="#082357"/>
+    </linearGradient>
+
+    <linearGradient id="do-container-right" x1="190" y1="110" x2="300" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F3887"/>
+      <stop offset="80%" stop-color="#071E47"/>
+      <stop offset="100%" stop-color="#04122C"/>
+    </linearGradient>
+
+    <linearGradient id="do-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="do-infinity" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D7F055"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1B63ED"/>
+    </linearGradient>
+
+    <linearGradient id="do-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#DCE7FA" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="do-shadow" x="50" y="200" width="286" height="85" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+    </filter>
+    <filter id="do-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="do-drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#04122C" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Shadows -->
+  <ellipse cx="193" cy="242" rx="118" ry="26" fill="#1B63ED" fill-opacity="0.25" filter="url(#do-shadow)"/>
+  <ellipse cx="193" cy="240" rx="74" ry="15" fill="#071E47" fill-opacity="0.2"/>
+
+  <!-- Background Deployment Cloud / Orbit Track -->
+  <g opacity="0.65">
+    <ellipse cx="193" cy="142" rx="140" ry="60" stroke="#1B63ED" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle cx="78" cy="125" r="3.5" fill="#38BDF8"/>
+    <circle cx="310" cy="165" r="3.5" fill="#D7F055" filter="url(#do-glow)"/>
+  </g>
+
+  <!-- Main 3D Container (Container Academy Signature Tech Asset) -->
+  <g filter="url(#do-drop)" transform="translate(14, -6)">
+    <!-- Container 3D Isometric Top Face -->
+    <polygon points="179,66 273,114 179,162 85,114" fill="url(#do-container-top)"/>
+    <polygon points="179,66 273,114 179,162 85,114" stroke="#60A5FA" stroke-width="1.5"/>
+
+    <!-- Container Top Rib Grooves -->
+    <line x1="105" y1="104" x2="199" y2="152" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="125" y1="94" x2="219" y2="142" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="145" y1="84" x2="239" y2="132" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.5"/>
+    <line x1="165" y1="74" x2="259" y2="122" stroke="#FFFFFF" stroke-width="1.2" stroke-opacity="0.5"/>
+
+    <!-- Container 3D Isometric Left Face (Front Corrugated Panels) -->
+    <polygon points="85,114 179,162 179,228 85,180" fill="url(#do-container-left)"/>
+    <polygon points="85,114 179,162 179,228 85,180" stroke="#3B82F6" stroke-width="1"/>
+
+    <!-- Corrugated Ribs (Left Face) -->
+    <line x1="103" y1="123" x2="103" y2="189" stroke="#082357" stroke-width="2.5"/>
+    <line x1="105" y1="124" x2="105" y2="190" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.6"/>
+    <line x1="121" y1="132" x2="121" y2="198" stroke="#082357" stroke-width="2.5"/>
+    <line x1="123" y1="133" x2="123" y2="199" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.6"/>
+    <line x1="139" y1="141" x2="139" y2="207" stroke="#082357" stroke-width="2.5"/>
+    <line x1="141" y1="142" x2="141" y2="208" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.6"/>
+    <line x1="157" y1="150" x2="157" y2="216" stroke="#082357" stroke-width="2.5"/>
+    <line x1="159" y1="151" x2="159" y2="217" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.6"/>
+
+    <!-- Container 3D Isometric Right Face (Doors / Locking Bars) -->
+    <polygon points="179,162 273,114 273,180 179,228" fill="url(#do-container-right)"/>
+    <polygon points="179,162 273,114 273,180 179,228" stroke="#1E3A8A" stroke-width="1"/>
+
+    <!-- Dual Door Divider & Locking Rods (Right Face) -->
+    <line x1="226" y1="138" x2="226" y2="204" stroke="#D7F055" stroke-width="2.5" filter="url(#do-glow)"/>
+    <line x1="202" y1="150" x2="202" y2="216" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.7"/>
+    <line x1="250" y1="126" x2="250" y2="192" stroke="#FFFFFF" stroke-width="2" stroke-opacity="0.7"/>
+    <!-- Door Handles -->
+    <rect x="222" y="166" width="8" height="5" rx="1.5" fill="#D7F055"/>
+
+    <!-- Corner Castings (Industrial Metal Accents) -->
+    <polygon points="85,114 93,118 93,124 85,120" fill="#FFFFFF"/>
+    <polygon points="179,162 187,166 187,172 179,168" fill="#FFFFFF"/>
+    <polygon points="273,114 265,118 265,124 273,120" fill="#93C5FD"/>
+    <polygon points="179,66 187,70 179,74 171,70" fill="#93C5FD"/>
+  </g>
+
+  <!-- Glowing DevOps Infinity Loop (CI / CD Pulse) -->
+  <g filter="url(#do-drop)" transform="translate(193, 115) rotate(-14)">
+    <!-- Infinity Path Wrapping In Front -->
+    <path d="M-60 0 C-60 -26 -20 -26 0 0 C20 26 60 26 60 0 C60 -26 20 -26 0 0 C-20 26 -60 26 -60 0 Z" fill="none" stroke="url(#do-infinity)" stroke-width="5" stroke-linecap="round" filter="url(#do-glow)"/>
+    <!-- Center Core Energy Pulse -->
+    <circle cx="0" cy="0" r="5" fill="#FFFFFF"/>
+    <circle cx="-38" cy="0" r="4.5" fill="#D7F055" filter="url(#do-glow)"/>
+    <circle cx="38" cy="0" r="4.5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Left Floating Kubernetes Helm Wheel Badge -->
+  <g filter="url(#do-drop)" transform="translate(42, 80)">
+    <circle cx="32" cy="32" r="26" fill="url(#do-glass)" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Kubernetes Helm 7-Spoke Wheel -->
+    <circle cx="32" cy="32" r="16" fill="none" stroke="#1B63ED" stroke-width="3"/>
+    <!-- Spoke Pins -->
+    <line x1="32" y1="8" x2="32" y2="16" stroke="#D7F055" stroke-width="3" stroke-linecap="round"/>
+    <line x1="32" y1="48" x2="32" y2="56" stroke="#D7F055" stroke-width="3" stroke-linecap="round"/>
+    <line x1="8" y1="32" x2="16" y2="32" stroke="#D7F055" stroke-width="3" stroke-linecap="round"/>
+    <line x1="48" y1="32" x2="56" y2="32" stroke="#D7F055" stroke-width="3" stroke-linecap="round"/>
+    <line x1="15" y1="15" x2="21" y2="21" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+    <line x1="49" y1="49" x2="43" y2="43" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+    <!-- Helm Center -->
+    <circle cx="32" cy="32" r="7" fill="url(#do-lime)" filter="url(#do-glow)"/>
+  </g>
+
+  <!-- Right Floating CI/CD Pipeline Status Pill -->
+  <g filter="url(#do-drop)" transform="translate(265, 78) skewY(-10)">
+    <rect x="0" y="0" width="76" height="36" rx="10" fill="#0A2863" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="16" cy="18" r="5" fill="#D7F055" filter="url(#do-glow)"/>
+    <!-- Build Success Checkmark -->
+    <path d="M14 18L16 20L20 16" stroke="#0F3887" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="44" y="23" font-family="system-ui, sans-serif" font-weight="700" font-size="12" fill="#FFFFFF">CI / CD</text>
+  </g>
+
+  <!-- Floating 3D Micro-Cubes (Docker / Container Pods) -->
+  <g transform="translate(70, 175)">
+    <polygon points="11,0 22,6 11,12 0,6" fill="#D7F055"/>
+    <polygon points="0,6 11,12 11,20 0,14" fill="#A4C226"/>
+    <polygon points="11,12 22,6 22,14 11,20" fill="#C2DC35"/>
+  </g>
+
+  <g transform="translate(306, 178)">
+    <polygon points="12,0 24,7 12,14 0,7" fill="#38BDF8"/>
+    <polygon points="0,7 12,14 12,23 0,16" fill="#1B63ED"/>
+    <polygon points="12,14 24,7 24,16 12,23" fill="#2563EB"/>
+  </g>
+</svg>

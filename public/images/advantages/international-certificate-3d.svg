@@ -1,0 +1,109 @@
+<svg width="286" height="235" viewBox="0 0 286 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="ic-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D74FF"/>
+      <stop offset="60%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0F3887"/>
+    </linearGradient>
+
+    <linearGradient id="ic-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="ic-cert-bg" x1="60" y1="50" x2="220" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F6FE"/>
+    </linearGradient>
+
+    <linearGradient id="ic-frame" x1="50" y1="40" x2="230" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#09255B"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="ic-shadow" x="30" y="160" width="226" height="70" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+    </filter>
+    <filter id="ic-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="ic-drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#09255B" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Shadows -->
+  <ellipse cx="143" cy="195" rx="85" ry="20" fill="#1B63ED" fill-opacity="0.25" filter="url(#ic-shadow)"/>
+  <ellipse cx="143" cy="193" rx="50" ry="12" fill="#09255B" fill-opacity="0.2"/>
+
+  <!-- Background Global Meridian Orbits (International Credential) -->
+  <g opacity="0.65">
+    <ellipse cx="143" cy="115" rx="108" ry="48" stroke="#1B63ED" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <ellipse cx="143" cy="115" rx="85" ry="70" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.4"/>
+    <circle cx="52" cy="115" r="3" fill="#38BDF8"/>
+    <circle cx="234" cy="115" r="3" fill="#D7F055" filter="url(#ic-glow)"/>
+  </g>
+
+  <!-- 3D Framed Certificate Document (Tilted Angled Perspective) -->
+  <g filter="url(#ic-drop)" transform="translate(14, 0)">
+    <!-- Certificate Border Frame (Royal Blue & Navy) -->
+    <polygon points="76,64 196,38 210,166 90,192" fill="url(#ic-frame)"/>
+    <polygon points="76,64 196,38 210,166 90,192" stroke="#60A5FA" stroke-width="1.5"/>
+
+    <!-- Certificate Sheet Surface -->
+    <polygon points="82,70 190,46 202,160 94,184" fill="url(#ic-cert-bg)"/>
+    <polygon points="82,70 190,46 202,160 94,184" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Inner Security Border Inset Line -->
+    <polygon points="86,74 186,52 198,156 98,178" fill="none" stroke="#1B63ED" stroke-width="1" stroke-opacity="0.3"/>
+
+    <!-- Top Certificate Banner / Container Academy Logo Mock -->
+    <polygon points="112,68 160,57 160,67 112,78" fill="#1B63ED"/>
+    <circle cx="136" cy="73" r="3" fill="url(#ic-lime)"/>
+
+    <!-- Certificate Title & Text Lines -->
+    <polygon points="104,88 168,74 168,79 104,93" fill="#0F3887"/>
+    <polygon points="106,100 178,84 178,87 106,103" fill="#1B63ED" fill-opacity="0.5"/>
+    <polygon points="108,110 166,97 166,100 108,113" fill="#1B63ED" fill-opacity="0.3"/>
+    <polygon points="110,120 152,111 152,114 110,123" fill="#1B63ED" fill-opacity="0.3"/>
+
+    <!-- Signature Line -->
+    <polygon points="108,146 142,138 142,140 108,148" fill="#0F3887" fill-opacity="0.7"/>
+
+    <!-- 3D Golden-Lime Wax Seal & Ribbons (Bottom Right of Certificate) -->
+    <g transform="translate(162, 134) skewY(-13)">
+      <!-- Ribbons -->
+      <path d="M12 24L6 42L14 38L22 42L16 24" fill="#0F3887"/>
+      <path d="M18 24L26 44L20 40L14 44L14 24" fill="#1B63ED"/>
+      <!-- Outer Wax Rim -->
+      <circle cx="16" cy="16" r="16" fill="url(#ic-lime)" stroke="#FFFFFF" stroke-width="2" filter="url(#ic-glow)"/>
+      <circle cx="16" cy="16" r="12" fill="none" stroke="#0F3887" stroke-width="1.2" stroke-dasharray="2 2"/>
+      <!-- Inner Star / Badge -->
+      <polygon points="16,9 18,13 23,13 19,16 20,21 16,18 12,21 13,16 9,13 14,13" fill="#0F3887"/>
+    </g>
+  </g>
+
+  <!-- Left Floating Global ISO / International Globe Badge -->
+  <g filter="url(#ic-drop)" transform="translate(38, 64) skewY(8)">
+    <circle cx="22" cy="22" r="18" fill="url(#ic-blue)" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Globe Lines -->
+    <ellipse cx="22" cy="22" rx="16" ry="7" fill="none" stroke="#D7F055" stroke-width="1.5" filter="url(#ic-glow)"/>
+    <ellipse cx="22" cy="22" rx="7" ry="16" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="6" y1="22" x2="38" y2="22" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+
+  <!-- Right Floating 3D Sparkle Star -->
+  <g filter="url(#ic-drop)" transform="translate(208, 68)">
+    <path d="M16 2L19 11L28 14L19 17L16 26L13 17L4 14L13 11Z" fill="url(#ic-lime)" stroke="#FFFFFF" stroke-width="1.5" filter="url(#ic-glow)"/>
+  </g>
+
+  <!-- Floating 3D Micro-Cubes -->
+  <g transform="translate(48, 145)">
+    <polygon points="9,0 18,5 9,10 0,5" fill="#D7F055"/>
+    <polygon points="0,5 9,10 9,18 0,13" fill="#A4C226"/>
+    <polygon points="9,10 18,5 18,13 9,18" fill="#C2DC35"/>
+  </g>
+</svg>

@@ -15,7 +15,7 @@ const columns = [
   { key: "col1", links: [["l1", "/"], ["l2", "/"], ["l3", "/"], ["l4", "/"]] },
   { key: "col2", links: [["l1", "/#corporate"], ["l2", "/#corporate"], ["l3", "/#corporate"]] },
   { key: "col3", links: [["l1", "/#courses"], ["l2", "/#courses"], ["l3", "/#courses"], ["l4", "/#courses"], ["l5", "/#courses"]] },
-  { key: "col4", links: [["l1", "/#news"], ["l2", "/#news"], ["l3", "/#news"]] },
+  { key: "col4", links: [["l1", "/#news"], ["l2", "/events"], ["l3", "/#news"]] },
   { key: "col5", links: [["l1", "/contact"], ["l2", "/contact"], ["l3", "/faq"]] },
 ] as const;
 
@@ -29,7 +29,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer>
+    <footer className="mt-20 ">
       <div className="w-full rounded-t-[40px] bg-[#1B1B1B] pt-12 pb-6 text-white"><div className="mx-auto w-[90%] max-w-[1280px]">
         <div className="flex flex-wrap items-center justify-between gap-6">
           <Link href="/" aria-label="Container Academy">

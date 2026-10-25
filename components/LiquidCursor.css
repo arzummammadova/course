@@ -1,0 +1,6 @@
+.liquid-cursor { position:fixed; top:0; left:0; z-index:100; width:32px; height:32px; pointer-events:none; opacity:0; transition:opacity .2s; will-change:transform; }
+.liquid-cursor[data-visible="true"] { opacity:1; }
+.liquid-cursor > span { display:block; width:100%; height:100%; border-radius:42% 58% 55% 45% / 48% 42% 58% 52%; border:1px solid #629aff80; background:radial-gradient(circle at 28% 20%,#ffffffb3,transparent 42%),linear-gradient(135deg,#bdeaff40,#1b63ed18 60%,#d7f05540); box-shadow:inset 1px 1px 3px #ffffffd9,inset -1px -1px 3px #1b63ed26,0 3px 12px #1b63ed14; transition:scale .25s,background .25s,border-color .25s; }
+.liquid-cursor[data-interactive="true"] > span { scale:1.55; border-color:#1b63ed99; background:radial-gradient(circle at 28% 20%,#ffffffb3,transparent 42%),linear-gradient(135deg,#bdeaff50,#1b63ed20 60%,#d7f05555); }
+.liquid-cursor[data-pressed="true"] > span { scale:.75; }
+@media (hover:none), (pointer:coarse), (prefers-reduced-motion:reduce) { .liquid-cursor { display:none; } }

@@ -20,10 +20,10 @@
 .course-card h3 { margin: 0; color: #111; font-size: 16px; font-weight: 500; line-height: 1.4; }
 .course-card-arrow { display: grid; place-items: center; flex: 0 0 22px; height: 22px; border-radius: 50%; background: #f3f5f9; color: #8391a4; }
 .course-card p { max-width: 180px; margin: 6px 0 0; font-size: 12px; line-height: 1.5; color: #748194; }
-.course-art { display: block; width: 83%; height: auto; max-width: 230px; align-self: center; margin: auto auto 0; padding-top: 8px; object-fit: contain; }
-.course-art-lime { filter: hue-rotate(30deg); }
-.course-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px #1b63ed12; }
-.course-card:hover .course-card-arrow { color: #fff; background: #1b63ed; }
+.course-art { display: block; width: 85%; height: auto; max-width: 240px; align-self: center; margin: auto auto 0; padding-top: 10px; object-fit: contain; transition: transform .3s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.course-card:hover { transform: translateY(-5px); box-shadow: 0 16px 36px #1b63ed18; }
+.course-card:hover .course-art { transform: translateY(-4px) scale(1.04); }
+.course-card:hover .course-card-arrow { color: #fff; background: #1b63ed; transform: translateX(2px); }
 .course-card:focus-visible, .courses-apply:focus-visible { outline: 3px solid #1b63ed; outline-offset: 5px; }
 @media (max-width: 1100px) {
   .courses-apply { flex-basis: 180px; font-size: 14px; }

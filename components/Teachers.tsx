@@ -47,7 +47,7 @@ export default function Teachers() {
         </div>
         <div id="teachers-track" ref={track} className="teachers-track" tabIndex={0} role="region" aria-label={t("list")}>
           {teachers.map((key, index) => <motion.article className="teacher-card" key={key} initial={reduceMotion ? false : { opacity: 0, y: 24 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .2 }} transition={{ duration: .5, delay: reduceMotion ? 0 : Math.min(index * .07, .28) }}>
-            <div className="teacher-photo"><Image src={`/media/teacher-${index + 1}.jpg`} alt={t("photoAlt", { name: t(`${key}.name`) })} fill sizes="(max-width: 600px) 70vw, 300px" /></div>
+            <div className="teacher-photo"><Image src={`/media/mentors/mentor-${index + 1}.jpg`} alt={t("photoAlt", { name: t(`${key}.name`) })} fill sizes="(max-width: 600px) 70vw, 300px" /></div>
             <h3>{t(`${key}.name`)}</h3>
             <p>{t(`${key}.role`)}</p>
           </motion.article>)}

@@ -1,0 +1,108 @@
+<svg width="286" height="235" viewBox="0 0 286 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="cs-case" x1="60" y1="90" x2="220" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D74FF"/>
+      <stop offset="60%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0F3887"/>
+    </linearGradient>
+
+    <linearGradient id="cs-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="cs-cv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F6FE"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="cs-shadow" x="30" y="160" width="226" height="70" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+    </filter>
+    <filter id="cs-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="cs-drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#0F3887" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Shadows -->
+  <ellipse cx="143" cy="195" rx="85" ry="20" fill="#1B63ED" fill-opacity="0.25" filter="url(#cs-shadow)"/>
+  <ellipse cx="143" cy="193" rx="50" ry="12" fill="#0F3887" fill-opacity="0.2"/>
+
+  <!-- Background Orbit Resonance -->
+  <g opacity="0.6">
+    <ellipse cx="143" cy="115" rx="105" ry="46" stroke="#1B63ED" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <circle cx="56" cy="120" r="3" fill="#38BDF8"/>
+    <circle cx="228" cy="98" r="3" fill="#D7F055" filter="url(#cs-glow)"/>
+  </g>
+
+  <!-- 3D Professional Career Briefcase (Centered) -->
+  <g filter="url(#cs-drop)" transform="translate(16, 0)">
+    <!-- Briefcase Main Body (Isometric Box) -->
+    <polygon points="135,116 205,140 185,198 115,174" fill="#09255B"/>
+    <polygon points="75,140 135,116 115,174 55,198" fill="url(#cs-case)"/>
+    <polygon points="75,140 135,116 115,174 55,198" stroke="#60A5FA" stroke-width="1.2"/>
+    
+    <!-- Briefcase Front Flap -->
+    <polygon points="75,140 135,116 127,144 67,168" fill="#1B63ED"/>
+    <polygon points="75,140 135,116 127,144 67,168" stroke="#FFFFFF" stroke-width="1.5"/>
+
+    <!-- Gold/Lime Metallic Clasp Lock -->
+    <polygon points="95,152 107,147 104,159 92,164" fill="url(#cs-lime)" stroke="#FFFFFF" stroke-width="1" filter="url(#cs-glow)"/>
+    <circle cx="99" cy="156" r="2" fill="#0F3887"/>
+
+    <!-- Briefcase Handle -->
+    <path d="M96 124 C96 112 114 105 114 105" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M96 124 C96 112 114 105 114 105" stroke="#D7F055" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <!-- 3D Verified CV Resume Sheet (Angled Right) -->
+  <g filter="url(#cs-drop)" transform="translate(142, 48) skewY(-16)">
+    <!-- Paper -->
+    <rect x="0" y="0" width="76" height="105" rx="8" fill="url(#cs-cv)" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Header Bar -->
+    <rect x="0" y="0" width="76" height="24" rx="8" fill="#1B63ED"/>
+    <!-- Photo Avatar Placeholder -->
+    <circle cx="16" cy="12" r="6" fill="#FFFFFF"/>
+    <circle cx="16" cy="12" r="4" fill="url(#cs-lime)"/>
+    <!-- Name Lines -->
+    <rect x="28" y="8" width="38" height="4" rx="2" fill="#FFFFFF"/>
+    <rect x="28" y="15" width="24" height="3" rx="1.5" fill="#93C5FD"/>
+
+    <!-- Resume Skill Rows -->
+    <rect x="8" y="34" width="46" height="4" rx="2" fill="#1B63ED" fill-opacity="0.6"/>
+    <rect x="8" y="42" width="60" height="3" rx="1.5" fill="#1B63ED" fill-opacity="0.3"/>
+    <rect x="8" y="48" width="52" height="3" rx="1.5" fill="#1B63ED" fill-opacity="0.3"/>
+
+    <rect x="8" y="58" width="40" height="4" rx="2" fill="#1B63ED" fill-opacity="0.6"/>
+    <rect x="8" y="66" width="58" height="3" rx="1.5" fill="#1B63ED" fill-opacity="0.3"/>
+    <rect x="8" y="72" width="48" height="3" rx="1.5" fill="#1B63ED" fill-opacity="0.3"/>
+
+    <!-- Big Verified Checkmark Badge -->
+    <circle cx="58" cy="88" r="11" fill="url(#cs-lime)" stroke="#FFFFFF" stroke-width="2" filter="url(#cs-glow)"/>
+    <path d="M53 88L57 92L64 84" stroke="#0F3887" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Left Floating 3D Career Growth Stairs / Arrow -->
+  <g filter="url(#cs-drop)" transform="translate(38, 70)">
+    <!-- Upward Growth Arrow -->
+    <path d="M10 50L22 36L34 22L46 8" stroke="#D7F055" stroke-width="4" stroke-linecap="round" filter="url(#cs-glow)"/>
+    <polygon points="48,4 34,10 42,18" fill="#D7F055"/>
+    <!-- Stair Steps -->
+    <polygon points="6,56 16,52 16,60 6,64" fill="#1B63ED"/>
+    <polygon points="18,44 28,40 28,48 18,52" fill="#1B63ED"/>
+    <polygon points="30,32 40,28 40,36 30,40" fill="#38BDF8"/>
+  </g>
+
+  <!-- Micro 3D Cube -->
+  <g transform="translate(205, 150)">
+    <polygon points="9,0 18,5 9,10 0,5" fill="#D7F055"/>
+    <polygon points="0,5 9,10 9,18 0,13" fill="#A4C226"/>
+    <polygon points="9,10 18,5 18,13 9,18" fill="#C2DC35"/>
+  </g>
+</svg>

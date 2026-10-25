@@ -3,7 +3,7 @@
 import { useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
 
-export default function HomeApplyForm() {
+export default function HomeApplyForm({ courseTitle = "" }: { courseTitle?: string }) {
   const t = useTranslations("home.application.form");
   const [sent, setSent] = useState(false);
 
@@ -24,7 +24,7 @@ export default function HomeApplyForm() {
         <label><span>{t("surname")}</span><input name="surname" placeholder={t("surname")} required minLength={2} /></label>
       </div>
       <label><span>{t("phone")}</span><input name="phone" type="tel" placeholder={t("phone")} required pattern="[+0-9 ()-]{7,20}" /></label>
-      <label><span>{t("course")}</span><input name="course" placeholder={t("course")} required /></label>
+      <label><span>{t("course")}</span><input name="course" placeholder={t("course")} defaultValue={courseTitle} required /></label>
       <button type="submit">{t("submit")}</button>
     </form>
   );

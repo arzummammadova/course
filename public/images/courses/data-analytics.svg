@@ -1,0 +1,139 @@
+<svg width="386" height="294" viewBox="0 0 386 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="da-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="da-blue-top" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1B63ED"/>
+    </linearGradient>
+
+    <linearGradient id="da-blue-side1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0F3887"/>
+    </linearGradient>
+
+    <linearGradient id="da-blue-side2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D74FF"/>
+      <stop offset="100%" stop-color="#154EBD"/>
+    </linearGradient>
+
+    <linearGradient id="da-grid-plane" x1="80" y1="130" x2="280" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#E2EEFC" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="da-shadow" x="50" y="200" width="286" height="85" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+    </filter>
+    <filter id="da-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="da-drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0B2B68" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Shadows -->
+  <ellipse cx="193" cy="242" rx="115" ry="25" fill="#1B63ED" fill-opacity="0.22" filter="url(#da-shadow)"/>
+  <ellipse cx="193" cy="240" rx="72" ry="15" fill="#0F3887" fill-opacity="0.2"/>
+
+  <!-- Background Isometric Grid Plane -->
+  <g filter="url(#da-drop)">
+    <polygon points="193,124 305,178 193,232 81,178" fill="url(#da-grid-plane)" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Grid Internal Lines -->
+    <line x1="137" y1="151" x2="249" y2="205" stroke="#1B63ED" stroke-width="1" stroke-opacity="0.2"/>
+    <line x1="165" y1="137.5" x2="277" y2="191.5" stroke="#1B63ED" stroke-width="1" stroke-opacity="0.2"/>
+    <line x1="249" y1="151" x2="137" y2="205" stroke="#1B63ED" stroke-width="1" stroke-opacity="0.2"/>
+    <line x1="221" y1="137.5" x2="109" y2="191.5" stroke="#1B63ED" stroke-width="1" stroke-opacity="0.2"/>
+  </g>
+
+  <!-- 3D Bar Chart Pillar 1 (Lowest - Glass Blue) -->
+  <g filter="url(#da-drop)">
+    <!-- Left Face -->
+    <polygon points="112,176 130,185 130,165 112,156" fill="#1B63ED" fill-opacity="0.6"/>
+    <!-- Right Face -->
+    <polygon points="130,185 148,176 148,156 130,165" fill="#0F3887" fill-opacity="0.8"/>
+    <!-- Top Face -->
+    <polygon points="130,147 148,156 130,165 112,156" fill="#60A5FA"/>
+    <polygon points="130,147 148,156 130,165 112,156" stroke="#FFFFFF" stroke-width="1.2"/>
+  </g>
+
+  <!-- 3D Bar Chart Pillar 2 (Medium - Royal Blue) -->
+  <g filter="url(#da-drop)">
+    <!-- Left Face -->
+    <polygon points="146,182 164,191 164,142 146,133" fill="url(#da-blue-side2)"/>
+    <!-- Right Face -->
+    <polygon points="164,191 182,182 182,133 164,142" fill="url(#da-blue-side1)"/>
+    <!-- Top Face -->
+    <polygon points="164,124 182,133 164,142 146,133" fill="url(#da-blue-top)"/>
+    <polygon points="164,124 182,133 164,142 146,133" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+
+  <!-- 3D Bar Chart Pillar 3 (High - Deep Blue) -->
+  <g filter="url(#da-drop)">
+    <!-- Left Face -->
+    <polygon points="180,186 198,195 198,118 180,109" fill="url(#da-blue-side2)"/>
+    <!-- Right Face -->
+    <polygon points="198,195 216,186 216,109 198,118" fill="url(#da-blue-side1)"/>
+    <!-- Top Face -->
+    <polygon points="198,100 216,109 198,118 180,109" fill="url(#da-blue-top)"/>
+    <polygon points="198,100 216,109 198,118 180,109" stroke="#FFFFFF" stroke-width="1.5"/>
+  </g>
+
+  <!-- 3D Bar Chart Pillar 4 (Highest Peak - Vibrant Lime & Crown) -->
+  <g filter="url(#da-drop)">
+    <!-- Left Face -->
+    <polygon points="214,190 232,199 232,85 214,76" fill="#1B63ED"/>
+    <!-- Right Face -->
+    <polygon points="232,199 250,190 250,76 232,85" fill="#0C2F70"/>
+    <!-- Top Face (Crowned in Glowing Lime) -->
+    <polygon points="232,67 250,76 232,85 214,76" fill="url(#da-lime)"/>
+    <polygon points="232,67 250,76 232,85 214,76" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="232" cy="76" r="3.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Glowing 3D Trend Arrow Curve (Upward Trajectory) -->
+  <g filter="url(#da-drop)">
+    <path d="M120 160 Q160 145 190 115 T240 65 L262 52" stroke="#D7F055" stroke-width="4" stroke-linecap="round" fill="none" filter="url(#da-glow)"/>
+    <!-- Arrow Head in Electric Lime -->
+    <polygon points="266,48 250,56 258,68" fill="#D7F055" stroke="#FFFFFF" stroke-width="1.2"/>
+    <!-- Floating Glowing Data Nodes -->
+    <circle cx="130" cy="147" r="4.5" fill="#FFFFFF" stroke="#1B63ED" stroke-width="2"/>
+    <circle cx="164" cy="124" r="4.5" fill="#FFFFFF" stroke="#1B63ED" stroke-width="2"/>
+    <circle cx="198" cy="100" r="4.5" fill="#FFFFFF" stroke="#1B63ED" stroke-width="2"/>
+    <circle cx="232" cy="67" r="5" fill="#D7F055" stroke="#FFFFFF" stroke-width="2" filter="url(#da-glow)"/>
+  </g>
+
+  <!-- Left Floating 3D Donut Chart Segment -->
+  <g filter="url(#da-drop)" transform="translate(44, 76)">
+    <!-- Donut Base -->
+    <ellipse cx="36" cy="36" rx="34" ry="22" fill="#0F3887" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Donut Segments -->
+    <path d="M36 14 C52 14 68 23 68 36 C68 45 56 54 44 57 L40 44 C46 42 52 38 52 36 C52 28 44 24 36 24 Z" fill="url(#da-lime)" filter="url(#da-glow)"/>
+    <path d="M36 14 C20 14 6 23 6 36 C6 47 18 56 36 58 L36 44 C26 44 18 38 18 36 C18 28 26 24 36 24 Z" fill="#38BDF8"/>
+    <!-- Donut Hole -->
+    <ellipse cx="36" cy="36" rx="14" ry="9" fill="#FFFFFF"/>
+    <text x="36" y="39" font-family="system-ui, sans-serif" font-weight="800" font-size="9" fill="#1B63ED" text-anchor="middle">78%</text>
+  </g>
+
+  <!-- Right Floating Metric Growth Badge Pill -->
+  <g filter="url(#da-drop)" transform="translate(260, 115) skewY(-8)">
+    <rect x="0" y="0" width="82" height="38" rx="12" fill="#0F3887" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="18" cy="19" r="8" fill="url(#da-lime)"/>
+    <path d="M15 21L18 16L21 21" stroke="#0F3887" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="50" y="24" font-family="system-ui, sans-serif" font-weight="700" font-size="13" fill="#D7F055">+94%</text>
+  </g>
+
+  <!-- Floating 3D Magnifying Glass Examining Data -->
+  <g filter="url(#da-drop)" transform="translate(230, 155) rotate(25)">
+    <circle cx="22" cy="22" r="16" fill="#FFFFFF" fill-opacity="0.3" stroke="#1B63ED" stroke-width="3"/>
+    <line x1="34" y1="34" x2="48" y2="48" stroke="#1B63ED" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="19" cy="19" r="4" fill="#D7F055" filter="url(#da-glow)"/>
+  </g>
+</svg>

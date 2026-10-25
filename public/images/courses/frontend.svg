@@ -1,0 +1,136 @@
+<svg width="386" height="294" viewBox="0 0 386 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="fe-bg" x1="50" y1="50" x2="330" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B63ED" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#D7F055" stop-opacity="0.08"/>
+    </linearGradient>
+    
+    <linearGradient id="fe-screen-top" x1="120" y1="50" x2="280" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D74FF"/>
+      <stop offset="50%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0F3887"/>
+    </linearGradient>
+
+    <linearGradient id="fe-screen-glass" x1="90" y1="80" x2="270" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F4F8FF" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <linearGradient id="fe-lime-glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="fe-code-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1B63ED"/>
+    </linearGradient>
+
+    <linearGradient id="fe-card-glass" x1="0" y1="0" x2="120" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#DCE7FA" stop-opacity="0.75"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="fe-shadow" x="50" y="190" width="286" height="90" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="16" result="blur"/>
+    </filter>
+    <filter id="fe-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="fe-card-drop" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0F3887" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Floor Shadow -->
+  <ellipse cx="193" cy="236" rx="120" ry="24" fill="#1B63ED" fill-opacity="0.22" filter="url(#fe-shadow)"/>
+  <ellipse cx="193" cy="235" rx="75" ry="14" fill="#0F3887" fill-opacity="0.2"/>
+
+  <!-- Background Tech Orbit Accent -->
+  <g opacity="0.6">
+    <ellipse cx="193" cy="140" rx="135" ry="54" transform="rotate(-14 193 140)" stroke="url(#fe-code-blue)" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <circle cx="95" cy="108" r="4.5" fill="#D7F055" filter="url(#fe-glow)"/>
+    <circle cx="295" cy="172" r="3.5" fill="#38BDF8"/>
+  </g>
+
+  <!-- Main 3D Browser Window (Isometric Perspective) -->
+  <g filter="url(#fe-card-drop)" transform="translate(14, -6)">
+    <!-- 3D Window Body Base & Depth Layer -->
+    <polygon points="98,90 274,48 274,186 98,228" fill="#0C2E70" fill-opacity="0.9"/>
+    
+    <!-- Window Front Face (Frosted Canvas) -->
+    <polygon points="90,82 266,40 266,176 90,218" fill="url(#fe-screen-glass)"/>
+    <polygon points="90,82 266,40 266,176 90,218" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Window Top Header Bar -->
+    <polygon points="90,82 266,40 266,66 90,108" fill="url(#fe-screen-top)"/>
+
+    <!-- Window Traffic-Light Dots -->
+    <ellipse cx="108" cy="99" rx="3.5" ry="3" fill="#D7F055"/>
+    <ellipse cx="119" cy="96" rx="3.5" ry="3" fill="#38BDF8"/>
+    <ellipse cx="130" cy="93.5" rx="3.5" ry="3" fill="#FFFFFF" fill-opacity="0.8"/>
+
+    <!-- Header Search Pill Mockup -->
+    <polygon points="146,89 246,65 246,74 146,98" fill="#FFFFFF" fill-opacity="0.25"/>
+
+    <!-- Editor Line Grid (Ghost Code Lines) -->
+    <polygon points="106,122 150,111 150,115 106,126" fill="#1B63ED" fill-opacity="0.4"/>
+    <polygon points="106,132 170,117 170,121 106,136" fill="#1B63ED" fill-opacity="0.25"/>
+    <polygon points="106,142 138,134 138,138 106,146" fill="#1B63ED" fill-opacity="0.25"/>
+    <polygon points="106,152 160,139 160,143 106,156" fill="#D7F055" fill-opacity="0.7"/>
+
+    <!-- Center Floating 3D Code Tag < / > Badge -->
+    <g transform="translate(142, 110) skewY(-13.5)">
+      <!-- Badge Plate Shadow -->
+      <rect x="-2" y="2" width="76" height="42" rx="10" fill="#0F3887" fill-opacity="0.25"/>
+      <!-- Badge Plate (Gradient Royal Blue) -->
+      <rect x="0" y="0" width="76" height="42" rx="10" fill="url(#fe-screen-top)" stroke="#598CF1" stroke-width="1.5"/>
+      
+      <!-- Code Brackets < / > in Vibrant Lime & White -->
+      <path d="M22 14L14 21L22 28" stroke="#D7F055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M35 12L29 30" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M42 14L50 21L42 28" stroke="#D7F055" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="58" cy="16" r="2.5" fill="#38BDF8"/>
+    </g>
+
+    <!-- Bottom Status Bar -->
+    <polygon points="90,208 266,166 266,176 90,218" fill="#E2EDFC"/>
+    <polygon points="104,210 134,203 134,206 104,213" fill="#1B63ED" fill-opacity="0.5"/>
+  </g>
+
+  <!-- Left Floating React/Component Widget -->
+  <g filter="url(#fe-card-drop)" transform="translate(36, 128) skewY(14)">
+    <rect x="0" y="0" width="68" height="54" rx="10" fill="url(#fe-card-glass)" stroke="#FFFFFF" stroke-width="1.8"/>
+    <!-- React Atom Icon -->
+    <ellipse cx="34" cy="27" rx="18" ry="7" fill="none" stroke="#1B63ED" stroke-width="1.5"/>
+    <ellipse cx="34" cy="27" rx="18" ry="7" transform="rotate(60 34 27)" fill="none" stroke="#1B63ED" stroke-width="1.5"/>
+    <ellipse cx="34" cy="27" rx="18" ry="7" transform="rotate(120 34 27)" fill="none" stroke="#38BDF8" stroke-width="1.5"/>
+    <circle cx="34" cy="27" r="3.5" fill="#D7F055" filter="url(#fe-glow)"/>
+  </g>
+
+  <!-- Right Floating 3D Interactive UI Button Pill -->
+  <g filter="url(#fe-card-drop)" transform="translate(262, 102) skewY(-10)">
+    <!-- Button Background (Electric Lime) -->
+    <rect x="0" y="0" width="78" height="34" rx="17" fill="url(#fe-lime-glow)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <!-- Button Content -->
+    <circle cx="18" cy="17" r="7" fill="#1B63ED"/>
+    <path d="M16 14L21 17L16 20" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="31" y="14" width="32" height="6" rx="3" fill="#1B63ED" fill-opacity="0.8"/>
+  </g>
+
+  <!-- Modern Floating 3D Micro-Cubes -->
+  <g transform="translate(74, 68)">
+    <polygon points="12,0 24,7 12,14 0,7" fill="#D7F055"/>
+    <polygon points="0,7 12,14 12,24 0,17" fill="#A4C226"/>
+    <polygon points="12,14 24,7 24,17 12,24" fill="#C2DC35"/>
+  </g>
+
+  <g transform="translate(306, 178)">
+    <polygon points="10,0 20,6 10,12 0,6" fill="#38BDF8"/>
+    <polygon points="0,6 10,12 10,20 0,14" fill="#1B63ED"/>
+    <polygon points="10,12 20,6 20,14 10,20" fill="#2563EB"/>
+  </g>
+</svg>

@@ -3,6 +3,8 @@ import type { ReactNode } from "react";
 type Props = { slug: string };
 
 const icons: Record<string, ReactNode> = {
+  "graphic-design": <><path d="m200 75-85 120 85 65 85-65-85-120ZM200 75v96" /><circle cx="200" cy="187" r="16" /><path d="M115 195h170M153 260h94" /></>,
+  "software-testing": <><rect x="100" y="78" width="200" height="188" rx="20" /><path d="m132 133 12 12 22-26M185 133h80m-133 55 12 12 22-26M185 188h80M132 235h133" /></>,
   frontend: <><rect x="84" y="93" width="232" height="150" rx="18" /><path d="m143 151-28 22 28 22M258 151l28 22-28 22M218 132l-34 82" /></>,
   backend: <><ellipse cx="200" cy="117" rx="98" ry="34" /><path d="M102 117v92c0 19 44 34 98 34s98-15 98-34v-92M102 163c0 19 44 34 98 34s98-15 98-34" /><circle cx="261" cy="116" r="6" /><circle cx="261" cy="162" r="6" /></>,
   "ui-ux-design": <><rect x="78" y="76" width="244" height="188" rx="22" /><rect x="101" y="102" width="82" height="16" rx="8" /><rect x="101" y="137" width="198" height="75" rx="14" /><circle cx="124" cy="239" r="9" /><path d="M150 239h74M248 239h50" /></>,

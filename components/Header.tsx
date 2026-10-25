@@ -7,6 +7,7 @@ import { FiSend, FiMenu, FiX } from "react-icons/fi";
 import Logo from "./Logo";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { navItems } from "./navItems";
+import "./Header.css";
 
 
 export default function Header() {
@@ -25,14 +26,14 @@ export default function Header() {
             <Logo />
           </Link>
 
-          <nav aria-label={t("mainNav")} className="hidden items-center gap-8 lg:flex">
+          <nav aria-label={t("mainNav")} className="hidden items-center gap-4 xl:gap-6 lg:flex">
             {navItems.map((item) => (
               <Link
                 key={item.key}
                 href={item.href}
                 className={`text-sm font-semibold transition-colors hover:text-primary ${isActive(item.href) ? "text-primary" : "text-dark"}`}
               >
-                {t(item.key)}
+                <span className="header-nav-label">{t(item.key)}</span>
               </Link>
             ))}
           </nav>
@@ -67,7 +68,7 @@ export default function Header() {
                 onClick={() => setOpen(false)}
                 className={`rounded-lg px-3 py-2 text-sm font-semibold hover:bg-surface ${isActive(item.href) ? "text-primary" : "text-dark"}`}
               >
-                {t(item.key)}
+                <span className="header-nav-label">{t(item.key)}</span>
               </Link>
             ))}
             <Link

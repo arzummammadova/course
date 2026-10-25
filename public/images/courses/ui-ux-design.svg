@@ -1,0 +1,135 @@
+<svg width="386" height="294" viewBox="0 0 386 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="ux-phone-frame" x1="100" y1="40" x2="260" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0B2B68"/>
+    </linearGradient>
+
+    <linearGradient id="ux-screen" x1="120" y1="50" x2="250" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F6FE"/>
+    </linearGradient>
+
+    <linearGradient id="ux-layer-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#D7E6FD" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="ux-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="ux-pen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0F3887"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="ux-shadow" x="50" y="200" width="286" height="85" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+    </filter>
+    <filter id="ux-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="ux-drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#0B2B68" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Shadows -->
+  <ellipse cx="193" cy="240" rx="115" ry="25" fill="#1B63ED" fill-opacity="0.22" filter="url(#ux-shadow)"/>
+  <ellipse cx="193" cy="238" rx="70" ry="14" fill="#0F3887" fill-opacity="0.2"/>
+
+  <!-- Background Design Grid & Guide Marks -->
+  <g opacity="0.5">
+    <ellipse cx="193" cy="145" rx="135" ry="58" stroke="#1B63ED" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <!-- Alignment Crosshairs -->
+    <path d="M70 120H90 M80 110V130" stroke="#38BDF8" stroke-width="1.5"/>
+    <path d="M305 170H325 M315 160V180" stroke="#D7F055" stroke-width="1.5"/>
+  </g>
+
+  <!-- 3D Underlying Layer Artboard (Frosted Layer) -->
+  <g filter="url(#ux-drop)" transform="translate(150, 80) skewY(-15) rotate(10)">
+    <rect x="-30" y="25" width="105" height="150" rx="14" fill="url(#ux-layer-glass)" stroke="#FFFFFF" stroke-width="2"/>
+    <line x1="-15" y1="45" x2="55" y2="45" stroke="#1B63ED" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.4"/>
+    <line x1="-15" y1="65" x2="35" y2="65" stroke="#1B63ED" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.4"/>
+  </g>
+
+  <!-- Main 3D Phone / App Screen Viewport (Centered Isometric) -->
+  <g filter="url(#ux-drop)" transform="translate(14, -4)">
+    <!-- 3D Extrusion Side Wall -->
+    <polygon points="128,78 238,42 238,198 128,234" fill="#0A2863"/>
+    
+    <!-- Phone Front Face -->
+    <polygon points="120,70 230,34 230,190 120,226" fill="url(#ux-screen)"/>
+    <polygon points="120,70 230,34 230,190 120,226" stroke="#FFFFFF" stroke-width="2.5"/>
+
+    <!-- Screen Speaker Notch -->
+    <polygon points="166,48 184,42 184,45 166,51" fill="#1B63ED" fill-opacity="0.7"/>
+
+    <!-- UI Component 1: Header / Avatar Pill -->
+    <polygon points="132,80 148,75 148,91 132,96" fill="#1B63ED" rx="4"/>
+    <polygon points="154,78 196,65 196,71 154,84" fill="#1B63ED" fill-opacity="0.6"/>
+    <polygon points="154,86 182,77 182,81 154,90" fill="#93C5FD"/>
+
+    <!-- UI Component 2: Main Hero Card Mockup -->
+    <polygon points="132,106 218,78 218,136 132,164" fill="url(#ux-phone-frame)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <!-- Card Graphic Illustration -->
+    <circle cx="156" cy="128" r="10" fill="#D7F055" filter="url(#ux-glow)"/>
+    <polygon points="142,150 166,134 186,146 208,124 208,139 142,160" fill="#38BDF8" fill-opacity="0.5"/>
+
+    <!-- UI Component 3: Call-To-Action Button in Neon Lime -->
+    <g transform="translate(132, 172) skewY(-18)">
+      <rect x="0" y="0" width="86" height="22" rx="11" fill="url(#ux-lime)" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="22" y="7" width="42" height="7" rx="3.5" fill="#0F3887"/>
+    </g>
+  </g>
+
+  <!-- Left Floating Figma-style Pen Tool with Bezier Handles -->
+  <g filter="url(#ux-drop)" transform="translate(48, 86) rotate(-22)">
+    <!-- Pen Tool Body -->
+    <path d="M22 6L42 26L30 46L10 26Z" fill="url(#ux-pen)" stroke="#FFFFFF" stroke-width="1.8"/>
+    <!-- Pen Tool Metal Nib -->
+    <path d="M10 26L30 46L24 60L16 60Z" fill="#D7F055"/>
+    <line x1="20" y1="46" x2="20" y2="56" stroke="#0F3887" stroke-width="1.5"/>
+    <circle cx="20" cy="58" r="1.5" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Bezier Interactive Curve Vector Handles -->
+  <g transform="translate(56, 172)">
+    <path d="M10 24C30 5 60 40 85 15" stroke="#D7F055" stroke-width="2.5" fill="none"/>
+    <!-- Anchor Points -->
+    <circle cx="10" cy="24" r="4" fill="#1B63ED" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="85" cy="15" r="4" fill="#D7F055" stroke="#FFFFFF" stroke-width="1.5" filter="url(#ux-glow)"/>
+    <!-- Handle Arms -->
+    <line x1="60" y1="36" x2="85" y2="15" stroke="#93C5FD" stroke-width="1.2" stroke-dasharray="2 2"/>
+    <rect x="57" y="33" width="6" height="6" fill="#FFFFFF" stroke="#1B63ED" stroke-width="1"/>
+  </g>
+
+  <!-- Right Floating Color Swatch Palette Chips -->
+  <g filter="url(#ux-drop)" transform="translate(272, 92) skewY(-12)">
+    <rect x="0" y="0" width="72" height="64" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.8"/>
+    <!-- Palette Circles -->
+    <circle cx="20" cy="22" r="9" fill="#1B63ED"/>
+    <circle cx="52" cy="22" r="9" fill="#D7F055" filter="url(#ux-glow)"/>
+    <circle cx="20" cy="46" r="9" fill="#38BDF8"/>
+    <circle cx="52" cy="46" r="9" fill="#0F3887"/>
+  </g>
+
+  <!-- Floating 3D Cursor Arrow Pointing to Interactive Button -->
+  <g filter="url(#ux-drop)" transform="translate(232, 168) rotate(-15)">
+    <path d="M0 0L24 10L14 15L20 28L14 31L8 18L0 22Z" fill="#1B63ED" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <circle cx="2" cy="2" r="3" fill="#D7F055" filter="url(#ux-glow)"/>
+  </g>
+
+  <!-- Floating Micro 3D Cube Accents -->
+  <g transform="translate(62, 54)">
+    <polygon points="10,0 20,6 10,12 0,6" fill="#D7F055"/>
+    <polygon points="0,6 10,12 10,20 0,14" fill="#A4C226"/>
+    <polygon points="10,12 20,6 20,14 10,20" fill="#C2DC35"/>
+  </g>
+</svg>

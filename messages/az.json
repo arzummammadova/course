@@ -23,7 +23,8 @@
     "home": "Container Academy — ana səhifə",
     "language": "Dili dəyişin",
     "mainNav": "Əsas menyu",
-    "faq": "Suallar"
+    "faq": "Suallar",
+    "events": "Tədbirlər"
   },
   "home": {
     "future": {
@@ -181,7 +182,17 @@
         "text": "Docker, Kubernetes və CI/CD ilə proqramları avtomatik qurub yerləşdirin.",
         "duration": "5 ay"
       },
-      "durationLabel": "Müddət"
+      "durationLabel": "Müddət",
+      "c7": {
+        "title": "Qrafik dizayn",
+        "text": "Vizual ideyaları brend və rəqəmsal dizaynlara çevirin.",
+        "duration": "Konsultasiyada dəqiqləşdirilir"
+      },
+      "c8": {
+        "title": "QA / Proqram təminatının testi",
+        "text": "Tətbiqləri yoxlayın, xətaları tapın və keyfiyyəti artırın.",
+        "duration": "Konsultasiyada dəqiqləşdirilir"
+      }
     },
     "stats": {
       "s1": {
@@ -211,7 +222,8 @@
         "imageAlt": "Birlikdə layihə üzərində çalışan tələbələr",
         "date": "15 oktyabr 2026",
         "title": "Yeni qruplara qəbul başladı",
-        "text": "Payız qrupları üçün qeydiyyat davam edir. Yerinizi indidən ayırın."
+        "text": "Payız qrupları üçün qeydiyyat davam edir. Yerinizi indidən ayırın.",
+        "body": "İstiqamət seçərkən maraqlarınızı və öyrənməyə ayıra biləcəyiniz vaxtı nəzərə alın. Kurs proqramlarını müqayisə edin.\n\nBaşlama tarixi, dərs qrafiki və qeydiyyat şərtləri barədə məlumat üçün əlaqə səhifəsindən akademiyaya müraciət edin."
       },
       "n2": {
         "category": "Tədbir",
@@ -219,7 +231,8 @@
         "imageAlt": "Kampusda dərsə hazırlaşan tələbələr",
         "date": "2 oktyabr 2026",
         "title": "Açıq qapı günü",
-        "text": "Akademiyaya gəlin, mentorlarla tanış olun və suallarınızı birbaşa verin."
+        "text": "Akademiyaya gəlin, mentorlarla tanış olun və suallarınızı birbaşa verin.",
+        "body": "Açıq qapı günü tədris mühiti ilə tanış olmaq və kurs seçimi barədə suallar vermək üçün fürsətdir. Görüşdən əvvəl suallarınızı qeyd edin.\n\nİştirak, tarix və proqram barədə məlumatı akademiyanın əlaqə səhifəsindən dəqiqləşdirə bilərsiniz."
       },
       "n3": {
         "category": "Tərəfdaşlıq",
@@ -227,7 +240,36 @@
         "imageAlt": "Kitabxanada birlikdə işləyən tələbələr",
         "date": "20 sentyabr 2026",
         "title": "Yeni korporativ tərəfdaşlıq",
-        "text": "Daha bir şirkətlə təlim əməkdaşlığına başladıq."
+        "text": "Daha bir şirkətlə təlim əməkdaşlığına başladıq.",
+        "body": "Korporativ təlimdə komandanın öyrənmə ehtiyaclarını müəyyənləşdirmək əsas addımdır. Praktik tapşırıqlar bilikləri iş mühitinə tətbiq etməyə kömək edir.\n\nƏməkdaşlıq və komandaya uyğun təlim imkanları barədə məlumat almaq üçün akademiya ilə əlaqə saxlayın."
+      },
+      "back": "Bütün xəbərlər",
+      "n4": {
+        "category": "Bloq",
+        "readTime": "2 dəq. oxuma vaxtı",
+        "imageAlt": "Birlikdə layihə üzərində çalışan tələbələr",
+        "date": "15 sentyabr 2026",
+        "title": "İlk portfolio layihənizi necə hazırlamalı?",
+        "text": "Biliklərinizi göstərən kiçik, tamamlanmış layihə ilə başlayın.",
+        "body": "Layihə üçün həll etmək istədiyiniz konkret problemi müəyyən edin. Əsas funksiyaları yazın və işi kiçik mərhələlərə bölün.\n\nNəticəni fərqli ekranlarda yoxlayın. Portfolio təqdimatında məqsədi, istifadə etdiyiniz alətləri və öyrəndiklərinizi izah edin."
+      },
+      "n5": {
+        "category": "Bloq",
+        "readTime": "2 dəq. oxuma vaxtı",
+        "imageAlt": "Kampusda dərsə hazırlaşan tələbələr",
+        "date": "10 sentyabr 2026",
+        "title": "Texnologiya sahəsində karyera planı",
+        "text": "Maraqlarınıza uyğun istiqamət seçin və öyrənmə planınızı qurun.",
+        "body": "Proqramlaşdırma, dizayn və məlumatlarla iş kimi sahələri kiçik tapşırıqlarla sınayın. Hansı işin sizə daha maraqlı olduğunu müşahidə edin.\n\nHəftəlik vaxt ayırın, bir mövzunu praktikada tətbiq edin və irəliləyişinizi qeyd edin. Layihələriniz növbəti addımı seçməyə kömək edəcək."
+      },
+      "n6": {
+        "category": "Bloq",
+        "readTime": "2 dəq. oxuma vaxtı",
+        "imageAlt": "Kitabxanada birlikdə işləyən tələbələr",
+        "date": "5 sentyabr 2026",
+        "title": "Komanda ilə öyrənməyin üstünlükləri",
+        "text": "Birgə tapşırıqlar fərqli yanaşmaları sınamağa və bilikləri paylaşmağa kömək edir.",
+        "body": "Tapşırıqları aydın bölüşdürün və hər kəsin nəticəsini müzakirə edin. Öz həllinizi izah etmək mövzunu daha yaxşı anlamağa kömək edir.\n\nGeribildirimi konkret nümunələrlə verin. Çətinlikləri və həll yollarını qeyd edərək komanda üçün ümumi bilik bazası yaradın."
       }
     },
     "cta": {
@@ -634,6 +676,84 @@
       },
       "tools": "Linux, Bash, Git, Docker, Kubernetes, GitHub Actions, Terraform, Prometheus, Grafana",
       "career": "Junior DevOps mühəndisi və ya sistem mühəndisi kimi işə başlamağa hazır olacaqsınız."
+    },
+    "graphic-design": {
+      "intro": "Dizayn prinsiplərini öyrənərək loqo, brend kimliyi və rəqəmsal materiallar hazırlayın.",
+      "audience": {
+        "a1": "Vizual yaradıcılığa marağı olanlar",
+        "a2": "Dizayna sıfırdan başlamaq istəyənlər",
+        "a3": "Portfolio qurmaq istəyənlər"
+      },
+      "outcomes": {
+        "o1": "Kompozisiya qurmaq",
+        "o2": "Rəng və tipoqrafiyanı tətbiq etmək",
+        "o3": "Vektor qrafikası yaratmaq",
+        "o4": "Brend kimliyi hazırlamaq",
+        "o5": "Portfolio təqdim etmək"
+      },
+      "modules": {
+        "m1": {
+          "title": "Dizayn əsasları",
+          "text": "Kompozisiya, vizual iyerarxiya və rəng nəzəriyyəsi."
+        },
+        "m2": {
+          "title": "Tipoqrafiya",
+          "text": "Şrift seçimi, oxunaqlılıq və mətn düzümü."
+        },
+        "m3": {
+          "title": "Vektor qrafikası",
+          "text": "Illustrator ilə formalar, ikonlar və loqolar."
+        },
+        "m4": {
+          "title": "Şəkillərlə iş",
+          "text": "Photoshop ilə redaktə və kollaj."
+        },
+        "m5": {
+          "title": "Brend və portfolio",
+          "text": "Vizual kimlik və final dizayn layihəsi."
+        }
+      },
+      "tools": "Adobe Illustrator, Adobe Photoshop, Figma",
+      "career": "Qrafik dizayn və brend dizaynı üzrə başlanğıc portfolio hazırlayın."
+    },
+    "software-testing": {
+      "intro": "Test ssenariləri yazmağı, xətaları sənədləşdirməyi və veb tətbiqləri yoxlamağı öyrənin.",
+      "audience": {
+        "a1": "Detallara diqqət edənlər",
+        "a2": "İT sahəsinə başlamaq istəyənlər",
+        "a3": "Məhsul keyfiyyətinə marağı olanlar"
+      },
+      "outcomes": {
+        "o1": "Test planı hazırlamaq",
+        "o2": "Test ssenariləri yazmaq",
+        "o3": "Xətaları sənədləşdirmək",
+        "o4": "API sorğularını yoxlamaq",
+        "o5": "Test nəticələrini təqdim etmək"
+      },
+      "modules": {
+        "m1": {
+          "title": "Testin əsasları",
+          "text": "Proqramın həyat dövrü və test növləri."
+        },
+        "m2": {
+          "title": "Test dizaynı",
+          "text": "Test ssenariləri, sərhəd dəyərləri və yoxlama siyahıları."
+        },
+        "m3": {
+          "title": "Xəta hesabatları",
+          "text": "Təkrarlama addımları, prioritet və Jira."
+        },
+        "m4": {
+          "title": "API və verilənlər",
+          "text": "Postman sorğuları və SQL əsasları."
+        },
+        "m5": {
+          "title": "Praktik layihə",
+          "text": "Veb tətbiqin yoxlanılması və test hesabatı."
+        }
+      },
+      "tools": "Jira, Postman, SQL, Chrome DevTools",
+      "career": "Junior QA və manual test istiqaməti üçün praktik portfolio hazırlayın."
     }
   }
 }

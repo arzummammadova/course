@@ -1,0 +1,148 @@
+<svg width="386" height="294" viewBox="0 0 386 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="be-blue-grad" x1="100" y1="60" x2="280" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2E76FF"/>
+      <stop offset="50%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0A2D6E"/>
+    </linearGradient>
+
+    <linearGradient id="be-cylinder-top" x1="120" y1="50" x2="260" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4C8DFF"/>
+      <stop offset="100%" stop-color="#1B63ED"/>
+    </linearGradient>
+
+    <linearGradient id="be-cylinder-side1" x1="120" y1="70" x2="260" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B63ED"/>
+      <stop offset="70%" stop-color="#0F3887"/>
+      <stop offset="100%" stop-color="#082357"/>
+    </linearGradient>
+
+    <linearGradient id="be-cylinder-side2" x1="120" y1="120" x2="260" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#236BEE"/>
+      <stop offset="60%" stop-color="#12419B"/>
+      <stop offset="100%" stop-color="#082357"/>
+    </linearGradient>
+
+    <linearGradient id="be-cylinder-side3" x1="120" y1="170" x2="260" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A5BD8"/>
+      <stop offset="60%" stop-color="#0E337A"/>
+      <stop offset="100%" stop-color="#061B44"/>
+    </linearGradient>
+
+    <linearGradient id="be-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="be-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#DCE7FA" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="be-shadow" x="60" y="200" width="266" height="85" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+    </filter>
+    <filter id="be-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="be-drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#082357" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Base Shadows -->
+  <ellipse cx="193" cy="242" rx="110" ry="26" fill="#1B63ED" fill-opacity="0.24" filter="url(#be-shadow)"/>
+  <ellipse cx="193" cy="240" rx="70" ry="16" fill="#0A2866" fill-opacity="0.2"/>
+
+  <!-- Background Data Flow Lines & Circuit Grid -->
+  <g opacity="0.65">
+    <path d="M75 190L130 190L160 160" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <circle cx="75" cy="190" r="3.5" fill="#38BDF8"/>
+    <path d="M315 130L265 130L240 150" stroke="#D7F055" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <circle cx="315" cy="130" r="3.5" fill="#D7F055" filter="url(#be-glow)"/>
+    <ellipse cx="193" cy="148" rx="138" ry="60" stroke="#1B63ED" stroke-width="1.2" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- 3D Database Tier 3 (Bottom Layer) -->
+  <g filter="url(#be-drop)">
+    <!-- Bottom Side Wall -->
+    <path d="M125 178 C125 198 155 214 193 214 C231 214 261 198 261 178 L261 198 C261 218 231 234 193 234 C155 234 125 218 125 198 Z" fill="url(#be-cylinder-side3)"/>
+    <path d="M125 198 C125 218 155 234 193 234 C231 234 261 218 261 198" stroke="#3B82F6" stroke-width="1" stroke-opacity="0.4"/>
+    <!-- Bottom Top Rim -->
+    <ellipse cx="193" cy="178" rx="68" ry="20" fill="url(#be-cylinder-top)"/>
+    <ellipse cx="193" cy="178" rx="68" ry="20" stroke="#60A5FA" stroke-width="1.5" stroke-opacity="0.5"/>
+    <!-- Bottom Status LED & Slot -->
+    <rect x="175" y="196" width="36" height="5" rx="2.5" fill="#12419B"/>
+    <circle cx="230" cy="196" r="3" fill="#D7F055" filter="url(#be-glow)"/>
+    <circle cx="240" cy="194" r="3" fill="#38BDF8"/>
+  </g>
+
+  <!-- 3D Database Tier 2 (Middle Layer) -->
+  <g filter="url(#be-drop)">
+    <!-- Middle Side Wall -->
+    <path d="M125 130 C125 150 155 166 193 166 C231 166 261 150 261 130 L261 150 C261 170 231 186 193 186 C155 186 125 170 125 150 Z" fill="url(#be-cylinder-side2)"/>
+    <path d="M125 150 C125 170 155 186 193 186 C231 186 261 170 261 150" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.5"/>
+    <!-- Middle Top Rim -->
+    <ellipse cx="193" cy="130" rx="68" ry="20" fill="url(#be-cylinder-top)"/>
+    <ellipse cx="193" cy="130" rx="68" ry="20" stroke="#93C5FD" stroke-width="1.5" stroke-opacity="0.6"/>
+    <!-- Middle Server Vents & Data Indicator -->
+    <line x1="165" y1="146" x2="205" y2="146" stroke="#93C5FD" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.5"/>
+    <line x1="165" y1="152" x2="195" y2="152" stroke="#93C5FD" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.3"/>
+    <circle cx="230" cy="148" r="3" fill="#D7F055" filter="url(#be-glow)"/>
+    <circle cx="240" cy="146" r="3" fill="#D7F055" filter="url(#be-glow)"/>
+  </g>
+
+  <!-- 3D Database Tier 1 (Top Layer) -->
+  <g filter="url(#be-drop)">
+    <!-- Top Side Wall -->
+    <path d="M125 82 C125 102 155 118 193 118 C231 118 261 102 261 82 L261 102 C261 122 231 138 193 138 C155 138 125 122 125 102 Z" fill="url(#be-cylinder-side1)"/>
+    <path d="M125 102 C125 122 155 138 193 138 C231 138 261 122 261 102" stroke="#93C5FD" stroke-width="1.2" stroke-opacity="0.6"/>
+    <!-- Top Disc Surface -->
+    <ellipse cx="193" cy="82" rx="68" ry="20" fill="url(#be-cylinder-top)"/>
+    <ellipse cx="193" cy="82" rx="68" ry="20" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Top Disc Inset Ring Glow -->
+    <ellipse cx="193" cy="82" rx="46" ry="13" fill="#12419B" stroke="#D7F055" stroke-width="1.8"/>
+    <circle cx="193" cy="82" r="5" fill="#D7F055" filter="url(#be-glow)"/>
+    <!-- Top LED Status Dots -->
+    <circle cx="225" cy="100" r="3" fill="#D7F055" filter="url(#be-glow)"/>
+    <circle cx="235" cy="98" r="3" fill="#38BDF8"/>
+  </g>
+
+  <!-- Left Floating 3D API / REST Code Badge -->
+  <g filter="url(#be-drop)" transform="translate(42, 90) skewY(8)">
+    <rect x="0" y="0" width="76" height="46" rx="10" fill="url(#be-glass)" stroke="#FFFFFF" stroke-width="1.8"/>
+    <!-- Terminal Title Bar -->
+    <rect x="0" y="0" width="76" height="14" rx="10" fill="#1B63ED"/>
+    <circle cx="8" cy="7" r="2.5" fill="#D7F055"/>
+    <circle cx="16" cy="7" r="2.5" fill="#38BDF8"/>
+    <!-- { API } Text Icon in Lime -->
+    <text x="38" y="34" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#0F3887" text-anchor="middle" letter-spacing="1">{ API }</text>
+  </g>
+
+  <!-- Right Floating 3D Tech Gear / Process Node -->
+  <g filter="url(#be-drop)" transform="translate(268, 70)">
+    <!-- Gear Shadow & Base -->
+    <circle cx="36" cy="36" r="26" fill="url(#be-blue-grad)" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Gear Teeth -->
+    <path d="M32 6H40V12H32Z M32 60H40V66H32Z M6 32H12V40H6Z M60 32H66V40H60Z M15 15L20 20L15 25L10 20Z M57 57L62 62L57 67L52 62Z" fill="#1B63ED"/>
+    <!-- Gear Center Core -->
+    <circle cx="36" cy="36" r="13" fill="#FFFFFF"/>
+    <circle cx="36" cy="36" r="8" fill="url(#be-lime)"/>
+  </g>
+
+  <!-- Floating 3D Data Packets (Isometric Cubes) -->
+  <g transform="translate(68, 168)">
+    <polygon points="11,0 22,6 11,12 0,6" fill="#D7F055"/>
+    <polygon points="0,6 11,12 11,21 0,15" fill="#A4C226"/>
+    <polygon points="11,12 22,6 22,15 11,21" fill="#C2DC35"/>
+  </g>
+
+  <g transform="translate(304, 185)">
+    <polygon points="12,0 24,7 12,14 0,7" fill="#38BDF8"/>
+    <polygon points="0,7 12,14 12,23 0,16" fill="#1B63ED"/>
+    <polygon points="12,14 24,7 24,16 12,23" fill="#2563EB"/>
+  </g>
+</svg>

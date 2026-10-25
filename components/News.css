@@ -2,7 +2,7 @@
 .news-inner { max-width: 1280px; margin: 0 auto; }
 .news-heading { max-width: 690px; margin-bottom: 38px; }
 .news-heading > span { color: #1b63ed; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
-.news-heading h2 { margin: 10px 0 0; color: #20242a; }
+.news-heading :is(h1, h2) { margin: 10px 0 0; color: #20242a; }
 .news-heading > p { margin: 13px 0 0; color: #6c7889; font-size: 14px; line-height: 1.6; }
 .news-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
 .news-card { overflow: hidden; min-width: 0; padding: 17px 17px 22px; border: 1px solid #e7ebf2; border-radius: 24px; background: #fff; transition: transform .25s, box-shadow .25s; }
@@ -17,12 +17,23 @@
 .news-cover h3 { position: absolute; left: 19px; bottom: 20px; width: 64%; margin: 0; font-size: clamp(17px,1.5vw,23px); font-weight: 600; line-height: 1.25; }
 .news-meta { display: flex; justify-content: space-between; gap: 12px; margin-top: 17px; color: #687587; font-size: 12px; }
 .news-meta span { display: flex; align-items: center; gap: 7px; }.news-meta svg { flex-shrink: 0; }
-.news-card > h4 { margin: 16px 0 0; overflow: hidden; color: #172033; font-size: 17px; font-weight: 600; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
-.news-card > p { display: -webkit-box; margin: 10px 0 0; overflow: hidden; color: #687587; font-size: 13px; line-height: 1.55; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.news-card-link > h4 { margin: 16px 0 0; overflow: hidden; color: #172033; font-size: 17px; font-weight: 600; line-height: 1.35; text-overflow: ellipsis; white-space: nowrap; }
+.news-card-link > p { display: -webkit-box; margin: 10px 0 0; overflow: hidden; color: #687587; font-size: 13px; line-height: 1.55; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
 .news-more { display: flex; justify-content: center; margin-top: 38px; }
 .news-more a { display: inline-flex; align-items: center; gap: 9px; min-height: 46px; padding: 0 20px; border-radius: 999px; background: #171c25; color: #fff; font-size: 13px; font-weight: 600; transition: background .2s, transform .2s; }
 .news-more a span { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; background: #fff; color: #171c25; }
 .news-more a:hover { background: #1b63ed; transform: translateY(-2px); }
-@media(max-width:950px){.news-grid{grid-template-columns:1fr 1fr}.news-card:last-child{grid-column:1/-1;max-width:calc(50% - 9px)}}
-@media(max-width:700px){.news-section{padding:60px 20px 48px}.news-heading{margin-bottom:28px}.news-grid{grid-template-columns:1fr}.news-card:last-child{grid-column:auto;max-width:none}.news-cover{aspect-ratio:1.55}.news-cover h3{font-size:22px}.news-card>h4{white-space:normal}.news-more{margin-top:28px}}
+@media(max-width:950px){.news-grid{grid-template-columns:1fr 1fr}.news-card:last-child:nth-child(odd){grid-column:1/-1;max-width:calc(50% - 9px)}}
+@media(max-width:700px){.news-section{padding:60px 20px 48px}.news-heading{margin-bottom:28px}.news-grid{grid-template-columns:1fr}.news-card:last-child:nth-child(odd){grid-column:auto;max-width:none}.news-cover{aspect-ratio:1.55}.news-cover h3{font-size:22px}.news-card-link>h4{white-space:normal}.news-more{margin-top:28px}}
 @media(max-width:380px){.news-card{padding:12px 12px 18px;border-radius:20px}.news-cover{border-radius:15px}.news-cover h3{font-size:18px}.news-meta{font-size:11px}}
+
+.news-card-link { display:block; color:inherit; text-decoration:none; border-radius:18px; }
+.news-card-link:focus-visible { outline:3px solid #1b63ed; outline-offset:5px; }
+.news-detail { width:90%; max-width:900px; margin:48px auto 80px; }
+.news-back { display:inline-block; margin-bottom:32px; color:#1b63ed; font-weight:600; }
+.news-detail-category { color:#1b63ed; font-size:14px; font-weight:600; }
+.news-detail h1 { margin:12px 0 20px; font-size:clamp(28px,5vw,48px); font-weight:700; line-height:1.2; color:#172033; }
+.news-detail-image { width:100%; height:auto; aspect-ratio:5/3; object-fit:cover; border-radius:24px; margin:32px 0; }
+.news-detail-body { max-width:760px; margin:auto; color:#526174; font-size:16px; line-height:1.85; }
+.news-detail-body p { margin:0 0 24px; }
+.news-detail-intro { color:#172033; font-size:20px; font-weight:500; }

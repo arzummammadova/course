@@ -1,0 +1,13 @@
+<svg width="386" height="294" viewBox="0 0 386 294" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="board" x1="85" y1="55" x2="290" y2="240" gradientUnits="userSpaceOnUse"><stop stop-color="#4794ff"/><stop offset=".55" stop-color="#1b63ed"/><stop offset="1" stop-color="#0f3887"/></linearGradient><linearGradient id="pen" x1="202" y1="91" x2="280" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#edff9b"/><stop offset="1" stop-color="#a1c527"/></linearGradient></defs>
+<ellipse cx="195" cy="255" rx="115" ry="15" fill="#153f87" opacity=".1"/>
+<path d="m86 70 187-25 30 19v155l-189 26-28-19Z" fill="#0f3887"/>
+<path d="m86 70 187-25v175l-187 25Z" fill="url(#board)" stroke="#85bbff"/>
+<path d="m106 91 145-19v125l-145 20Z" fill="#0f3887" opacity=".4"/>
+<path d="m130 112 93-13v83l-93 13Z" stroke="#c2e2ff" stroke-width="2" stroke-dasharray="5 5"/>
+<g fill="#fff"><circle cx="130" cy="112" r="5"/><circle cx="223" cy="99" r="5"/><circle cx="130" cy="195" r="5"/><circle cx="223" cy="182" r="5"/></g>
+<path d="m247 84-56 69-5 42 40-17 57-69Z" fill="url(#pen)" stroke="#f2ffc1" stroke-width="2"/>
+<path d="m191 153 35 25M186 195l12-20M247 84l36 25" stroke="#6f8a16" stroke-width="3"/>
+<circle cx="217" cy="149" r="7" fill="#f7ffdc"/>
+<path d="m111 228 39-5" stroke="#d7f055" stroke-width="5" stroke-linecap="round"/>
+</svg>

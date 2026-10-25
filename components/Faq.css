@@ -6,19 +6,25 @@
 .faq-intro a { display: grid; place-items: center; width: 220px; min-height: 39px; margin-top: auto; border-radius: 14px; background: #1b63ed; color: #fff; font-size: 13px; font-weight: 600; transition: background .2s, transform .2s; }
 .faq-intro a:hover { background: #1254d5; transform: translateY(-2px); }
 .faq-list { display: flex; flex-direction: column; justify-content: center; gap: 18px; }
-.faq-list details { overflow: hidden; border-radius: 17px; background: #dfe2e7; }
+.faq-list details { position: relative; isolation: isolate; overflow: hidden; border: 1px solid #ffffffb8; border-radius: 19px; background: linear-gradient(125deg,#ffffffa8,#ffffff40 60%,#dce8ff70); box-shadow: inset 1px 1px 2px #fffffff0,inset -1px -1px 3px #ffffff80,0 5px 16px #233f7510; backdrop-filter: blur(14px) saturate(1.3); -webkit-backdrop-filter: blur(14px) saturate(1.3); transition: background .35s,box-shadow .35s,border-color .35s,transform .35s; }
+.faq-list details::before { content: ""; position: absolute; z-index: -1; inset: 0; border-radius: inherit; pointer-events: none; background: linear-gradient(110deg,transparent 20%,#ffffff80 45%,transparent 70%); transform: translateX(-115%); transition: transform .8s cubic-bezier(.22,1,.36,1); }
+.faq-list details:hover::before, .faq-list details:focus-within::before { transform: translateX(70%); }
 .faq-list summary { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 9px; min-height: 59px; padding: 15px 22px; color: #20242a; font-size: 14px; line-height: 1.4; cursor: pointer; list-style: none; }
 .faq-list summary::-webkit-details-marker { display: none; }
 .faq-number { color: #9ca7b5; font-size: 16px; }
-.faq-toggle { position: relative; display: block; width: 26px; height: 26px; border-radius: 50%; color: #1b63ed; transition: background .2s; }
+.faq-toggle { position: relative; display: block; width: 26px; height: 26px; border-radius: 50%; color: #1b63ed; background: linear-gradient(135deg,#ffffffd9,#dce8ff80); box-shadow: inset 0 1px 2px #fff,0 2px 6px #1b63ed10; transition: background .2s,box-shadow .2s; }
 .faq-toggle:hover { background: #cdd7e9; }
 .faq-toggle::before, .faq-toggle::after { content: ""; position: absolute; top: 7px; left: 2px; width: 12px; height: 1.5px; border-radius: 2px; background: currentColor; }
 .faq-toggle::before, .faq-toggle::after { top: 12px; left: 7px; }
-.faq-toggle::after { transform: rotate(90deg); }
+.faq-toggle::after { transform: rotate(90deg); transition: transform .3s; }
+.faq-list details[open] .faq-toggle::after { transform: rotate(0); }
 .faq-list details[open] { padding-bottom: 18px; }
 .faq-list details[open] summary { padding-bottom: 8px; }
 .faq-list details > p { margin: 0; padding: 0 48px; color: #414953; font-size: 13px; line-height: 1.55; }
-.faq-list details:hover { background: #daddE3; }
+.faq-list details:hover { background: linear-gradient(125deg,#ffffffd9,#ffffff70 60%,#dce8ff90); box-shadow: inset 1px 1px 3px #fff,inset -1px -1px 3px #ffffffb3,0 8px 22px #233f7517; }
+.faq-list details[open] { border-color: #b6ceff; background: linear-gradient(125deg,#ffffffe6,#f1f6ffab 65%,#e2edff99); box-shadow: inset 1px 1px 3px #fff,0 8px 24px #1b63ed0d; }
+@media (hover:hover) and (pointer:fine) { .faq-list details:hover { transform: translateY(-2px); } }
+@media (prefers-reduced-motion:reduce) { .faq-list details, .faq-list details::before, .faq-toggle, .faq-toggle::after { transition: none; } .faq-list details:hover { transform: none; } .faq-list details::before { display: none; } }
 .faq-list summary:focus-visible, .faq-intro a:focus-visible { outline: 3px solid #1b63ed; outline-offset: 3px; }
 .faq-orbit { position: absolute; height: auto; pointer-events: none; }
 .faq-orbit-left { top: 0; left: 0; width: 143px; transform: translateX(-45%); }

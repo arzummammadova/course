@@ -5,6 +5,11 @@ import { courses } from "@/lib/courses";
 import "./Courses.css";
 import MotionReveal from "./MotionReveal";
 
+// Temporary artwork for the two newly added courses.
+const courseArtwork: Record<string, string> = {
+  "graphic-design": "frontend",
+  "software-testing": "backend",
+};
 
 export default function Courses() {
   const t = useTranslations("home.courses");
@@ -19,7 +24,7 @@ export default function Courses() {
           </Link>
         </MotionReveal>
         <MotionReveal className="courses-grid" delay={0.12}>
-          {courses.map(({ key, slug }, index) => (
+          {courses.map(({ key, slug }) => (
             <Link href={`/courses/${slug}`} key={key} className="course-card">
               <div className="course-card-heading">
                 <h3>{t(`${key}.title`)}</h3>
@@ -29,7 +34,7 @@ export default function Courses() {
               </div>
               <p>{t(`${key}.text`)}</p>
               <p className="course-duration">{t("durationLabel")}: {t(`${key}.duration`)}</p>
-              <Image className={index % 2 ? "course-art course-art-lime" : "course-art"} src="/images/course-stack.png" alt="" width={386} height={294} sizes="(max-width: 700px) 40vw, 230px" />
+              <Image className="course-art" src={`/images/courses/${courseArtwork[slug] ?? slug}.svg`} alt={t(`${key}.title`)} width={386} height={294} sizes="(max-width: 700px) 40vw, 230px" />
             </Link>
           ))}
         </MotionReveal>

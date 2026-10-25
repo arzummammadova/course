@@ -3,7 +3,9 @@ import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/seo";
 import { courses } from "@/lib/courses";
 
-const pages = ["", "/contact", "/faq", ...courses.map((c) => `/courses/${c.slug}`)];
+import { posts } from "@/lib/news";
+
+const pages = ["", "/contact", "/faq", "/news", "/events", ...posts.map((post) => `/news/${post.id}`), ...courses.map((c) => `/courses/${c.slug}`)];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return pages.flatMap((path) =>

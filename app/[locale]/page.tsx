@@ -13,7 +13,9 @@ import type { Metadata } from "next";
 import { pageMetadata, SITE_URL, SITE_NAME } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
 import MotionReveal from "@/components/MotionReveal";
-const courseKeys = ["c1", "c2", "c3", "c4", "c5", "c6"] as const;
+import "@/components/HomeLiquid.css";
+import { courses } from "@/lib/courses";
+const courseKeys = courses.map(({ key }) => key);
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -62,7 +64,7 @@ export default function HomePage({
   };
 
   return (
-    <>
+    <div className="home-liquid">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <Hero />
 
@@ -93,7 +95,7 @@ export default function HomePage({
           <span className="home-cta-orbit home-cta-orbit-one" aria-hidden="true" />
           <span className="home-cta-orbit home-cta-orbit-two" aria-hidden="true" />
           <div className="home-cta-copy">
-            <span className="home-cta-kicker">Container Academy</span>
+            {/* <span className="home-cta-kicker">Container Academy</span> */}
             <h2 id="home-cta-title" className="section-title">{t("cta.title")}</h2>
             <p>{t("cta.text")}</p>
           </div>
@@ -103,6 +105,6 @@ export default function HomePage({
           </Link>
         </MotionReveal>
       </section>
-    </>
+    </div>
   );
 }

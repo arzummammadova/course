@@ -23,7 +23,8 @@
     "home": "Container Academy — home",
     "language": "Change language",
     "mainNav": "Main navigation",
-    "faq": "FAQ"
+    "faq": "FAQ",
+    "events": "Events"
   },
   "home": {
     "future": {
@@ -181,7 +182,17 @@
         "text": "Build and deploy software automatically with Docker, Kubernetes and CI/CD.",
         "duration": "5 months"
       },
-      "durationLabel": "Duration"
+      "durationLabel": "Duration",
+      "c7": {
+        "title": "Graphic design",
+        "text": "Turn visual ideas into brand and digital designs.",
+        "duration": "Confirmed during consultation"
+      },
+      "c8": {
+        "title": "QA / Software testing",
+        "text": "Test applications, identify bugs and improve quality.",
+        "duration": "Confirmed during consultation"
+      }
     },
     "stats": {
       "s1": {
@@ -211,7 +222,8 @@
         "imageAlt": "Students working on a project together",
         "date": "15 October 2026",
         "title": "Enrollment for new groups is open",
-        "text": "Registration for autumn groups is underway. Reserve your place now."
+        "text": "Registration for autumn groups is underway. Reserve your place now.",
+        "body": "Consider your interests and the time you can dedicate to learning when choosing a direction. Compare course outlines and select a program that fits your goals.\n\nContact the academy through the contact page for group start dates, schedules and enrollment requirements."
       },
       "n2": {
         "category": "Event",
@@ -219,7 +231,8 @@
         "imageAlt": "Students preparing for class on campus",
         "date": "2 October 2026",
         "title": "Open day",
-        "text": "Visit the academy, meet the mentors and ask your questions in person."
+        "text": "Visit the academy, meet the mentors and ask your questions in person.",
+        "body": "An open day is an opportunity to explore the learning environment and ask questions about courses. Prepare the topics you want to discuss before your visit.\n\nConfirm attendance details, dates and the program with the academy through the contact page."
       },
       "n3": {
         "category": "Partnership",
@@ -227,7 +240,36 @@
         "imageAlt": "Students working together in a library",
         "date": "20 September 2026",
         "title": "New corporate partnership",
-        "text": "We’ve started a training partnership with another company."
+        "text": "We’ve started a training partnership with another company.",
+        "body": "Identifying a team?s learning needs is a key step in corporate training. Practical assignments help connect learning with workplace tasks.\n\nContact the academy to learn about partnership options and training for your team."
+      },
+      "back": "All news",
+      "n4": {
+        "category": "Blog",
+        "readTime": "2 min read",
+        "imageAlt": "Students working on a project together",
+        "date": "15 September 2026",
+        "title": "How to build your first portfolio project",
+        "text": "Start with a small, finished project that demonstrates your skills.",
+        "body": "Identify a specific problem your project will solve. List its essential features and divide the work into small milestones.\n\nTest the result on different screen sizes. Explain the goal, tools and lessons learned in your portfolio presentation."
+      },
+      "n5": {
+        "category": "Blog",
+        "readTime": "2 min read",
+        "imageAlt": "Students preparing for class on campus",
+        "date": "10 September 2026",
+        "title": "Planning a career in technology",
+        "text": "Choose a direction that matches your interests and build a learning plan.",
+        "body": "Try small tasks in programming, design and data to explore your interests. Notice which kind of work you enjoy most.\n\nSet aside time each week, put one topic into practice and record your progress. Your projects can help guide your next step."
+      },
+      "n6": {
+        "category": "Blog",
+        "readTime": "2 min read",
+        "imageAlt": "Students working together in a library",
+        "date": "5 September 2026",
+        "title": "The benefits of learning together",
+        "text": "Shared tasks help you explore different approaches and exchange knowledge.",
+        "body": "Divide tasks clearly and discuss each person?s results. Explaining your solution helps deepen your understanding.\n\nGive feedback with concrete examples. Record challenges and solutions to create a shared resource for your team."
       }
     },
     "cta": {
@@ -634,6 +676,84 @@
       },
       "tools": "Linux, Bash, Git, Docker, Kubernetes, GitHub Actions, Terraform, Prometheus, Grafana",
       "career": "You’ll be ready to start as a junior DevOps or systems engineer."
+    },
+    "graphic-design": {
+      "intro": "Learn design principles and create logos, brand identities and digital materials.",
+      "audience": {
+        "a1": "People interested in visual creativity",
+        "a2": "Beginners in design",
+        "a3": "Anyone building a design portfolio"
+      },
+      "outcomes": {
+        "o1": "Build compositions",
+        "o2": "Apply color and typography",
+        "o3": "Create vector graphics",
+        "o4": "Develop a brand identity",
+        "o5": "Present a portfolio"
+      },
+      "modules": {
+        "m1": {
+          "title": "Design foundations",
+          "text": "Composition, visual hierarchy and color theory."
+        },
+        "m2": {
+          "title": "Typography",
+          "text": "Font selection, readability and text layout."
+        },
+        "m3": {
+          "title": "Vector graphics",
+          "text": "Shapes, icons and logos with Illustrator."
+        },
+        "m4": {
+          "title": "Image editing",
+          "text": "Editing and collage with Photoshop."
+        },
+        "m5": {
+          "title": "Brand and portfolio",
+          "text": "Visual identity and a final design project."
+        }
+      },
+      "tools": "Adobe Illustrator, Adobe Photoshop, Figma",
+      "career": "Build a starter portfolio in graphic and brand design."
+    },
+    "software-testing": {
+      "intro": "Learn to write test cases, document bugs and evaluate web applications.",
+      "audience": {
+        "a1": "Detail-oriented learners",
+        "a2": "People starting in IT",
+        "a3": "Anyone interested in product quality"
+      },
+      "outcomes": {
+        "o1": "Create a test plan",
+        "o2": "Write test cases",
+        "o3": "Document bugs",
+        "o4": "Test API requests",
+        "o5": "Present test results"
+      },
+      "modules": {
+        "m1": {
+          "title": "Testing foundations",
+          "text": "Software lifecycle and testing types."
+        },
+        "m2": {
+          "title": "Test design",
+          "text": "Test cases, boundary values and checklists."
+        },
+        "m3": {
+          "title": "Bug reports",
+          "text": "Reproduction steps, priority and Jira."
+        },
+        "m4": {
+          "title": "APIs and data",
+          "text": "Postman requests and SQL basics."
+        },
+        "m5": {
+          "title": "Practical project",
+          "text": "Testing a web application and writing a report."
+        }
+      },
+      "tools": "Jira, Postman, SQL, Chrome DevTools",
+      "career": "Build a practical portfolio for junior QA and manual testing roles."
     }
   }
 }

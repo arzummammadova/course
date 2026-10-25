@@ -1,0 +1,209 @@
+/* Home-only glass surfaces. Keep the original solid brand colors underneath. */
+.home-liquid :is(.feature-card, .course-card, .news-card, .home-apply-form, .home-form-success) {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid #dce5f280;
+  box-shadow: inset 1px 1px 2px #ffffffb3, inset -1px -1px 3px #ffffff66, 0 10px 28px #163c7610;
+}
+
+.home-liquid :is(.feature-card, .course-card, .news-card)::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 15%, #ffffff09 36%, #ffffff33 48%, #ffffff09 60%, transparent 80%);
+  background-size: 260% 100%;
+  background-position: 100% 0;
+  opacity: .35;
+  transition: background-position .8s cubic-bezier(.22,1,.36,1), opacity .4s;
+}
+
+.home-liquid :is(.feature-card, .course-card, .news-card):is(:hover, :focus-within)::before {
+  background-position: 0 0;
+  opacity: .8;
+}
+
+.home-liquid .features-section .feature-card {
+  border-color: #ffffffc4;
+  background: linear-gradient(135deg, #ffffffd9, #edf3fba6);
+  backdrop-filter: blur(16px) saturate(1.15);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+  box-shadow: inset 2px 2px 4px #fff, inset -2px -2px 5px #c9d9ee40, 0 12px 32px #163c7614;
+}
+
+.home-liquid .features-section .feature-card::before {
+  background: linear-gradient(115deg, transparent 20%, #ffffff15 36%, #ffffff80 48%, #ffffff15 60%, transparent 78%);
+  background-size: 260% 100%;
+  background-position: 100% 0;
+  opacity: .65;
+}
+
+.home-liquid .features-section .feature-card:hover::before {
+  background-position: 0 0;
+  opacity: 1;
+}
+
+.home-liquid .features-section .feature-card::after {
+  border-width: 22px;
+  border-color: #b7cef133;
+  background: radial-gradient(ellipse at 30% 20%, #ffffff80, #ffffff08 65%);
+  box-shadow: inset 2px 2px 5px #ffffff80, 0 0 0 1px #ffffff66;
+  border-radius: 42% 58% 53% 47%;
+}
+
+.home-liquid .features-section .feature-card:first-child {
+  background: linear-gradient(145deg, #1b63ed 0%, #0f4fcf 100%);
+  border-color: #ffffff30;
+  box-shadow: inset 1px 1px 3px #ffffff30, inset -1px -1px 3px #ffffff12, 0 20px 50px #1b63ed38;
+}
+
+.home-liquid .features-section .feature-card:first-child::before { opacity: .18; }
+.home-liquid .features-section .feature-card:first-child:hover::before { opacity: .3; }
+.home-liquid .features-section .feature-card:first-child::after { border-color: #ffffff14; background: radial-gradient(ellipse at 30% 20%, #ffffff1a, transparent 65%); box-shadow: inset 1px 1px 4px #ffffff26; }
+
+.home-liquid :is(.course-card, .news-card) {
+  background: linear-gradient(140deg, #fff, #f6f9fd);
+}
+
+.home-liquid .advantage-card {
+  padding: 16px 12px 22px;
+}
+
+.home-liquid :is(.teacher-photo, .future-tile) {
+  isolation: isolate;
+  box-shadow: 0 10px 26px #102c6014;
+}
+
+.home-liquid :is(.teacher-photo, .future-tile)::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border: 1px solid #ffffff45;
+  border-radius: inherit;
+  box-shadow: inset 1px 2px 3px #ffffff40, inset -1px -1px 3px #ffffff1a;
+  background: linear-gradient(120deg, transparent 35%, #ffffff12 49%, transparent 65%);
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  pointer-events: none;
+  transition: background-position .8s cubic-bezier(.22,1,.36,1);
+}
+
+.home-liquid :is(.teacher-card:hover .teacher-photo, .future-tile:hover)::after { background-position: 0 0; }
+
+.home-liquid .future-bg {
+  position: relative;
+  isolation: isolate;
+  box-shadow: inset 0 1px 0 #ffffff26;
+}
+
+.home-liquid .future-bg::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 85% 15%, #76aaff0a, transparent 50%), linear-gradient(125deg, transparent 30%, #ffffff05 50%, transparent 70%);
+}
+
+.home-liquid .home-application {
+  box-shadow: inset 0 1px 0 #ffffff80, inset 0 -1px 0 #a5c52c40;
+}
+
+.home-liquid .home-application-inner { isolation: isolate; }
+.application-liquid-decor { display: none; }
+.home-liquid .application-liquid-decor { display: block; position: absolute; z-index: -1; inset: 0; overflow: hidden; pointer-events: none; }
+.application-liquid-drop {
+  position: absolute;
+  border: 1px solid #ffffff8c;
+  border-radius: 42% 58% 64% 36% / 48% 39% 61% 52%;
+  background: radial-gradient(ellipse at 25% 15%, #ffffff66, transparent 45%), linear-gradient(135deg, #ffffff0d, #afcf2b26);
+  box-shadow: inset 3px 4px 8px #ffffff80, inset -4px -5px 10px #66820e1a, 0 12px 30px #677c1012;
+  animation: application-liquid-drift 11s ease-in-out infinite alternate;
+}
+.application-liquid-drop-one { width: 250px; height: 200px; left: -115px; bottom: -70px; }
+.application-liquid-drop-two { width: 150px; height: 180px; left: 40%; top: -85px; animation-delay: -4s; }
+.application-liquid-drop-three { width: 90px; height: 100px; right: 1%; bottom: 20px; animation-delay: -7s; }
+
+.home-liquid .home-application .home-advisor {
+  width: fit-content;
+  max-width: 100%;
+  padding: 12px 20px 12px 12px;
+  border: 1px solid #ffffff80;
+  border-radius: 24px;
+  background: linear-gradient(125deg, #ffffff40, #ffffff14);
+  box-shadow: inset 1px 2px 3px #ffffff80, 0 8px 22px #718d1010;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+.home-liquid .home-application .home-advisor img { border: 2px solid #ffffffb3; }
+
+.home-liquid .home-application :is(.home-apply-form, .home-form-success) {
+  border: 1px solid #ffffffd9;
+  background: linear-gradient(135deg, #f6f8fcf5, #f6f8fcdb);
+  box-shadow: inset 2px 2px 4px #fff, inset -2px -2px 5px #ffffff80, 0 18px 42px #536c101a;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.home-liquid .home-application .home-apply-form::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 25%, #ffffff80 48%, transparent 70%);
+  background-size: 300% 100%;
+  background-position: 100% 0;
+  opacity: .5;
+  transition: background-position 1.2s ease;
+}
+.home-liquid .home-application .home-apply-form:is(:hover, :focus-within)::before { background-position: 0 0; }
+.home-liquid .home-application .home-apply-form input {
+  background: linear-gradient(125deg, #ffffffa6, #ffffff40);
+  border-color: #cbd5de;
+  box-shadow: inset 0 2px 4px #163c7608, 0 1px 0 #ffffffb3;
+  transition: border-color .25s, box-shadow .25s;
+}
+.home-liquid .home-application .home-apply-form input:focus { border-color: #1b63ed; box-shadow: 0 0 0 3px #1b63ed18, inset 0 1px 3px #fff; }
+.home-liquid .home-application .home-apply-form button {
+  border: 1px solid #ffffff40;
+  background: linear-gradient(125deg, #1b63ed, #1553d0);
+  box-shadow: inset 0 2px 3px #ffffff40, 0 6px 14px #1b63ed26;
+  transition: box-shadow .25s, transform .25s;
+}
+.home-liquid .home-application .home-apply-form button:hover { transform: translateY(-2px); box-shadow: inset 0 2px 3px #ffffff66, 0 9px 20px #1b63ed33; }
+.home-liquid .home-application .home-apply-form button:focus-visible { outline: 3px solid #1b63ed; outline-offset: 4px; }
+@keyframes application-liquid-drift { to { transform: translate(12px, -14px) rotate(12deg); border-radius: 58% 42% 38% 62% / 40% 58% 42% 60%; } }
+@media (max-width: 800px) { .application-liquid-drop-two { left: auto; right: -65px; top: 70px; } }
+@media (prefers-reduced-motion: reduce) {
+  .application-liquid-drop { animation: none; }
+  .home-liquid .home-application .home-apply-form::before { transition: none; }
+}
+
+.home-liquid .home-application-inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 25%, #ffffff0d 45%, #ffffff21 50%, transparent 70%);
+}
+
+.home-liquid :is(.home-apply-form, .home-form-success) {
+  background: linear-gradient(135deg, #f6f8fcf5, #f6f8fce6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.home-liquid .home-apply-form input { background: #ffffff40; box-shadow: inset 0 1px 3px #163c7608; }
+.home-liquid .home-apply-form input:focus { border-color: #1b63ed; box-shadow: 0 0 0 3px #1b63ed18; }
+.home-liquid :is(.home-apply-form button, .feature-arrow, .course-card-arrow, .teachers-controls button, .news-more a, .faq-intro a) {
+  box-shadow: inset 0 1px 2px #ffffff45, inset 0 -1px 2px #102c6012;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-liquid :is(.feature-card, .course-card, .news-card)::before,
+  .home-liquid :is(.teacher-photo, .future-tile)::after { transition: none; }
+}

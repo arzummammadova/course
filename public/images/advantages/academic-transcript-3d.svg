@@ -1,0 +1,115 @@
+<svg width="286" height="235" viewBox="0 0 286 235" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="at-blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D74FF"/>
+      <stop offset="60%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#0F3887"/>
+    </linearGradient>
+
+    <linearGradient id="at-lime" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2FF7C"/>
+      <stop offset="100%" stop-color="#D7F055"/>
+    </linearGradient>
+
+    <linearGradient id="at-paper" x1="70" y1="50" x2="210" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F6FE"/>
+    </linearGradient>
+
+    <linearGradient id="at-clipboard" x1="60" y1="30" x2="220" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1B63ED"/>
+      <stop offset="100%" stop-color="#09255B"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="at-shadow" x="30" y="160" width="226" height="70" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+    </filter>
+    <filter id="at-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="at-drop" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#09255B" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Shadows -->
+  <ellipse cx="143" cy="195" rx="85" ry="20" fill="#1B63ED" fill-opacity="0.25" filter="url(#at-shadow)"/>
+  <ellipse cx="143" cy="193" rx="50" ry="12" fill="#09255B" fill-opacity="0.2"/>
+
+  <!-- Background Orbit Resonance -->
+  <g opacity="0.6">
+    <ellipse cx="143" cy="115" rx="105" ry="46" stroke="#1B63ED" stroke-width="1.2" stroke-dasharray="5 5"/>
+    <circle cx="55" cy="95" r="3" fill="#38BDF8"/>
+    <circle cx="230" cy="135" r="3" fill="#D7F055" filter="url(#at-glow)"/>
+  </g>
+
+  <!-- 3D Clipboard Base Plate (Angled Isometric) -->
+  <g filter="url(#at-drop)" transform="translate(10, 0)">
+    <!-- Clipboard Body -->
+    <polygon points="82,62 186,30 204,158 100,190" fill="url(#at-clipboard)"/>
+    <polygon points="82,62 186,30 204,158 100,190" stroke="#60A5FA" stroke-width="1.5"/>
+
+    <!-- Paper Sheet (Transcript Document) -->
+    <polygon points="88,68 180,40 196,152 104,180" fill="url(#at-paper)"/>
+    <polygon points="88,68 180,40 196,152 104,180" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Top Metal Clamp / Clip -->
+    <polygon points="122,46 150,38 152,50 124,58" fill="#FFFFFF"/>
+    <polygon points="124,44 148,36 150,42 126,50" fill="url(#at-lime)"/>
+
+    <!-- Document Header Banner -->
+    <polygon points="98,82 170,60 170,70 98,92" fill="#1B63ED" rx="3"/>
+    <polygon points="104,86 142,74 142,77 104,89" fill="#FFFFFF"/>
+
+    <!-- Score Rows & Checkmarks -->
+    <!-- Row 1 -->
+    <circle cx="106" cy="106" r="4.5" fill="url(#at-lime)" filter="url(#at-glow)"/>
+    <polygon points="115,103 162,88 162,92 115,107" fill="#1B63ED" fill-opacity="0.7"/>
+    <polygon points="168,86 178,83 178,87 168,90" fill="#38BDF8"/>
+
+    <!-- Row 2 -->
+    <circle cx="109" cy="122" r="4.5" fill="url(#at-lime)" filter="url(#at-glow)"/>
+    <polygon points="118,119 158,107 158,111 118,123" fill="#1B63ED" fill-opacity="0.7"/>
+    <polygon points="166,104 176,101 176,105 166,108" fill="#38BDF8"/>
+
+    <!-- Row 3 -->
+    <circle cx="112" cy="138" r="4.5" fill="url(#at-lime)" filter="url(#at-glow)"/>
+    <polygon points="121,135 152,125 152,129 121,140" fill="#1B63ED" fill-opacity="0.7"/>
+    <polygon points="164,122 174,119 174,123 164,126" fill="#38BDF8"/>
+
+    <!-- Row 4 -->
+    <circle cx="115" cy="154" r="4.5" fill="url(#at-lime)" filter="url(#at-glow)"/>
+    <polygon points="124,151 160,140 160,144 124,155" fill="#1B63ED" fill-opacity="0.5"/>
+
+    <!-- Official Academy Stamp / Seal -->
+    <g transform="translate(150, 142) skewY(-17)">
+      <circle cx="16" cy="16" r="14" fill="#0F3887" stroke="#D7F055" stroke-width="1.8"/>
+      <circle cx="16" cy="16" r="10" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="2 2"/>
+      <path d="M12 16L15 19L21 13" stroke="#D7F055" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Left Floating 3D Graduation Cap (Mini Academic Crest) -->
+  <g filter="url(#at-drop)" transform="translate(34, 62) rotate(-18)">
+    <polygon points="26,4 50,16 26,28 2,16" fill="url(#at-blue)" stroke="#FFFFFF" stroke-width="1.5"/>
+    <polygon points="12,21 26,28 40,21 40,30 26,38 12,30" fill="#0F3887"/>
+    <line x1="26" y1="16" x2="44" y2="28" stroke="#D7F055" stroke-width="2"/>
+    <circle cx="44" cy="28" r="3" fill="#D7F055" filter="url(#at-glow)"/>
+  </g>
+
+  <!-- Right Floating 3D High Grade A+ Badge Pill -->
+  <g filter="url(#at-drop)" transform="translate(196, 74) skewY(-12)">
+    <rect x="0" y="0" width="56" height="34" rx="10" fill="url(#at-lime)" stroke="#FFFFFF" stroke-width="1.5" filter="url(#at-glow)"/>
+    <text x="28" y="24" font-family="system-ui, sans-serif" font-weight="900" font-size="16" fill="#0F3887" text-anchor="middle">A+</text>
+  </g>
+
+  <!-- Floating Micro 3D Cube -->
+  <g transform="translate(48, 146)">
+    <polygon points="9,0 18,5 9,10 0,5" fill="#D7F055"/>
+    <polygon points="0,5 9,10 9,18 0,13" fill="#A4C226"/>
+    <polygon points="9,10 18,5 18,13 9,18" fill="#C2DC35"/>
+  </g>
+</svg>
