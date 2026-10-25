@@ -12,11 +12,13 @@ import { SITE_URL, SITE_NAME, localeAlternates } from "@/lib/seo";
 import HomeApplyForm from "@/components/HomeApplyForm";
 import CourseVisual from "@/components/CourseVisual";
 import MotionReveal from "@/components/MotionReveal";
-import { UiuxPreview, UiuxGallery, UiuxSyllabus, UiuxFinal, UiuxPricing } from "@/components/UiuxSections";
+import { UiuxPreview, UiuxSyllabus, UiuxFinal, UiuxPricing } from "@/components/UiuxSections";
+import ToolLogo from "@/components/ToolLogo";
 import { getUiuxCopy } from "@/lib/uiux";
 import "./course.css";
 import "./uiux.css";
 import "@/components/HomeSections.css";
+import "./course-liquid.css";
 
 type Params = Promise<{ locale: string; slug: string }>;
 
@@ -98,7 +100,7 @@ export default function CoursePage({ params }: { params: Params }) {
   const h2 = "course-section-heading";
 
   return (
-    <article className={`course-page${isUiux ? " course-uiux" : ""}`}>
+    <article className={`course-page course-liquid${isUiux ? " course-uiux" : ""}`}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
       <nav aria-label={d("breadcrumb")} className={`${container} course-breadcrumb`}>
@@ -126,28 +128,26 @@ export default function CoursePage({ params }: { params: Params }) {
         </div>
         <h2 className="sr-only">{d("facts.title")}</h2>
         <dl className="course-facts">
-          {facts.map(({ Icon, label, value }) => (
-            <div key={label} className="course-fact">
+          {facts.map(({ Icon, label, value }, index) => (
+            <MotionReveal key={label} className="course-fact" delay={index * .07}>
               <span className="course-fact-icon"><Icon size={20} aria-hidden="true" /></span>
               <div>
                 <dt>{label}</dt>
                 <dd>{value}</dd>
               </div>
-            </div>
+            </MotionReveal>
           ))}
         </dl>
       </section>
 
-      {isUiux && <UiuxGallery locale={locale} />}
-
       <section className={`${container} course-section`} aria-labelledby="audience-title">
         <h2 id="audience-title" className={h2}>{d("audienceTitle")}</h2>
         <div className="course-audience">
-          {audienceKeys.map((k) => (
-            <div key={k} className="course-audience-card">
+          {audienceKeys.map((k, index) => (
+            <MotionReveal key={k} className="course-audience-card" delay={index * .07}>
               <FiUser size={22} aria-hidden="true" />
               <p>{p(`audience.${k}`)}</p>
-            </div>
+            </MotionReveal>
           ))}
         </div>
       </section>
@@ -187,8 +187,8 @@ export default function CoursePage({ params }: { params: Params }) {
       <section className={`${container} course-section`} aria-labelledby="tools-title">
         <h2 id="tools-title" className={h2}>{d("toolsTitle")}</h2>
         <ul className="course-tools">
-          {tools.map((tool) => (
-            <li key={tool}>{tool}</li>
+          {tools.map((tool, index) => (
+            <li key={tool}><MotionReveal className="course-tool-card" delay={Math.min(index * .045, .3)}><ToolLogo name={tool} /><span>{tool}</span></MotionReveal></li>
           ))}
         </ul>
       </section>
